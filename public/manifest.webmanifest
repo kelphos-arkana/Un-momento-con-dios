@@ -1,0 +1,14 @@
+{
+  "name": "Un momento con Dios",
+  "short_name": "Con Dios",
+  "description": "Un espacio sencillo para acercarte a la Palabra de Dios.",
+  "lang": "es-MX",
+  "start_url": "/Un-momento-con-dios/",
+  "scope": "/Un-momento-con-dios/",
+  "display": "standalone",
+  "background_color": "#f7f0e4",
+  "theme_color": "#f7f0e4",
+  "icons": [
+    { "src": "/Un-momento-con-dios/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
