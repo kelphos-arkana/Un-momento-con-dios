@@ -45,3 +45,10 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 5. Definir una opción de donación transparente, segura y voluntaria.
 6. Sustituir la ilustración provisional por arte final.
 7. Probar instalación, accesibilidad y funcionamiento sin conexión en teléfonos reales.
+
+## Estado del contenido bíblico
+- Marcos 1 está integrado como primera lectura de prueba.
+- Los capítulos 2–16 de Marcos y los Evangelios de Mateo, Lucas y Juan siguen pendientes de adaptación y cotejo.
+- La fuente histórica de referencia identificada para el trabajo es la Biblia de Scío. La versión web consultada sirve para localizar y contrastar pasajes, pero no se asumirá que la transcripción o la base de datos de un sitio moderno tiene licencia libre.
+- No se publicará como texto bíblico una paráfrasis incompleta ni se marcará como capítulo completo hasta verificar todos sus versículos, su numeración y su sentido.
+- Cada capítulo nuevo debe incluir: título de secciones, versículos numerados, redacción clara para lectores mexicanos, texto apto para lectura en voz alta y referencia explícita a la fuente histórica y a la adaptación.
