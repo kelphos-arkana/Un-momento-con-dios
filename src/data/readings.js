@@ -1124,5 +1124,129 @@ export const readings = [
         [25,'Lo seguían grandes multitudes de Galilea, de la Decápolis, de Jerusalén, de Judea y de la región situada al otro lado del Jordán.']
       ]}
     ]
+  },
+  {
+    id:'mateo-5', book:'Evangelio según san Mateo', chapter:'Capítulo 5',
+    reference:'Mateo 5, 1-48', title:'El Sermón de la Montaña: las bienaventuranzas y la nueva justicia',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Las bienaventuranzas',verses:[
+        [1,'Al ver a la multitud, Jesús subió al monte. Se sentó, y sus discípulos se acercaron a él.'],
+        [2,'Entonces comenzó a enseñarles:'],
+        [3,'«Dichosos los pobres de espíritu, porque de ellos es el Reino de los cielos.'],
+        [4,'Dichosos los mansos, porque recibirán la tierra en herencia.'],
+        [5,'Dichosos los que lloran, porque serán consolados.'],
+        [6,'Dichosos los que tienen hambre y sed de justicia, porque serán saciados.'],
+        [7,'Dichosos los misericordiosos, porque recibirán misericordia.'],
+        [8,'Dichosos los limpios de corazón, porque verán a Dios.'],
+        [9,'Dichosos los que trabajan por la paz, porque serán llamados hijos de Dios.'],
+        [10,'Dichosos los perseguidos por causa de la justicia, porque de ellos es el Reino de los cielos.'],
+        [11,'Dichosos ustedes cuando los insulten, los persigan y digan falsamente toda clase de mal contra ustedes por mi causa.'],
+        [12,'Alégrense y llénense de gozo, porque su recompensa será grande en el cielo. Así persiguieron también a los profetas que vivieron antes de ustedes».']
+      ]},
+      {title:'La sal de la tierra y la luz del mundo',verses:[
+        [13,'«Ustedes son la sal de la tierra. Pero si la sal pierde su sabor, ¿con qué podrá recuperarlo? Ya no sirve para nada, sino para arrojarla fuera y que la gente la pise.'],
+        [14,'Ustedes son la luz del mundo. No puede ocultarse una ciudad construida sobre un monte.'],
+        [15,'Nadie enciende una lámpara para ponerla debajo de un recipiente; la pone en el candelero para que ilumine a todos los que están en la casa.'],
+        [16,'Que brille así la luz de ustedes delante de los demás, para que vean sus buenas obras y den gloria al Padre que está en los cielos».']
+      ]},
+      {title:'Jesús lleva la Ley a su plenitud',verses:[
+        [17,'«No piensen que he venido a abolir la Ley o los Profetas. No he venido a abolirlos, sino a darles cumplimiento.'],
+        [18,'Les aseguro que mientras existan el cielo y la tierra, ni la letra más pequeña ni el menor detalle de la Ley desaparecerán antes de que todo se cumpla.'],
+        [19,'Por eso, quien quebrante uno de estos mandamientos, incluso el más pequeño, y enseñe a otros a hacer lo mismo, será considerado pequeño en el Reino de los cielos. Pero quien los cumpla y los enseñe será considerado grande en el Reino de los cielos.'],
+        [20,'Porque les digo que, si su justicia no supera la de los escribas y fariseos, no entrarán en el Reino de los cielos».']
+      ]},
+      {title:'La reconciliación y el enojo',verses:[
+        [21,'«Ustedes han oído que se dijo a los antiguos: “No matarás”; quien mate será llevado a juicio.'],
+        [22,'Pero yo les digo: todo el que se enoje contra su hermano tendrá que responder ante el tribunal. Quien lo insulte tendrá que responder ante el consejo, y quien lo desprecie gravemente se expone al fuego del infierno.'],
+        [23,'Por eso, si al presentar tu ofrenda ante el altar recuerdas que tu hermano tiene algo contra ti,'],
+        [24,'deja allí tu ofrenda, ve primero a reconciliarte con tu hermano y después vuelve a presentar tu ofrenda.'],
+        [25,'Ponte de acuerdo pronto con tu adversario mientras vas con él por el camino, no sea que te entregue al juez, el juez al guardia y termines en la cárcel.'],
+        [26,'Te aseguro que no saldrás de allí hasta pagar el último centavo».']
+      ]},
+      {title:'La fidelidad del corazón',verses:[
+        [27,'«Ustedes han oído que se dijo: “No cometerás adulterio”.'],
+        [28,'Pero yo les digo que quien mira a una mujer deseándola ya ha cometido adulterio con ella en su corazón.'],
+        [29,'Si tu ojo derecho te hace caer, arráncatelo y apártalo de ti. Es mejor perder una parte de tu cuerpo que ser arrojado entero al infierno.'],
+        [30,'Y si tu mano derecha te hace caer, córtala y apártala de ti. Es mejor perder una parte de tu cuerpo que terminar entero en el infierno.'],
+        [31,'También se dijo: “Quien repudie a su mujer, que le entregue un documento de divorcio”.'],
+        [32,'Pero yo les digo que quien repudia a su mujer, salvo en caso de unión ilegítima, la expone al adulterio; y quien se casa con una mujer repudiada comete adulterio».']
+      ]},
+      {title:'La verdad y los juramentos',verses:[
+        [33,'«También han oído que se dijo a los antiguos: “No jurarás en falso, sino que cumplirás al Señor tus juramentos”.'],
+        [34,'Pero yo les digo que no juren de ninguna manera: ni por el cielo, porque es el trono de Dios;'],
+        [35,'ni por la tierra, porque es el lugar donde descansa sus pies; ni por Jerusalén, porque es la ciudad del gran Rey.'],
+        [36,'Tampoco jures por tu cabeza, porque no puedes hacer blanco o negro ni uno solo de tus cabellos.'],
+        [37,'Que el sí de ustedes sea sí, y el no sea no. Lo que se añade a esto viene del mal».']
+      ]},
+      {title:'No responder al mal con más mal',verses:[
+        [38,'«Ustedes han oído que se dijo: “Ojo por ojo y diente por diente”.'],
+        [39,'Pero yo les digo que no respondan al mal con violencia. Si alguien te golpea en la mejilla derecha, preséntale también la otra.'],
+        [40,'Si alguien quiere llevarte a juicio para quitarte la túnica, déjale también el manto.'],
+        [41,'Si alguien te obliga a caminar una milla, acompáñalo dos.'],
+        [42,'Da a quien te pida, y no le des la espalda a quien quiera pedirte prestado».']
+      ]},
+      {title:'Amar a los enemigos',verses:[
+        [43,'«Ustedes han oído que se dijo: “Amarás a tu prójimo y odiarás a tu enemigo”.'],
+        [44,'Pero yo les digo: amen a sus enemigos, hagan el bien a quienes los odian y oren por quienes los persiguen y calumnian.'],
+        [45,'Así serán hijos de su Padre que está en los cielos, que hace salir el sol sobre malos y buenos y hace llover sobre justos e injustos.'],
+        [46,'Si aman solamente a quienes los aman, ¿qué recompensa tendrán? ¿No hacen lo mismo los cobradores de impuestos?'],
+        [47,'Y si saludan solamente a sus hermanos, ¿qué hacen de extraordinario? ¿No hacen lo mismo los paganos?'],
+        [48,'Sean, pues, perfectos, como su Padre celestial es perfecto».']
+      ]}
+    ]
+  },
+  {
+    id:'mateo-6', book:'Evangelio según san Mateo', chapter:'Capítulo 6',
+    reference:'Mateo 6, 1-34', title:'La oración, la limosna y la confianza en Dios',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La limosna hecha con sencillez',verses:[
+        [1,'«Cuídense de hacer sus buenas obras delante de la gente para que los vean. De lo contrario, no tendrán recompensa de su Padre que está en los cielos.'],
+        [2,'Cuando des limosna, no lo anuncies a los cuatro vientos, como hacen los hipócritas en las sinagogas y en las calles para recibir elogios. Les aseguro que ya recibieron su recompensa.'],
+        [3,'Tú, cuando des limosna, procura que tu mano izquierda no sepa lo que hace tu derecha,'],
+        [4,'para que tu limosna quede en secreto. Y tu Padre, que ve lo que haces en secreto, te recompensará».']
+      ]},
+      {title:'La oración y el Padre nuestro',verses:[
+        [5,'«Cuando oren, no sean como los hipócritas, que disfrutan rezando de pie en las sinagogas y en las esquinas para que la gente los vea. Les aseguro que ya recibieron su recompensa.'],
+        [6,'Tú, cuando ores, entra en tu habitación, cierra la puerta y ora a tu Padre en secreto. Y tu Padre, que ve lo que haces en secreto, te recompensará.'],
+        [7,'Cuando oren, no repitan palabras sin sentido como hacen quienes no conocen a Dios, pues creen que serán escuchados por hablar mucho.'],
+        [8,'No los imiten, porque su Padre sabe lo que necesitan antes de que se lo pidan.'],
+        [9,'Ustedes oren así: Padre nuestro, que estás en los cielos, santificado sea tu nombre.'],
+        [10,'Venga tu Reino. Hágase tu voluntad en la tierra como en el cielo.'],
+        [11,'Danos hoy el pan que necesitamos.'],
+        [12,'Perdona nuestras ofensas, así como nosotros perdonamos a quienes nos ofenden.'],
+        [13,'No nos dejes caer en la tentación y líbranos del mal.'],
+        [14,'Porque si perdonan a los demás sus faltas, también su Padre celestial los perdonará.'],
+        [15,'Pero si no perdonan a los demás, tampoco su Padre les perdonará sus faltas.']
+      ]},
+      {title:'El ayuno sin buscar reconocimiento',verses:[
+        [16,'«Cuando ayunen, no pongan cara triste como los hipócritas, que desfiguran su rostro para que todos noten que están ayunando. Les aseguro que ya recibieron su recompensa.'],
+        [17,'Tú, cuando ayunes, perfúmate la cabeza y lávate la cara,'],
+        [18,'para que nadie note tu ayuno, excepto tu Padre, que está en lo secreto. Y tu Padre, que ve lo que haces en secreto, te recompensará».']
+      ]},
+      {title:'Los tesoros del cielo',verses:[
+        [19,'«No acumulen tesoros en la tierra, donde la polilla y el óxido los destruyen y donde los ladrones entran a robar.'],
+        [20,'Acumulen tesoros en el cielo, donde ni la polilla ni el óxido destruyen y donde los ladrones no entran a robar.'],
+        [21,'Porque donde esté tu tesoro, allí estará también tu corazón.'],
+        [22,'La lámpara del cuerpo es el ojo. Si tu ojo está sano, todo tu cuerpo estará iluminado.'],
+        [23,'Pero si tu ojo está enfermo, todo tu cuerpo estará en tinieblas. Y si la luz que hay en ti se vuelve oscuridad, ¡qué grande será esa oscuridad!'],
+        [24,'Nadie puede servir a dos señores: amará a uno y despreciará al otro, o será fiel a uno y rechazará al otro. No pueden servir a Dios y al dinero».']
+      ]},
+      {title:'Confiar en la providencia de Dios',verses:[
+        [25,'«Por eso les digo: no vivan angustiados pensando qué comerán o qué beberán para conservar la vida, ni qué ropa se pondrán. ¿No vale la vida más que el alimento y el cuerpo más que el vestido?'],
+        [26,'Miren las aves del cielo: no siembran, ni cosechan, ni guardan alimentos en graneros, y su Padre celestial las alimenta. ¿No valen ustedes mucho más que ellas?'],
+        [27,'¿Quién de ustedes, por mucho que se preocupe, puede añadir un solo instante a su vida?'],
+        [28,'¿Y por qué se angustian por la ropa? Observen cómo crecen las flores del campo: no trabajan ni hilan.'],
+        [29,'Les digo que ni siquiera Salomón, con toda su riqueza, se vistió como una de ellas.'],
+        [30,'Si Dios viste así la hierba del campo, que hoy crece y mañana se quema, ¿no hará mucho más por ustedes, hombres de poca fe?'],
+        [31,'Así que no se angustien preguntando: “¿Qué comeremos?”, “¿Qué beberemos?” o “¿Con qué nos vestiremos?”.'],
+        [32,'Quienes no conocen a Dios se afanan por todas esas cosas. Su Padre celestial sabe que ustedes las necesitan.'],
+        [33,'Busquen primero el Reino de Dios y su justicia, y todo lo demás se les dará por añadidura.'],
+        [34,'No se angustien por el día de mañana, porque el mañana traerá sus propias preocupaciones. A cada día le basta su propio trabajo».']
+      ]}
+    ]
   }
 ];
