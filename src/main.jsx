@@ -1,10 +1,18 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BookOpen, HeartHandshake, MessageCircle, Pause, Volume2, X, WifiOff } from 'lucide-react';
+import { readings } from './data/readings';
 import './styles.css';
 
 const APP_URL = 'https://kelphos-arkana.github.io/Un-momento-con-dios/';
 const SHARE_MESSAGE = '🙏 Te comparto Un momento con Dios, un espacio sencillo para acercarnos a la Palabra del Señor. Que Dios te bendiga. ❤️';
+const firstReading = readings[0];
+
+function getReadingText(reading) {
+  return reading.sections.map(section =>
+    section.title + '. ' + section.verses.map(([number, text]) => `Versículo ${number}. ${text}`).join(' ')
+  ).join(' ');
+}
 
 function App() {
   const [modal, setModal] = useState('');
@@ -42,32 +50,18 @@ function App() {
     if (!modal) return;
     const previouslyFocused = document.activeElement;
     dialogRef.current?.focus();
-
     const onKeyDown = (event) => {
-      if (event.key === 'Escape') {
-        setModal('');
-        return;
-      }
+      if (event.key === 'Escape') { setModal(''); return; }
       if (event.key !== 'Tab' || !dialogRef.current) return;
       const focusable = dialogRef.current.querySelectorAll(
         'button:not([disabled]), a[href], input:not([disabled]), [tabindex]:not([tabindex="-1"])'
       );
-      if (!focusable.length) {
-        event.preventDefault();
-        dialogRef.current.focus();
-        return;
-      }
+      if (!focusable.length) { event.preventDefault(); dialogRef.current.focus(); return; }
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     };
-
     window.addEventListener('keydown', onKeyDown);
     return () => {
       window.removeEventListener('keydown', onKeyDown);
@@ -75,11 +69,8 @@ function App() {
     };
   }, [modal]);
 
-  function speakNotice() {
-    if (!('speechSynthesis' in window)) {
-      setModal('audio');
-      return;
-    }
+  function speakReading() {
+    if (!('speechSynthesis' in window)) { setModal('audio'); return; }
     if (window.speechSynthesis.paused) {
       window.speechSynthesis.resume();
       setPlaying(true);
@@ -90,19 +81,20 @@ function App() {
       setPlaying(false);
       return;
     }
-    const message = 'Estamos preparando las lecturas católicas autorizadas para esta aplicación. Muy pronto podrás escuchar aquí el Evangelio del día.';
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(message);
+    const utterance = new SpeechSynthesisUtterance(
+      `${firstReading.book}, ${firstReading.chapter}. ${getReadingText(firstReading)}`
+    );
     utterance.lang = 'es-MX';
     utterance.rate = 0.88;
     utterance.onend = () => setPlaying(false);
     utterance.onerror = () => setPlaying(false);
+    window.speechSynthesis.cancel();
     window.speechSynthesis.speak(utterance);
     setPlaying(true);
   }
 
   async function shareApp() {
-    const text = `${SHARE_MESSAGE}\n${APP_URL}`;
+    const text = `${SHARE_MESSAGE}\\n${APP_URL}`;
     if (navigator.share) {
       try { await navigator.share({ title: 'Un momento con Dios', text: SHARE_MESSAGE, url: APP_URL }); return; }
       catch (error) { if (error?.name === 'AbortError') return; }
@@ -126,7 +118,7 @@ function App() {
           <p>Un espacio de paz para tu día</p>
         </header>
 
-        {!online && <div className="connection-note" role="status"><WifiOff size={18} /> Estás sin conexión. Algunas funciones pueden no estar disponibles.</div>}
+        {!online && <div className="connection-note" role="status"><WifiOff size={18} /> Estás sin conexión. La lectura disponible sigue funcionando.</div>}
 
         <div className="hero-art" role="img" aria-label="Una cruz iluminada por una luz cálida">
           <div className="sun-glow" />
@@ -136,22 +128,22 @@ function App() {
 
         <section className="reading-heading" aria-labelledby="reading-title">
           <span className="eyebrow">UN MOMENTO DE FE</span>
-          <h2 id="reading-title">El Evangelio de hoy</h2>
+          <h2 id="reading-title">Una lectura del Evangelio</h2>
           <p className="date">{today}</p>
         </section>
 
         <section className="preparation-card" aria-live="polite">
           <span className="preparation-icon" aria-hidden="true">📖</span>
           <div>
-            <h3>Estamos preparando las lecturas</h3>
-            <p>Queremos ofrecerte el Evangelio católico correcto, con una traducción autorizada. Muy pronto estará aquí.</p>
+            <h3>{firstReading.book}</h3>
+            <p>{firstReading.title}. {firstReading.reference}. Una selección para comenzar nuestro recorrido por los Evangelios.</p>
           </div>
         </section>
 
         <div className="actions">
-          <button className="action-button listen" onClick={speakNotice} aria-pressed={playing}>
+          <button className="action-button listen" onClick={speakReading} aria-pressed={playing}>
             {playing ? <Pause size={29} /> : <Volume2 size={30} />}
-            <span>{playing ? 'PAUSAR AVISO' : 'ESCUCHAR AVISO'}</span>
+            <span>{playing ? 'PAUSAR LECTURA' : 'ESCUCHAR EL EVANGELIO'}</span>
           </button>
           <button className="action-button read" onClick={() => setModal('reading')}>
             <BookOpen size={29} />
@@ -175,13 +167,24 @@ function App() {
 
       {modal && (
         <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setModal(''); }}>
-          <section className="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabIndex={-1} ref={dialogRef}>
+          <section className={`modal ${modal === 'reading' ? 'reading-modal' : ''}`} role="dialog" aria-modal="true" aria-labelledby="modal-title" tabIndex={-1} ref={dialogRef}>
             <button className="close" onClick={() => setModal('')} aria-label="Cerrar ventana"><X /></button>
             {modal === 'reading' && <>
-              <span className="eyebrow">EL EVANGELIO DE HOY</span>
-              <h2 id="modal-title">Estamos preparando tu lectura</h2>
-              <p className="reading-text">Estamos trabajando para incluir las lecturas católicas correspondientes al calendario litúrgico de México, utilizando una traducción cuyo uso esté autorizado.</p>
-              <p className="notice">No mostraremos textos inventados ni traducciones sin permiso. Esta sección se actualizará cuando la fuente esté confirmada.</p>
+              <span className="eyebrow">LECTURA DEL EVANGELIO</span>
+              <h2 id="modal-title">{firstReading.book}</h2>
+              <h3 className="reading-subtitle">{firstReading.chapter}: {firstReading.title}</h3>
+              <p className="reading-reference">{firstReading.reference}</p>
+              <div className="scripture-content">
+                {firstReading.sections.map((section) => (
+                  <section className="scripture-section" key={section.title}>
+                    <h3>{section.title}</h3>
+                    {section.verses.map(([number, text]) => (
+                      <p className="scripture-verse" key={number}><sup>{number}</sup> {text}</p>
+                    ))}
+                  </section>
+                ))}
+              </div>
+              <p className="source-note">Texto de referencia: Biblia de Scío de San Miguel (1790–1793). Adaptación propia al español actual. No es el leccionario litúrgico oficial.</p>
             </>}
             {modal === 'donate' && <>
               <span className="eyebrow">GRACIAS POR TU GENEROSIDAD</span>
