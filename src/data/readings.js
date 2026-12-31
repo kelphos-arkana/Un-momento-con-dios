@@ -2595,4 +2595,462 @@ export const readings = [
     }
   ]
 }
+,
+{
+  id: "lucas-19",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 19",
+  reference: "Lucas 19, 1-48",
+  title: "Jesús busca a quien estaba perdido",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "Jesús y Zaqueo",
+      verses: [
+        [
+          1,
+          "Jesús entró en Jericó y atravesaba la ciudad."
+        ],
+        [
+          2,
+          "Allí vivía un hombre llamado Zaqueo, jefe de los cobradores de impuestos y muy rico."
+        ],
+        [
+          3,
+          "Quería ver quién era Jesús, pero no podía a causa de la multitud, porque era de baja estatura."
+        ],
+        [
+          4,
+          "Entonces corrió adelante y se subió a un árbol sicómoro para verlo, pues Jesús iba a pasar por allí."
+        ],
+        [
+          5,
+          "Cuando Jesús llegó a aquel lugar, levantó la mirada y le dijo: «Zaqueo, baja pronto, porque hoy debo hospedarme en tu casa»."
+        ],
+        [
+          6,
+          "Él bajó enseguida y lo recibió con alegría."
+        ],
+        [
+          7,
+          "Al verlo, todos murmuraban: «Ha ido a hospedarse en casa de un pecador»."
+        ],
+        [
+          8,
+          "Zaqueo se puso de pie y dijo al Señor: «Mira, Señor, voy a dar a los pobres la mitad de mis bienes; y si he defraudado a alguien, le devolveré cuatro veces más»."
+        ],
+        [
+          9,
+          "Jesús le dijo: «Hoy ha llegado la salvación a esta casa, porque también este hombre es hijo de Abraham."
+        ],
+        [
+          10,
+          "El Hijo del hombre vino a buscar y salvar lo que estaba perdido»."
+        ]
+      ]
+    },
+    {
+      title: "La parábola de las monedas",
+      verses: [
+        [
+          11,
+          "Mientras la gente escuchaba estas palabras, Jesús añadió una parábola, porque estaba cerca de Jerusalén y ellos pensaban que el Reino de Dios se manifestaría de un momento a otro."
+        ],
+        [
+          12,
+          "Les dijo: «Un hombre de familia noble se fue a un país lejano para recibir la dignidad real y regresar después."
+        ],
+        [
+          13,
+          "Llamó a diez de sus servidores, entregó a cada uno una moneda de gran valor y les dijo: “Negocien con esto mientras regreso”."
+        ],
+        [
+          14,
+          "Pero sus compatriotas lo odiaban y enviaron una delegación detrás de él para decir: “No queremos que este hombre reine sobre nosotros”."
+        ],
+        [
+          15,
+          "Cuando regresó, después de recibir la dignidad real, mandó llamar a los servidores a quienes había entregado el dinero, para saber cuánto había ganado cada uno."
+        ],
+        [
+          16,
+          "Se presentó el primero y dijo: “Señor, tu moneda ha producido diez más”."
+        ],
+        [
+          17,
+          "El rey le respondió: “Muy bien, servidor bueno; como has sido fiel en lo poco, recibe autoridad sobre diez ciudades”."
+        ],
+        [
+          18,
+          "Llegó el segundo y dijo: “Señor, tu moneda ha producido cinco más”."
+        ],
+        [
+          19,
+          "También a este le dijo: “Tú estarás al frente de cinco ciudades”."
+        ],
+        [
+          20,
+          "Llegó otro y dijo: “Señor, aquí está tu moneda; la guardé envuelta en un pañuelo."
+        ],
+        [
+          21,
+          "Tenía miedo de ti, porque eres un hombre exigente: recoges lo que no depositaste y cosechas lo que no sembraste”."
+        ],
+        [
+          22,
+          "El rey le respondió: “Te juzgaré por tus propias palabras, servidor malo. Sabías que soy exigente, que recojo lo que no deposité y cosecho lo que no sembré."
+        ],
+        [
+          23,
+          "Entonces, ¿por qué no pusiste mi dinero en el banco? A mi regreso lo habría recibido con intereses”."
+        ],
+        [
+          24,
+          "Y dijo a los presentes: “Quítenle la moneda y dénsela al que tiene diez”."
+        ],
+        [
+          25,
+          "Ellos le dijeron: “Señor, ¡ya tiene diez monedas!”."
+        ],
+        [
+          26,
+          "El rey respondió: “Les digo que al que tiene se le dará más, pero al que no tiene se le quitará incluso lo que cree tener."
+        ],
+        [
+          27,
+          "En cuanto a mis enemigos, los que no quisieron que yo reinara sobre ellos, tráiganlos aquí y mátenlos en mi presencia”»."
+        ]
+      ]
+    },
+    {
+      title: "La entrada de Jesús en Jerusalén",
+      verses: [
+        [
+          28,
+          "Después de decir esto, Jesús siguió adelante, subiendo hacia Jerusalén."
+        ],
+        [
+          29,
+          "Cuando se acercó a Betfagé y Betania, junto al monte llamado de los Olivos, envió a dos discípulos,"
+        ],
+        [
+          30,
+          "diciéndoles: «Vayan al pueblo que está enfrente. Al entrar encontrarán un burrito atado, que nadie ha montado todavía. Desátenlo y tráiganlo."
+        ],
+        [
+          31,
+          "Si alguien les pregunta por qué lo desatan, respondan: “El Señor lo necesita”»."
+        ],
+        [
+          32,
+          "Los enviados fueron y encontraron todo como Jesús les había dicho."
+        ],
+        [
+          33,
+          "Mientras desataban el burrito, sus dueños les preguntaron: «¿Por qué lo desatan?»."
+        ],
+        [
+          34,
+          "Ellos respondieron: «El Señor lo necesita»."
+        ],
+        [
+          35,
+          "Lo llevaron a Jesús, pusieron sus mantos sobre el animal y ayudaron a Jesús a montar."
+        ],
+        [
+          36,
+          "Mientras avanzaba, la gente extendía sus mantos por el camino."
+        ],
+        [
+          37,
+          "Al acercarse a la bajada del monte de los Olivos, toda la multitud de discípulos comenzó a alabar a Dios con alegría y en voz alta por todos los milagros que había visto."
+        ],
+        [
+          38,
+          "Decían: «¡Bendito el Rey que viene en nombre del Señor! ¡Paz en el cielo y gloria en las alturas!»."
+        ],
+        [
+          39,
+          "Algunos fariseos que estaban entre la multitud dijeron a Jesús: «Maestro, reprende a tus discípulos»."
+        ],
+        [
+          40,
+          "Él respondió: «Les digo que, si ellos callaran, gritarían las piedras»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús llora por Jerusalén",
+      verses: [
+        [
+          41,
+          "Cuando Jesús estuvo cerca y vio la ciudad, lloró por ella."
+        ],
+        [
+          42,
+          "Dijo: «¡Si al menos hoy comprendieras lo que puede darte la paz! Pero ahora está oculto a tus ojos."
+        ],
+        [
+          43,
+          "Llegarán días en que tus enemigos levantarán un cerco contra ti, te rodearán y te estrecharán por todas partes."
+        ],
+        [
+          44,
+          "Te derribarán junto con tus hijos que están dentro de ti; no dejarán piedra sobre piedra, porque no reconociste el tiempo en que Dios vino a visitarte»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús expulsa a los vendedores del templo",
+      verses: [
+        [
+          45,
+          "Jesús entró en el templo y comenzó a expulsar a los vendedores."
+        ],
+        [
+          46,
+          "Les dijo: «Está escrito: Mi casa será casa de oración; pero ustedes la han convertido en una cueva de ladrones»."
+        ],
+        [
+          47,
+          "Todos los días enseñaba en el templo. Los sumos sacerdotes, los escribas y los principales del pueblo buscaban la manera de matarlo,"
+        ],
+        [
+          48,
+          "pero no encontraban cómo hacerlo, porque todo el pueblo estaba pendiente de sus palabras."
+        ]
+      ]
+    }
+  ]
+},
+{
+  id: "lucas-20",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 20",
+  reference: "Lucas 20, 1-47",
+  title: "La autoridad de Jesús y la vida eterna",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "La autoridad de Jesús",
+      verses: [
+        [
+          1,
+          "Un día, mientras Jesús enseñaba al pueblo en el templo y anunciaba la Buena Noticia, se presentaron los sumos sacerdotes, los escribas y los ancianos."
+        ],
+        [
+          2,
+          "Le preguntaron: «Dinos, ¿con qué autoridad haces estas cosas? ¿Quién te dio esa autoridad?»."
+        ],
+        [
+          3,
+          "Jesús les respondió: «Yo también les haré una pregunta. Díganme:"
+        ],
+        [
+          4,
+          "el bautismo de Juan, ¿venía de Dios o de los hombres?»."
+        ],
+        [
+          5,
+          "Ellos discutían entre sí: «Si decimos que venía de Dios, preguntará por qué no le creímos."
+        ],
+        [
+          6,
+          "Y si decimos que venía de los hombres, todo el pueblo nos apedreará, porque está convencido de que Juan era profeta»."
+        ],
+        [
+          7,
+          "Así que respondieron que no sabían de dónde venía."
+        ],
+        [
+          8,
+          "Jesús les dijo: «Tampoco yo les diré con qué autoridad hago estas cosas»."
+        ]
+      ]
+    },
+    {
+      title: "La parábola de los viñadores",
+      verses: [
+        [
+          9,
+          "Entonces Jesús contó al pueblo esta parábola: «Un hombre plantó una viña, la arrendó a unos viñadores y se fue de viaje por mucho tiempo."
+        ],
+        [
+          10,
+          "A su debido tiempo envió un servidor para que los viñadores le entregaran parte del fruto de la viña. Pero ellos lo golpearon y lo despidieron con las manos vacías."
+        ],
+        [
+          11,
+          "Envió a otro servidor, pero también lo golpearon, lo insultaron y lo despidieron sin nada."
+        ],
+        [
+          12,
+          "Envió a un tercero, y también a este lo hirieron y lo echaron."
+        ],
+        [
+          13,
+          "Entonces el dueño de la viña pensó: “¿Qué haré? Enviaré a mi hijo querido; quizá a él sí lo respeten”."
+        ],
+        [
+          14,
+          "Pero los viñadores, al verlo, se dijeron: “Este es el heredero. Matémoslo para que la herencia sea nuestra”."
+        ],
+        [
+          15,
+          "Lo sacaron de la viña y lo mataron. ¿Qué hará con ellos el dueño de la viña?"
+        ],
+        [
+          16,
+          "Vendrá, acabará con esos viñadores y entregará la viña a otros». Al oírlo, dijeron: «¡Que eso nunca suceda!»."
+        ],
+        [
+          17,
+          "Pero Jesús los miró y dijo: «Entonces, ¿qué significa lo que está escrito: La piedra que rechazaron los constructores se ha convertido en la piedra principal?"
+        ],
+        [
+          18,
+          "Todo el que caiga sobre esa piedra quedará destrozado, y aquel sobre quien ella caiga será aplastado»."
+        ],
+        [
+          19,
+          "Los escribas y los sumos sacerdotes comprendieron que la parábola se refería a ellos y querían detenerlo en aquel momento, pero tuvieron miedo del pueblo."
+        ]
+      ]
+    },
+    {
+      title: "El impuesto al César",
+      verses: [
+        [
+          20,
+          "Entonces se pusieron a vigilarlo y enviaron espías que fingían ser personas honradas, para sorprenderlo en alguna palabra y entregarlo a la autoridad del gobernador."
+        ],
+        [
+          21,
+          "Le preguntaron: «Maestro, sabemos que hablas y enseñas con rectitud, que no te dejas llevar por las apariencias y que enseñas con verdad el camino de Dios."
+        ],
+        [
+          22,
+          "¿Nos está permitido pagar el impuesto al César o no?»."
+        ],
+        [
+          23,
+          "Jesús se dio cuenta de su engaño y les dijo:"
+        ],
+        [
+          24,
+          "«Muéstrenme una moneda. ¿De quién son la imagen y la inscripción?». Ellos respondieron: «Del César»."
+        ],
+        [
+          25,
+          "Entonces les dijo: «Den al César lo que es del César y a Dios lo que es de Dios»."
+        ],
+        [
+          26,
+          "No pudieron sorprenderlo en ninguna palabra delante del pueblo; admirados por su respuesta, guardaron silencio."
+        ]
+      ]
+    },
+    {
+      title: "La resurrección de los muertos",
+      verses: [
+        [
+          27,
+          "Se acercaron algunos saduceos, que niegan la resurrección, y le preguntaron:"
+        ],
+        [
+          28,
+          "«Maestro, Moisés nos dejó escrito que, si un hombre casado muere sin hijos, su hermano debe casarse con la viuda para dar descendencia al difunto."
+        ],
+        [
+          29,
+          "Había siete hermanos. El primero se casó y murió sin hijos."
+        ],
+        [
+          30,
+          "El segundo se casó con la viuda,"
+        ],
+        [
+          31,
+          "y después el tercero. Lo mismo hicieron los siete: murieron sin dejar hijos."
+        ],
+        [
+          32,
+          "Finalmente murió también la mujer."
+        ],
+        [
+          33,
+          "En la resurrección, ¿de cuál de ellos será esposa, si los siete estuvieron casados con ella?»."
+        ],
+        [
+          34,
+          "Jesús les respondió: «En este mundo los hombres y las mujeres se casan,"
+        ],
+        [
+          35,
+          "pero quienes sean considerados dignos de participar en el mundo futuro y en la resurrección de los muertos no se casarán,"
+        ],
+        [
+          36,
+          "porque ya no podrán morir. Serán como los ángeles y serán hijos de Dios, porque habrán resucitado."
+        ],
+        [
+          37,
+          "Y que los muertos resucitan lo enseñó también Moisés en el pasaje de la zarza, cuando llama al Señor Dios de Abraham, Dios de Isaac y Dios de Jacob."
+        ],
+        [
+          38,
+          "Él no es Dios de muertos, sino de vivos, porque para él todos viven»."
+        ],
+        [
+          39,
+          "Algunos escribas dijeron: «Maestro, has respondido bien»."
+        ],
+        [
+          40,
+          "Y ya no se atrevieron a hacerle más preguntas."
+        ]
+      ]
+    },
+    {
+      title: "El Mesías, hijo de David y Señor",
+      verses: [
+        [
+          41,
+          "Jesús les preguntó: «¿Cómo pueden decir que el Mesías es hijo de David?"
+        ],
+        [
+          42,
+          "Porque el mismo David dice en el libro de los Salmos: El Señor dijo a mi Señor: Siéntate a mi derecha,"
+        ],
+        [
+          43,
+          "hasta que ponga a tus enemigos como estrado de tus pies."
+        ],
+        [
+          44,
+          "David lo llama Señor; entonces, ¿cómo puede ser su hijo?»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús advierte contra los escribas",
+      verses: [
+        [
+          45,
+          "Mientras todo el pueblo lo escuchaba, Jesús dijo a sus discípulos:"
+        ],
+        [
+          46,
+          "«Cuídense de los escribas, que disfrutan paseándose con ropas elegantes, les gusta recibir saludos en las plazas y ocupar los primeros asientos en las sinagogas y los lugares de honor en los banquetes."
+        ],
+        [
+          47,
+          "Se aprovechan de las viudas y, para disimularlo, hacen largas oraciones. Recibirán un castigo más severo»."
+        ]
+      ]
+    }
+  ]
+}
 ];
