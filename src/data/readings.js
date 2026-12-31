@@ -3576,5 +3576,854 @@ export const readings = [
       ]
     }
   ]
+},
+{
+  "id": "lucas-23",
+  "book": "Evangelio según san Lucas",
+  "chapter": "Capítulo 23",
+  "reference": "Lucas 23, 1-56",
+  "title": "Jesús es condenado y entrega su vida",
+  "source": "Biblia de Scío de San Miguel (1790-1793)",
+  "adaptation": "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  "sections": [
+    {
+      "title": "Jesús ante Pilato y Herodes",
+      "verses": [
+        [
+          1,
+          "Entonces todos se levantaron y llevaron a Jesús ante Pilato."
+        ],
+        [
+          2,
+          "Comenzaron a acusarlo de alborotar a la nación, oponerse a los impuestos al César y proclamarse Mesías y rey."
+        ],
+        [
+          3,
+          "Pilato le preguntó: «¿Eres tú el rey de los judíos?». Jesús respondió: «Tú lo dices»."
+        ],
+        [
+          4,
+          "Pilato dijo a los sumos sacerdotes y a la multitud: «No encuentro ningún delito en este hombre»."
+        ],
+        [
+          5,
+          "Pero ellos insistían: «Alborota al pueblo enseñando por toda Judea, desde Galilea hasta aquí»."
+        ],
+        [
+          6,
+          "Al oír esto, Pilato preguntó si Jesús era galileo."
+        ],
+        [
+          7,
+          "Cuando supo que pertenecía a la jurisdicción de Herodes, se lo envió, pues Herodes también estaba en Jerusalén."
+        ],
+        [
+          8,
+          "Herodes se alegró mucho al verlo, porque hacía tiempo que deseaba conocerlo y esperaba verlo realizar algún milagro."
+        ],
+        [
+          9,
+          "Le hizo muchas preguntas, pero Jesús no le respondió."
+        ],
+        [
+          10,
+          "Los sumos sacerdotes y los escribas estaban allí y lo acusaban con insistencia."
+        ],
+        [
+          11,
+          "Herodes y sus soldados lo trataron con desprecio, se burlaron de él, le pusieron un manto elegante y lo enviaron de nuevo a Pilato."
+        ],
+        [
+          12,
+          "Aquel día Herodes y Pilato, que antes eran enemigos, se hicieron amigos."
+        ],
+        [
+          13,
+          "Pilato reunió a los sumos sacerdotes, a las autoridades y al pueblo."
+        ],
+        [
+          14,
+          "Les dijo: «Me han presentado a este hombre como alguien que incita al pueblo a la rebelión. Lo he interrogado y no he encontrado en él ninguno de los delitos de que lo acusan."
+        ],
+        [
+          15,
+          "Tampoco Herodes, pues nos lo ha devuelto. Está claro que no ha hecho nada que merezca la muerte."
+        ],
+        [
+          16,
+          "Por eso lo castigaré y lo dejaré en libertad»."
+        ],
+        [
+          17,
+          "En cada fiesta Pilato debía soltarles un preso."
+        ],
+        [
+          18,
+          "Pero todos gritaron: «¡Fuera con ese! ¡Suéltanos a Barrabás!»."
+        ],
+        [
+          19,
+          "Barrabás había sido encarcelado por una revuelta en la ciudad y por homicidio."
+        ],
+        [
+          20,
+          "Pilato, que quería liberar a Jesús, les habló de nuevo."
+        ],
+        [
+          21,
+          "Pero ellos gritaban: «¡Crucifícalo! ¡Crucifícalo!»."
+        ],
+        [
+          22,
+          "Por tercera vez les preguntó: «¿Qué mal ha hecho? No encuentro en él ningún delito que merezca la muerte. Lo castigaré y lo soltaré»."
+        ],
+        [
+          23,
+          "Pero ellos insistían a grandes voces, exigiendo que fuera crucificado. Sus gritos se imponían."
+        ],
+        [
+          24,
+          "Pilato decidió concederles lo que pedían:"
+        ],
+        [
+          25,
+          "soltó al hombre encarcelado por revuelta y homicidio, y entregó a Jesús a la voluntad de ellos."
+        ]
+      ]
+    },
+    {
+      "title": "Camino del Calvario",
+      "verses": [
+        [
+          26,
+          "Cuando se lo llevaban, detuvieron a un hombre llamado Simón, de Cirene, que venía del campo, y le cargaron la cruz para que la llevara detrás de Jesús."
+        ],
+        [
+          27,
+          "Lo seguía una gran multitud del pueblo y muchas mujeres que lloraban y se lamentaban por él."
+        ],
+        [
+          28,
+          "Jesús se volvió hacia ellas y les dijo: «Hijas de Jerusalén, no lloren por mí; lloren más bien por ustedes y por sus hijos."
+        ],
+        [
+          29,
+          "Porque llegarán días en que se dirá: “Felices las estériles, los vientres que no dieron a luz y los pechos que no amamantaron”."
+        ],
+        [
+          30,
+          "Entonces comenzarán a decir a las montañas: “Caigan sobre nosotros”, y a las colinas: “Cúbrannos”."
+        ],
+        [
+          31,
+          "Porque si esto hacen con el árbol verde, ¿qué no harán con el seco?»."
+        ],
+        [
+          32,
+          "Con Jesús llevaban también a otros dos hombres, criminales, para ejecutarlos."
+        ]
+      ]
+    },
+    {
+      "title": "La crucifixión y muerte de Jesús",
+      "verses": [
+        [
+          33,
+          "Cuando llegaron al lugar llamado «La Calavera», lo crucificaron allí junto con los criminales: uno a su derecha y otro a su izquierda."
+        ],
+        [
+          34,
+          "Jesús decía: «Padre, perdónalos, porque no saben lo que hacen». Después se repartieron sus ropas echándolas a suertes."
+        ],
+        [
+          35,
+          "El pueblo permanecía mirando. Las autoridades se burlaban y decían: «Salvó a otros; que se salve a sí mismo, si es el Mesías de Dios, el Elegido»."
+        ],
+        [
+          36,
+          "También los soldados se burlaban de él. Se acercaban para ofrecerle vinagre"
+        ],
+        [
+          37,
+          "y decían: «Si eres el rey de los judíos, sálvate a ti mismo»."
+        ],
+        [
+          38,
+          "Sobre él había un letrero que decía: «Este es el rey de los judíos»."
+        ],
+        [
+          39,
+          "Uno de los criminales crucificados lo insultaba: «¿No eres tú el Mesías? Sálvate a ti mismo y a nosotros»."
+        ],
+        [
+          40,
+          "Pero el otro lo reprendió: «¿Ni siquiera temes a Dios, tú que sufres la misma condena?"
+        ],
+        [
+          41,
+          "Nosotros la recibimos justamente, porque pagamos por nuestros actos; pero este no ha hecho nada malo»."
+        ],
+        [
+          42,
+          "Y añadió: «Jesús, acuérdate de mí cuando llegues a tu Reino»."
+        ],
+        [
+          43,
+          "Jesús le respondió: «Te aseguro que hoy estarás conmigo en el paraíso»."
+        ],
+        [
+          44,
+          "Era cerca del mediodía y la oscuridad cubrió toda la región hasta las tres de la tarde."
+        ],
+        [
+          45,
+          "El sol se oscureció y la cortina del templo se rasgó por la mitad."
+        ],
+        [
+          46,
+          "Entonces Jesús gritó con voz fuerte: «Padre, en tus manos encomiendo mi espíritu». Y al decir esto, expiró."
+        ],
+        [
+          47,
+          "El centurión, al ver lo sucedido, glorificó a Dios y dijo: «Verdaderamente este hombre era justo»."
+        ],
+        [
+          48,
+          "Y toda la multitud que se había reunido para presenciar el espectáculo, al ver lo ocurrido, regresó golpeándose el pecho."
+        ],
+        [
+          49,
+          "Todos los que conocían a Jesús, y las mujeres que lo habían seguido desde Galilea, permanecían a distancia observando estas cosas."
+        ]
+      ]
+    },
+    {
+      "title": "La sepultura de Jesús",
+      "verses": [
+        [
+          50,
+          "Había un hombre llamado José, miembro del consejo, hombre bueno y justo,"
+        ],
+        [
+          51,
+          "que no había estado de acuerdo con la decisión ni con la actuación de los demás. Era de Arimatea, ciudad de Judea, y esperaba el Reino de Dios."
+        ],
+        [
+          52,
+          "Se presentó ante Pilato y pidió el cuerpo de Jesús."
+        ],
+        [
+          53,
+          "Después lo bajó de la cruz, lo envolvió en una sábana y lo colocó en un sepulcro excavado en la roca, donde todavía no habían enterrado a nadie."
+        ],
+        [
+          54,
+          "Era el día de la Preparación y comenzaba el sábado."
+        ],
+        [
+          55,
+          "Las mujeres que habían acompañado a Jesús desde Galilea siguieron a José. Vieron el sepulcro y cómo colocaban allí el cuerpo."
+        ],
+        [
+          56,
+          "Después regresaron y prepararon aromas y perfumes. Durante el sábado descansaron, conforme al mandamiento."
+        ]
+      ]
+    }
+  ]
+},
+{
+  "id": "lucas-24",
+  "book": "Evangelio según san Lucas",
+  "chapter": "Capítulo 24",
+  "reference": "Lucas 24, 1-53",
+  "title": "La resurrección y la ascensión del Señor",
+  "source": "Biblia de Scío de San Miguel (1790-1793)",
+  "adaptation": "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  "sections": [
+    {
+      "title": "El sepulcro vacío",
+      "verses": [
+        [
+          1,
+          "El primer día de la semana, muy temprano, las mujeres fueron al sepulcro llevando los aromas que habían preparado."
+        ],
+        [
+          2,
+          "Encontraron removida la piedra que cerraba la entrada"
+        ],
+        [
+          3,
+          "y, al entrar, no hallaron el cuerpo del Señor Jesús."
+        ],
+        [
+          4,
+          "Estaban desconcertadas por esto, cuando se presentaron junto a ellas dos hombres con vestiduras resplandecientes."
+        ],
+        [
+          5,
+          "Como estaban llenas de temor e inclinaban el rostro hacia el suelo, ellos les dijeron: «¿Por qué buscan entre los muertos al que está vivo?"
+        ],
+        [
+          6,
+          "No está aquí: ha resucitado. Recuerden lo que les dijo cuando todavía estaba en Galilea:"
+        ],
+        [
+          7,
+          "“Es necesario que el Hijo del hombre sea entregado en manos de los pecadores, que sea crucificado y que resucite al tercer día”»."
+        ],
+        [
+          8,
+          "Entonces recordaron sus palabras."
+        ],
+        [
+          9,
+          "Al regresar del sepulcro, contaron todo esto a los Once y a los demás."
+        ],
+        [
+          10,
+          "Eran María Magdalena, Juana, María la madre de Santiago y las otras mujeres que estaban con ellas."
+        ],
+        [
+          11,
+          "Pero a los apóstoles les pareció que aquello era un relato sin sentido y no les creyeron."
+        ],
+        [
+          12,
+          "Sin embargo, Pedro se levantó y corrió al sepulcro. Se inclinó y vio solamente los lienzos. Luego regresó a casa, admirado por lo sucedido."
+        ]
+      ]
+    },
+    {
+      "title": "Los discípulos de Emaús",
+      "verses": [
+        [
+          13,
+          "Dos discípulos iban aquel mismo día a una aldea llamada Emaús, situada a unos sesenta estadios de Jerusalén."
+        ],
+        [
+          14,
+          "Conversaban sobre todo lo que había ocurrido."
+        ],
+        [
+          15,
+          "Mientras hablaban y discutían, Jesús se acercó y caminó con ellos,"
+        ],
+        [
+          16,
+          "pero sus ojos estaban impedidos para reconocerlo."
+        ],
+        [
+          17,
+          "Él les preguntó: «¿De qué vienen hablando por el camino?». Ellos se detuvieron con el rostro triste."
+        ],
+        [
+          18,
+          "Uno de ellos, llamado Cleofás, le respondió: «¿Eres tú el único extranjero en Jerusalén que no sabe lo que ha pasado allí estos días?»."
+        ],
+        [
+          19,
+          "Él preguntó: «¿Qué cosa?». Ellos contestaron: «Lo de Jesús de Nazaret, que fue un profeta poderoso en obras y palabras delante de Dios y de todo el pueblo."
+        ],
+        [
+          20,
+          "Los sumos sacerdotes y nuestras autoridades lo entregaron para que lo condenaran a muerte y lo crucificaron."
+        ],
+        [
+          21,
+          "Nosotros esperábamos que él fuera quien liberaría a Israel. Pero ya van tres días desde que sucedió todo esto."
+        ],
+        [
+          22,
+          "Es verdad que algunas mujeres de nuestro grupo nos desconcertaron: fueron al sepulcro de madrugada,"
+        ],
+        [
+          23,
+          "y, al no encontrar su cuerpo, regresaron diciendo que habían visto una aparición de ángeles que afirmaban que él está vivo."
+        ],
+        [
+          24,
+          "Algunos de los nuestros fueron al sepulcro y lo encontraron tal como habían dicho las mujeres, pero a él no lo vieron»."
+        ],
+        [
+          25,
+          "Entonces Jesús les dijo: «¡Qué poco entienden y cuánto les cuesta creer lo que anunciaron los profetas!"
+        ],
+        [
+          26,
+          "¿No era necesario que el Mesías padeciera todo esto para entrar en su gloria?»."
+        ],
+        [
+          27,
+          "Y comenzando por Moisés y siguiendo por todos los profetas, les explicó lo que se refería a él en las Escrituras."
+        ],
+        [
+          28,
+          "Al acercarse a la aldea adonde iban, Jesús hizo como si siguiera adelante."
+        ],
+        [
+          29,
+          "Pero ellos insistieron: «Quédate con nosotros, porque ya es tarde y el día se acaba». Y entró para quedarse con ellos."
+        ],
+        [
+          30,
+          "Cuando estaba a la mesa, tomó el pan, pronunció la bendición, lo partió y se lo dio."
+        ],
+        [
+          31,
+          "Entonces se les abrieron los ojos y lo reconocieron, pero él desapareció de su vista."
+        ],
+        [
+          32,
+          "Se dijeron uno al otro: «¿No ardía nuestro corazón mientras nos hablaba por el camino y nos explicaba las Escrituras?»."
+        ],
+        [
+          33,
+          "En ese mismo momento se levantaron y regresaron a Jerusalén. Encontraron reunidos a los Once y a sus compañeros,"
+        ],
+        [
+          34,
+          "que decían: «¡Es verdad! El Señor ha resucitado y se ha aparecido a Simón»."
+        ],
+        [
+          35,
+          "Ellos, por su parte, contaron lo que les había pasado por el camino y cómo lo habían reconocido al partir el pan."
+        ]
+      ]
+    },
+    {
+      "title": "Jesús se aparece y asciende al cielo",
+      "verses": [
+        [
+          36,
+          "Mientras hablaban de estas cosas, Jesús se presentó en medio de ellos y les dijo: «La paz esté con ustedes»."
+        ],
+        [
+          37,
+          "Ellos, llenos de temor y sobresalto, creían ver un espíritu."
+        ],
+        [
+          38,
+          "Pero él les dijo: «¿Por qué están turbados? ¿Por qué surgen dudas en su corazón?"
+        ],
+        [
+          39,
+          "Miren mis manos y mis pies: soy yo mismo. Tóquenme y vean; un espíritu no tiene carne ni huesos, como ven que yo tengo»."
+        ],
+        [
+          40,
+          "Al decir esto, les mostró las manos y los pies."
+        ],
+        [
+          41,
+          "Como todavía no terminaban de creer, llenos de alegría y asombro, les preguntó: «¿Tienen aquí algo para comer?»."
+        ],
+        [
+          42,
+          "Le ofrecieron un trozo de pescado asado."
+        ],
+        [
+          43,
+          "Él lo tomó y comió delante de ellos."
+        ],
+        [
+          44,
+          "Después les dijo: «Esto es lo que les decía cuando todavía estaba con ustedes: era necesario que se cumpliera todo lo escrito acerca de mí en la Ley de Moisés, los Profetas y los Salmos»."
+        ],
+        [
+          45,
+          "Entonces les abrió la inteligencia para que comprendieran las Escrituras."
+        ],
+        [
+          46,
+          "Y añadió: «Así estaba escrito: el Mesías debía padecer y resucitar de entre los muertos al tercer día,"
+        ],
+        [
+          47,
+          "y en su nombre se anunciaría a todos los pueblos la conversión para el perdón de los pecados, comenzando por Jerusalén."
+        ],
+        [
+          48,
+          "Ustedes son testigos de estas cosas."
+        ],
+        [
+          49,
+          "Yo les enviaré lo que mi Padre prometió. Permanezcan en la ciudad hasta que sean revestidos de la fuerza que viene de lo alto»."
+        ],
+        [
+          50,
+          "Después los llevó cerca de Betania y, levantando las manos, los bendijo."
+        ],
+        [
+          51,
+          "Mientras los bendecía, se separó de ellos y fue llevado al cielo."
+        ],
+        [
+          52,
+          "Ellos lo adoraron y regresaron a Jerusalén llenos de alegría."
+        ],
+        [
+          53,
+          "Y permanecían continuamente en el templo bendiciendo a Dios."
+        ]
+      ]
+    }
+  ]
+},
+{
+  "id": "juan-1",
+  "book": "Evangelio según san Juan",
+  "chapter": "Capítulo 1",
+  "reference": "Juan 1, 1-51",
+  "title": "El Verbo de Dios y los primeros discípulos",
+  "source": "Biblia de Scío de San Miguel (1790-1793)",
+  "adaptation": "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  "sections": [
+    {
+      "title": "El Verbo se hizo carne",
+      "verses": [
+        [
+          1,
+          "En el principio existía el Verbo, y el Verbo estaba junto a Dios, y el Verbo era Dios."
+        ],
+        [
+          2,
+          "Él estaba en el principio junto a Dios."
+        ],
+        [
+          3,
+          "Todo fue hecho por medio de él, y sin él no se hizo nada de cuanto existe."
+        ],
+        [
+          4,
+          "En él estaba la vida, y la vida era la luz de los hombres."
+        ],
+        [
+          5,
+          "La luz brilla en las tinieblas, y las tinieblas no la vencieron."
+        ],
+        [
+          6,
+          "Hubo un hombre enviado por Dios, llamado Juan."
+        ],
+        [
+          7,
+          "Vino como testigo, para dar testimonio de la luz, a fin de que todos creyeran por medio de él."
+        ],
+        [
+          8,
+          "Él no era la luz, sino el testigo de la luz."
+        ],
+        [
+          9,
+          "El Verbo era la luz verdadera que ilumina a todo hombre que viene a este mundo."
+        ],
+        [
+          10,
+          "Estaba en el mundo, y el mundo fue hecho por medio de él, pero el mundo no lo reconoció."
+        ],
+        [
+          11,
+          "Vino a los suyos, y los suyos no lo recibieron."
+        ],
+        [
+          12,
+          "Pero a quienes lo recibieron y creyeron en su nombre les dio el poder de llegar a ser hijos de Dios."
+        ],
+        [
+          13,
+          "Estos no nacieron de la sangre, ni del deseo de la carne, ni de la voluntad humana, sino de Dios."
+        ],
+        [
+          14,
+          "Y el Verbo se hizo carne y habitó entre nosotros. Hemos contemplado su gloria, gloria que recibe del Padre como Hijo único, lleno de gracia y de verdad."
+        ],
+        [
+          15,
+          "Juan dio testimonio de él y proclamó: «Este es aquel de quien yo decía: el que viene después de mí está por delante de mí, porque existía antes que yo»."
+        ],
+        [
+          16,
+          "De su plenitud todos hemos recibido, gracia sobre gracia."
+        ],
+        [
+          17,
+          "Porque la Ley fue dada por medio de Moisés; la gracia y la verdad nos llegaron por Jesucristo."
+        ],
+        [
+          18,
+          "A Dios nadie lo ha visto jamás; el Hijo único, que está en el seno del Padre, él nos lo ha dado a conocer."
+        ]
+      ]
+    },
+    {
+      "title": "El testimonio de Juan Bautista",
+      "verses": [
+        [
+          19,
+          "Este es el testimonio de Juan, cuando los judíos enviaron desde Jerusalén sacerdotes y levitas para preguntarle: «¿Quién eres tú?»."
+        ],
+        [
+          20,
+          "Él confesó claramente: «Yo no soy el Mesías»."
+        ],
+        [
+          21,
+          "Le preguntaron: «¿Entonces qué? ¿Eres Elías?». Respondió: «No lo soy». «¿Eres el Profeta?». Contestó: «No»."
+        ],
+        [
+          22,
+          "Entonces le dijeron: «¿Quién eres? Tenemos que dar una respuesta a quienes nos enviaron. ¿Qué dices de ti mismo?»."
+        ],
+        [
+          23,
+          "Juan respondió con las palabras del profeta Isaías: «Yo soy la voz que grita en el desierto: preparen el camino del Señor»."
+        ],
+        [
+          24,
+          "Algunos enviados eran fariseos."
+        ],
+        [
+          25,
+          "Le preguntaron: «¿Por qué bautizas, si no eres el Mesías, ni Elías, ni el Profeta?»."
+        ],
+        [
+          26,
+          "Juan les respondió: «Yo bautizo con agua, pero en medio de ustedes hay uno a quien no conocen,"
+        ],
+        [
+          27,
+          "el que viene después de mí. Yo no soy digno de desatar la correa de su sandalia»."
+        ],
+        [
+          28,
+          "Esto sucedió en Betania, al otro lado del Jordán, donde Juan bautizaba."
+        ]
+      ]
+    },
+    {
+      "title": "El Cordero de Dios y los primeros discípulos",
+      "verses": [
+        [
+          29,
+          "Al día siguiente, Juan vio acercarse a Jesús y dijo: «Este es el Cordero de Dios, que quita el pecado del mundo."
+        ],
+        [
+          30,
+          "De él dije: “Después de mí viene un hombre que está por delante de mí, porque existía antes que yo”."
+        ],
+        [
+          31,
+          "Yo no lo conocía, pero vine a bautizar con agua para que él fuera manifestado a Israel»."
+        ],
+        [
+          32,
+          "Y Juan dio este testimonio: «Vi al Espíritu descender del cielo como una paloma y permanecer sobre él."
+        ],
+        [
+          33,
+          "Yo no lo conocía, pero el que me envió a bautizar con agua me dijo: “Aquel sobre quien veas descender y permanecer el Espíritu es quien bautiza con el Espíritu Santo”."
+        ],
+        [
+          34,
+          "Yo lo he visto y doy testimonio de que este es el Hijo de Dios»."
+        ],
+        [
+          35,
+          "Al día siguiente, Juan estaba allí otra vez con dos de sus discípulos."
+        ],
+        [
+          36,
+          "Al ver pasar a Jesús, dijo: «Este es el Cordero de Dios»."
+        ],
+        [
+          37,
+          "Los dos discípulos lo oyeron y siguieron a Jesús."
+        ],
+        [
+          38,
+          "Jesús se volvió y, al ver que lo seguían, les preguntó: «¿Qué buscan?». Ellos respondieron: «Rabí —que significa Maestro—, ¿dónde vives?»."
+        ],
+        [
+          39,
+          "Él les dijo: «Vengan y lo verán». Fueron, vieron dónde vivía y se quedaron con él aquel día. Era alrededor de las cuatro de la tarde."
+        ],
+        [
+          40,
+          "Uno de los dos que habían oído a Juan y seguido a Jesús era Andrés, hermano de Simón Pedro."
+        ],
+        [
+          41,
+          "Andrés encontró primero a su hermano Simón y le dijo: «Hemos encontrado al Mesías», que significa Cristo."
+        ],
+        [
+          42,
+          "Lo llevó a Jesús. Jesús lo miró y le dijo: «Tú eres Simón, hijo de Juan; te llamarás Cefas», que significa Pedro."
+        ],
+        [
+          43,
+          "Al día siguiente, Jesús decidió ir a Galilea. Encontró a Felipe y le dijo: «Sígueme»."
+        ],
+        [
+          44,
+          "Felipe era de Betsaida, la ciudad de Andrés y Pedro."
+        ],
+        [
+          45,
+          "Felipe encontró a Natanael y le dijo: «Hemos encontrado a aquel de quien escribieron Moisés en la Ley y los Profetas: Jesús, hijo de José, de Nazaret»."
+        ],
+        [
+          46,
+          "Natanael le preguntó: «¿De Nazaret puede salir algo bueno?». Felipe le respondió: «Ven y verás»."
+        ],
+        [
+          47,
+          "Cuando Jesús vio que Natanael se acercaba, dijo de él: «Este es un verdadero israelita, en quien no hay engaño»."
+        ],
+        [
+          48,
+          "Natanael le preguntó: «¿De dónde me conoces?». Jesús respondió: «Antes de que Felipe te llamara, cuando estabas debajo de la higuera, yo te vi»."
+        ],
+        [
+          49,
+          "Natanael exclamó: «Maestro, tú eres el Hijo de Dios, tú eres el Rey de Israel»."
+        ],
+        [
+          50,
+          "Jesús le respondió: «¿Crees porque te dije que te vi debajo de la higuera? Verás cosas mayores»."
+        ],
+        [
+          51,
+          "Y añadió: «En verdad les digo que verán el cielo abierto y a los ángeles de Dios subir y bajar sobre el Hijo del hombre»."
+        ]
+      ]
+    }
+  ]
+},
+{
+  "id": "juan-2",
+  "book": "Evangelio según san Juan",
+  "chapter": "Capítulo 2",
+  "reference": "Juan 2, 1-25",
+  "title": "Las bodas de Caná y el templo",
+  "source": "Biblia de Scío de San Miguel (1790-1793)",
+  "adaptation": "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  "sections": [
+    {
+      "title": "Las bodas de Caná",
+      "verses": [
+        [
+          1,
+          "Tres días después hubo una boda en Caná de Galilea, y estaba allí la madre de Jesús."
+        ],
+        [
+          2,
+          "También Jesús y sus discípulos fueron invitados a la boda."
+        ],
+        [
+          3,
+          "Como faltó el vino, la madre de Jesús le dijo: «No tienen vino»."
+        ],
+        [
+          4,
+          "Jesús respondió: «Mujer, ¿qué tenemos que ver tú y yo? Todavía no ha llegado mi hora»."
+        ],
+        [
+          5,
+          "Su madre dijo a los servidores: «Hagan lo que él les diga»."
+        ],
+        [
+          6,
+          "Había allí seis tinajas de piedra destinadas a las purificaciones de los judíos, cada una con capacidad para dos o tres medidas."
+        ],
+        [
+          7,
+          "Jesús dijo a los servidores: «Llenen de agua las tinajas». Y las llenaron hasta arriba."
+        ],
+        [
+          8,
+          "Entonces les dijo: «Saquen ahora un poco y llévenselo al encargado del banquete». Así lo hicieron."
+        ],
+        [
+          9,
+          "El encargado probó el agua convertida en vino. No sabía de dónde venía, aunque sí lo sabían los servidores que habían sacado el agua. Llamó al novio"
+        ],
+        [
+          10,
+          "y le dijo: «Todos sirven primero el vino bueno y, cuando los invitados ya han bebido bastante, el de menor calidad. Tú, en cambio, has guardado el vino bueno hasta ahora»."
+        ],
+        [
+          11,
+          "Este fue el primero de los signos de Jesús. Lo realizó en Caná de Galilea, manifestó su gloria y sus discípulos creyeron en él."
+        ],
+        [
+          12,
+          "Después bajó a Cafarnaúm con su madre, sus hermanos y sus discípulos, y permanecieron allí algunos días."
+        ]
+      ]
+    },
+    {
+      "title": "Jesús purifica el templo",
+      "verses": [
+        [
+          13,
+          "Como se acercaba la Pascua de los judíos, Jesús subió a Jerusalén."
+        ],
+        [
+          14,
+          "Encontró en el templo a vendedores de bueyes, ovejas y palomas, y a los cambistas sentados ante sus mesas."
+        ],
+        [
+          15,
+          "Hizo un látigo de cuerdas y expulsó a todos del templo, junto con las ovejas y los bueyes. Derribó las monedas de los cambistas y volcó sus mesas."
+        ],
+        [
+          16,
+          "A los vendedores de palomas les dijo: «Quiten esto de aquí. No conviertan la casa de mi Padre en un mercado»."
+        ],
+        [
+          17,
+          "Sus discípulos recordaron lo que está escrito: «El celo por tu casa me consume»."
+        ],
+        [
+          18,
+          "Los judíos le preguntaron: «¿Qué señal nos das para hacer esto?»."
+        ],
+        [
+          19,
+          "Jesús respondió: «Destruyan este templo y en tres días lo levantaré»."
+        ],
+        [
+          20,
+          "Ellos replicaron: «Se necesitaron cuarenta y seis años para construir este templo, ¿y tú lo levantarás en tres días?»."
+        ],
+        [
+          21,
+          "Pero él hablaba del templo de su cuerpo."
+        ],
+        [
+          22,
+          "Cuando resucitó de entre los muertos, sus discípulos recordaron que había dicho esto y creyeron en la Escritura y en la palabra de Jesús."
+        ]
+      ]
+    },
+    {
+      "title": "La fe de muchos",
+      "verses": [
+        [
+          23,
+          "Mientras Jesús estaba en Jerusalén durante la fiesta de Pascua, muchos creyeron en su nombre al ver los signos que realizaba."
+        ],
+        [
+          24,
+          "Pero Jesús no se confiaba a ellos, porque los conocía a todos"
+        ],
+        [
+          25,
+          "y no necesitaba que nadie le informara sobre las personas: él sabía lo que había en cada corazón."
+        ]
+      ]
+    }
+  ]
 }
 ];
