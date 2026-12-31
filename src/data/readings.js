@@ -784,5 +784,198 @@ export const readings = [
       ]}
     ]
   }
+,
+
+  {
+    id:'marcos-14', book:'Evangelio según san Marcos', chapter:'Capítulo 14',
+    reference:'Marcos 14, 1-72', title:'La última cena y la pasión de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La conspiración y la unción en Betania',verses:[
+        [1,'Faltaban dos días para la Pascua y la fiesta de los panes sin levadura. Los jefes de los sacerdotes y los escribas buscaban cómo arrestar a Jesús con engaños y matarlo.'],
+        [2,'Pero decían: «No durante la fiesta, para que no haya un alboroto entre el pueblo».'],
+        [3,'Mientras Jesús estaba en Betania, en casa de Simón el leproso, sentado a la mesa, llegó una mujer con un frasco de alabastro lleno de perfume de nardo puro y muy costoso. Rompió el frasco y derramó el perfume sobre la cabeza de Jesús.'],
+        [4,'Algunos se indignaron y se preguntaban: «¿Para qué desperdiciar así el perfume?'],
+        [5,'Podría haberse vendido por más de trescientos denarios y darse el dinero a los pobres». Y la reprendían.'],
+        [6,'Pero Jesús dijo: «Déjenla. ¿Por qué la molestan? Ha hecho una buena obra conmigo.'],
+        [7,'A los pobres siempre los tendrán con ustedes y podrán ayudarlos cuando quieran; pero a mí no siempre me tendrán.'],
+        [8,'Ella hizo lo que estaba a su alcance: se adelantó a ungir mi cuerpo para la sepultura.'],
+        [9,'Les aseguro que dondequiera que se anuncie el Evangelio por todo el mundo, también se contará lo que ella hizo, en memoria suya».'],
+        [10,'Judas Iscariote, uno de los Doce, fue a ver a los jefes de los sacerdotes para entregarles a Jesús.'],
+        [11,'Ellos se alegraron al oírlo y prometieron darle dinero. Judas buscaba una ocasión oportuna para entregarlo.']
+      ]},
+      {title:'La preparación de la Pascua y la última cena',verses:[
+        [12,'El primer día de los panes sin levadura, cuando se sacrificaba el cordero pascual, los discípulos preguntaron a Jesús: «¿Dónde quieres que vayamos a prepararte la cena de Pascua?».'],
+        [13,'Él envió a dos discípulos y les dijo: «Vayan a la ciudad. Allí encontrarán a un hombre que lleva un cántaro de agua. Síganlo.'],
+        [14,'Y donde entre, díganle al dueño de la casa: “El Maestro pregunta: ¿Dónde está la sala en la que voy a comer la Pascua con mis discípulos?”.'],
+        [15,'Él les mostrará una habitación grande, en la planta alta, preparada y amueblada. Preparen allí todo para nosotros».'],
+        [16,'Los discípulos fueron a la ciudad y encontraron todo tal como Jesús les había dicho; allí prepararon la Pascua.'],
+        [17,'Al llegar la tarde, Jesús fue con los Doce.'],
+        [18,'Mientras estaban a la mesa comiendo, Jesús dijo: «Les aseguro que uno de ustedes, que está comiendo conmigo, me entregará».'],
+        [19,'Ellos se entristecieron y comenzaron a preguntarle uno por uno: «¿Seré yo?».'],
+        [20,'Él les respondió: «Es uno de los Doce, el que moja conmigo el pan en el mismo plato.'],
+        [21,'El Hijo del hombre se va, como está escrito acerca de él; pero ¡ay de aquel que lo entrega! Más le valdría no haber nacido».'],
+        [22,'Mientras comían, Jesús tomó pan, pronunció la bendición, lo partió y se lo dio, diciendo: «Tomen; esto es mi cuerpo».'],
+        [23,'Después tomó una copa, dio gracias y se la entregó; todos bebieron de ella.'],
+        [24,'Y les dijo: «Esta es mi sangre de la alianza, que será derramada por muchos.'],
+        [25,'Les aseguro que ya no beberé del fruto de la vid hasta el día en que lo beba nuevo en el Reino de Dios».'],
+        [26,'Después de cantar el himno, salieron hacia el monte de los Olivos.']
+      ]},
+      {title:'Jesús anuncia la negación de Pedro',verses:[
+        [27,'Jesús les dijo: «Todos ustedes vacilarán esta noche, porque está escrito: “Heriré al pastor y las ovejas se dispersarán”.'],
+        [28,'Pero después de resucitar, iré delante de ustedes a Galilea».'],
+        [29,'Pedro le dijo: «Aunque todos vacilen, yo no lo haré».'],
+        [30,'Jesús le respondió: «Te aseguro que hoy, esta misma noche, antes de que el gallo cante dos veces, me negarás tres veces».'],
+        [31,'Pero Pedro insistía con más fuerza: «Aunque tenga que morir contigo, no te negaré». Y todos decían lo mismo.']
+      ]},
+      {title:'La oración en Getsemaní',verses:[
+        [32,'Llegaron a un lugar llamado Getsemaní. Jesús dijo a sus discípulos: «Siéntense aquí mientras voy a orar».'],
+        [33,'Se llevó consigo a Pedro, Santiago y Juan, y comenzó a sentir angustia y temor.'],
+        [34,'Les dijo: «Mi alma está triste, hasta el punto de morir. Quédense aquí y permanezcan despiertos».'],
+        [35,'Se adelantó un poco, cayó rostro en tierra y oraba para que, si era posible, pasara de él aquella hora.'],
+        [36,'Decía: «¡Abba, Padre! Todo es posible para ti. Aparta de mí esta copa; pero que no se haga lo que yo quiero, sino lo que quieres tú».'],
+        [37,'Volvió y encontró dormidos a los tres. Le dijo a Pedro: «Simón, ¿duermes? ¿No pudiste permanecer despierto ni una hora?'],
+        [38,'Permanezcan despiertos y oren para no caer en la tentación. El espíritu está dispuesto, pero la carne es débil».'],
+        [39,'Se alejó de nuevo y oró repitiendo las mismas palabras.'],
+        [40,'Al volver, los encontró otra vez dormidos, porque tenían mucho sueño, y no sabían qué responderle.'],
+        [41,'Volvió por tercera vez y les dijo: «¿Todavía duermen y descansan? Basta. Ha llegado la hora: el Hijo del hombre va a ser entregado en manos de los pecadores.'],
+        [42,'Levántense, vamos. Ya está cerca el que me entrega».']
+      ]},
+      {title:'El arresto de Jesús',verses:[
+        [43,'Todavía estaba hablando cuando llegó Judas, uno de los Doce, acompañado de una multitud con espadas y palos, enviada por los jefes de los sacerdotes, los escribas y los ancianos.'],
+        [44,'El traidor les había dado una señal: «Aquel a quien yo bese, ese es. Deténganlo y llévenselo bien custodiado».'],
+        [45,'Apenas llegó, Judas se acercó a Jesús y le dijo: «Maestro», y lo besó.'],
+        [46,'Entonces ellos se abalanzaron sobre Jesús y lo arrestaron.'],
+        [47,'Uno de los presentes sacó una espada, hirió al servidor del sumo sacerdote y le cortó una oreja.'],
+        [48,'Jesús les dijo: «¿Han venido a arrestarme con espadas y palos, como si fuera un ladrón?'],
+        [49,'Todos los días estaba entre ustedes enseñando en el templo y no me arrestaron. Pero es necesario que se cumplan las Escrituras».'],
+        [50,'Entonces todos los discípulos lo abandonaron y huyeron.'],
+        [51,'Un joven lo seguía, cubierto solamente con una sábana sobre el cuerpo desnudo. Lo agarraron,'],
+        [52,'pero él soltó la sábana y huyó desnudo.']
+      ]},
+      {title:'Jesús ante el Consejo y las negaciones de Pedro',verses:[
+        [53,'Llevaron a Jesús ante el sumo sacerdote, y se reunieron allí todos los jefes de los sacerdotes, los ancianos y los escribas.'],
+        [54,'Pedro lo siguió de lejos hasta el patio del palacio del sumo sacerdote. Se sentó con los servidores y se calentaba junto al fuego.'],
+        [55,'Los jefes de los sacerdotes y todo el Consejo buscaban algún testimonio contra Jesús para condenarlo a muerte, pero no lo encontraban.'],
+        [56,'Muchos daban testimonios falsos contra él, pero sus declaraciones no coincidían.'],
+        [57,'Algunos se levantaron y dieron este falso testimonio:'],
+        [58,'«Nosotros lo oímos decir: “Destruiré este templo hecho por manos humanas y en tres días construiré otro que no será hecho por manos humanas”».'],
+        [59,'Pero ni siquiera en esto coincidían sus testimonios.'],
+        [60,'Entonces el sumo sacerdote se levantó en medio de todos y preguntó a Jesús: «¿No respondes nada a lo que estos declaran contra ti?».'],
+        [61,'Pero Jesús permanecía en silencio y no respondía. El sumo sacerdote volvió a preguntarle: «¿Eres tú el Mesías, el Hijo del Dios bendito?».'],
+        [62,'Jesús respondió: «Yo soy. Y ustedes verán al Hijo del hombre sentado a la derecha del Poder y venir entre las nubes del cielo».'],
+        [63,'El sumo sacerdote rasgó sus vestiduras y dijo: «¿Qué necesidad tenemos ya de testigos?'],
+        [64,'Ustedes han oído la blasfemia. ¿Qué les parece?». Todos lo declararon digno de muerte.'],
+        [65,'Algunos comenzaron a escupirlo, le cubrían el rostro, lo golpeaban y le decían: «¡Profetiza!». También los guardias le daban bofetadas.'],
+        [66,'Mientras Pedro estaba abajo, en el patio, llegó una de las criadas del sumo sacerdote.'],
+        [67,'Al ver a Pedro calentándose, lo miró y le dijo: «Tú también estabas con Jesús de Nazaret».'],
+        [68,'Pero él lo negó: «No sé ni entiendo de qué hablas». Y salió hacia la entrada. Entonces cantó el gallo.'],
+        [69,'La criada lo vio de nuevo y comenzó a decir a los presentes: «Este es uno de ellos».'],
+        [70,'Pero Pedro volvió a negarlo. Poco después, los que estaban allí le dijeron: «Seguro que eres uno de ellos, porque también eres galileo».'],
+        [71,'Entonces Pedro comenzó a maldecir y a jurar: «No conozco a ese hombre del que hablan».'],
+        [72,'Enseguida cantó el gallo por segunda vez. Pedro recordó lo que Jesús le había dicho: «Antes de que el gallo cante dos veces, me negarás tres veces». Y rompió a llorar.']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-15', book:'Evangelio según san Marcos', chapter:'Capítulo 15',
+    reference:'Marcos 15, 1-47', title:'La crucifixión y sepultura de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús ante Pilato',verses:[
+        [1,'Al amanecer, los jefes de los sacerdotes, los ancianos, los escribas y todo el Consejo se reunieron. Ataron a Jesús, lo llevaron y lo entregaron a Pilato.'],
+        [2,'Pilato le preguntó: «¿Eres tú el rey de los judíos?». Jesús respondió: «Tú lo dices».'],
+        [3,'Los jefes de los sacerdotes lo acusaban de muchas cosas.'],
+        [4,'Pilato volvió a preguntarle: «¿No respondes nada? Mira de cuántas cosas te acusan».'],
+        [5,'Pero Jesús ya no respondió nada, y Pilato quedó sorprendido.'],
+        [6,'Durante la fiesta, Pilato acostumbraba poner en libertad a un preso, el que la gente pidiera.'],
+        [7,'Había uno llamado Barrabás, encarcelado junto con unos rebeldes que habían cometido un homicidio durante una revuelta.'],
+        [8,'La multitud se acercó y comenzó a pedirle que hiciera lo que acostumbraba.'],
+        [9,'Pilato les preguntó: «¿Quieren que les suelte al rey de los judíos?».'],
+        [10,'Sabía que los jefes de los sacerdotes habían entregado a Jesús por envidia.'],
+        [11,'Pero los jefes de los sacerdotes incitaron a la multitud para que pidiera la libertad de Barrabás.'],
+        [12,'Pilato volvió a preguntarles: «Entonces, ¿qué quieren que haga con el que ustedes llaman rey de los judíos?».'],
+        [13,'Ellos gritaron de nuevo: «¡Crucifícalo!».'],
+        [14,'Pilato les decía: «¿Qué mal ha hecho?». Pero ellos gritaban todavía más: «¡Crucifícalo!».'],
+        [15,'Pilato, queriendo complacer a la multitud, soltó a Barrabás y entregó a Jesús, después de azotarlo, para que fuera crucificado.']
+      ]},
+      {title:'Los soldados se burlan de Jesús',verses:[
+        [16,'Los soldados llevaron a Jesús al patio del pretorio y reunieron allí a toda la tropa.'],
+        [17,'Lo vistieron con un manto púrpura y le pusieron una corona de espinas que habían trenzado.'],
+        [18,'Comenzaron a saludarlo: «¡Salve, rey de los judíos!».'],
+        [19,'Le golpeaban la cabeza con una caña, le escupían y, poniéndose de rodillas, fingían rendirle homenaje.'],
+        [20,'Después de burlarse de él, le quitaron el manto púrpura, le pusieron su propia ropa y lo sacaron para crucificarlo.']
+      ]},
+      {title:'La crucifixión',verses:[
+        [21,'Obligaron a un hombre que pasaba, Simón de Cirene, padre de Alejandro y Rufo, que venía del campo, a cargar con la cruz de Jesús.'],
+        [22,'Lo llevaron al lugar llamado Gólgota, que significa «Lugar de la Calavera».'],
+        [23,'Le ofrecieron vino mezclado con mirra, pero Jesús no lo tomó.'],
+        [24,'Lo crucificaron y se repartieron sus vestidos, echando suertes para decidir qué se llevaba cada uno.'],
+        [25,'Era la hora tercera cuando lo crucificaron.'],
+        [26,'La inscripción que indicaba el motivo de su condena decía: «El rey de los judíos».'],
+        [27,'Crucificaron también con él a dos ladrones, uno a su derecha y otro a su izquierda.'],
+        [28,'Así se cumplió la Escritura que dice: «Fue contado entre los malhechores».'],
+        [29,'Los que pasaban lo insultaban y movían la cabeza, diciendo: «¡Tú, que destruyes el templo y lo reconstruyes en tres días,'],
+        [30,'sálvate a ti mismo y baja de la cruz!».'],
+        [31,'También los jefes de los sacerdotes y los escribas se burlaban entre ellos: «Salvó a otros, pero no puede salvarse a sí mismo.'],
+        [32,'Que el Mesías, el rey de Israel, baje ahora de la cruz para que lo veamos y creamos». También lo insultaban los que estaban crucificados con él.']
+      ]},
+      {title:'La muerte de Jesús',verses:[
+        [33,'Al llegar la hora sexta, toda la región quedó en tinieblas hasta la hora nona.'],
+        [34,'A la hora nona, Jesús gritó con voz fuerte: «Eloí, Eloí, ¿lemá sabactaní?», que significa: «Dios mío, Dios mío, ¿por qué me has abandonado?».'],
+        [35,'Algunos de los presentes, al oírlo, decían: «Está llamando a Elías».'],
+        [36,'Uno corrió, empapó una esponja en vinagre, la puso en una caña y le dio de beber, diciendo: «Vamos a ver si viene Elías a bajarlo».'],
+        [37,'Pero Jesús lanzó un fuerte grito y murió.'],
+        [38,'Entonces el velo del templo se rasgó en dos, de arriba abajo.'],
+        [39,'El centurión que estaba frente a Jesús, al ver cómo había muerto, dijo: «Verdaderamente este hombre era Hijo de Dios».'],
+        [40,'También había unas mujeres mirando desde lejos. Entre ellas estaban María Magdalena, María la madre de Santiago el menor y de José, y Salomé.'],
+        [41,'Ellas habían seguido y servido a Jesús cuando estaba en Galilea. Había también muchas otras mujeres que habían subido con él a Jerusalén.']
+      ]},
+      {title:'La sepultura de Jesús',verses:[
+        [42,'Al caer la tarde, como era el día de la preparación, es decir, la víspera del sábado,'],
+        [43,'José de Arimatea, miembro respetado del Consejo que esperaba el Reino de Dios, se presentó con valentía ante Pilato y pidió el cuerpo de Jesús.'],
+        [44,'Pilato se sorprendió de que Jesús hubiera muerto tan pronto. Llamó al centurión y le preguntó si ya había muerto.'],
+        [45,'Cuando el centurión se lo confirmó, Pilato entregó el cuerpo a José.'],
+        [46,'José compró una sábana, bajó el cuerpo de la cruz, lo envolvió en ella y lo colocó en un sepulcro excavado en la roca. Después hizo rodar una piedra hasta la entrada del sepulcro.'],
+        [47,'María Magdalena y María, la madre de José, observaban dónde lo habían colocado.']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-16', book:'Evangelio según san Marcos', chapter:'Capítulo 16',
+    reference:'Marcos 16, 1-20', title:'La resurrección y el envío de los discípulos',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío. Se conserva el final largo tradicional de Marcos (16, 9-20).',
+    sections:[
+      {title:'El sepulcro vacío',verses:[
+        [1,'Pasado el sábado, María Magdalena, María la madre de Santiago y Salomé compraron perfumes para ir a ungir el cuerpo de Jesús.'],
+        [2,'Muy temprano, el primer día de la semana, llegaron al sepulcro cuando ya había salido el sol.'],
+        [3,'Se preguntaban unas a otras: «¿Quién nos moverá la piedra de la entrada del sepulcro?».'],
+        [4,'Pero al mirar vieron que la piedra, que era muy grande, ya había sido retirada.'],
+        [5,'Entraron en el sepulcro y vieron a un joven sentado a la derecha, vestido con una túnica blanca. Se llenaron de asombro.'],
+        [6,'Él les dijo: «No tengan miedo. Buscan a Jesús de Nazaret, el crucificado. Ha resucitado; no está aquí. Miren el lugar donde lo habían puesto.'],
+        [7,'Vayan y digan a sus discípulos y a Pedro: “Él va delante de ustedes a Galilea. Allí lo verán, como les había dicho”».'],
+        [8,'Ellas salieron huyendo del sepulcro, llenas de temor y asombro. Y no dijeron nada a nadie, porque tenían miedo.']
+      ]},
+      {title:'Jesús resucitado se aparece',verses:[
+        [9,'Después de resucitar, temprano el primer día de la semana, Jesús se apareció primero a María Magdalena, de quien había expulsado siete demonios.'],
+        [10,'Ella fue a anunciarlo a los que habían estado con él, que estaban tristes y llorando.'],
+        [11,'Ellos, al oír que Jesús vivía y que ella lo había visto, no le creyeron.'],
+        [12,'Después se apareció con otro aspecto a dos de ellos que iban de camino hacia el campo.'],
+        [13,'Ellos regresaron para contárselo a los demás, pero tampoco les creyeron.'],
+        [14,'Por último, Jesús se apareció a los Once mientras estaban a la mesa. Los reprendió por su incredulidad y dureza de corazón, porque no habían creído a quienes lo habían visto resucitado.']
+      ]},
+      {title:'El envío y la ascensión',verses:[
+        [15,'Jesús les dijo: «Vayan por todo el mundo y anuncien el Evangelio a toda criatura.'],
+        [16,'Quien crea y sea bautizado se salvará; quien no crea será condenado.'],
+        [17,'Estas señales acompañarán a quienes crean: en mi nombre expulsarán demonios y hablarán lenguas nuevas.'],
+        [18,'Tomarán serpientes en sus manos y, si beben algo mortal, no les hará daño. Impondrán las manos sobre los enfermos y estos sanarán».'],
+        [19,'Después de hablarles, el Señor Jesús fue llevado al cielo y se sentó a la derecha de Dios.'],
+        [20,'Ellos salieron a anunciar el Evangelio por todas partes, y el Señor actuaba con ellos y confirmaba su palabra mediante las señales que la acompañaban.']
+      ]}
+    ]
+  }
 
 ];
