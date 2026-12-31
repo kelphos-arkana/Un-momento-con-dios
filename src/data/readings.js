@@ -1815,5 +1815,170 @@ export const readings = [
         [42,'pero pocas cosas son necesarias, o más bien una sola. María ha elegido la mejor parte, y nadie se la quitará».']
       ]}
     ]
+    ,
+  {
+    id: 'lucas-11',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 11',
+    reference: 'Lucas 11, 1-54',
+    title: 'La oración, la luz y la misericordia',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'Jesús enseña a orar',verses:[
+        [1,'Una vez, Jesús estaba orando en cierto lugar. Cuando terminó, uno de sus discípulos le dijo: «Señor, enséñanos a orar, como Juan enseñó a sus discípulos».'],
+        [2,'Jesús les dijo: «Cuando oren, digan: Padre, santificado sea tu nombre; venga tu Reino.'],
+        [3,'Danos cada día el pan que necesitamos.'],
+        [4,'Perdona nuestros pecados, porque también nosotros perdonamos a todos los que nos ofenden. Y no nos dejes caer en la tentación».']
+      ]},
+      {title:'La parábola del amigo insistente',verses:[
+        [5,'Después les dijo: «Supongamos que uno de ustedes va a medianoche a casa de un amigo y le dice: “Amigo, préstame tres panes,'],
+        [6,'porque un amigo mío llegó de viaje y no tengo nada que ofrecerle”.'],
+        [7,'Y el otro, desde dentro, responde: “No me molestes; la puerta ya está cerrada y mis hijos y yo estamos acostados. No puedo levantarme para darte nada”.'],
+        [8,'Les digo que, aunque no se levante a darle los panes por ser su amigo, se levantará por su insistencia y le dará cuanto necesite.'],
+        [9,'Por eso les digo: pidan y se les dará; busquen y encontrarán; llamen y se les abrirá.'],
+        [10,'Porque quien pide recibe, quien busca encuentra y a quien llama se le abre.'],
+        [11,'¿Qué padre entre ustedes, si su hijo le pide un pescado, le dará una serpiente en lugar del pescado?'],
+        [12,'¿O si le pide un huevo, le dará un escorpión?'],
+        [13,'Pues si ustedes, aun siendo imperfectos, saben dar cosas buenas a sus hijos, ¡cuánto más el Padre del cielo dará el Espíritu Santo a quienes se lo pidan!».']
+      ]},
+      {title:'Jesús y el poder de Dios',verses:[
+        [14,'Jesús estaba expulsando un demonio que había dejado mudo a un hombre. Cuando el demonio salió, el hombre pudo hablar y la multitud quedó admirada.'],
+        [15,'Pero algunos dijeron: «Expulsa a los demonios por el poder de Belcebú, el jefe de los demonios».'],
+        [16,'Otros, para ponerlo a prueba, le pedían una señal del cielo.'],
+        [17,'Jesús, que conocía sus pensamientos, les dijo: «Todo reino dividido contra sí mismo queda destruido, y una casa dividida se derrumba.'],
+        [18,'Si Satanás está dividido contra sí mismo, ¿cómo podrá mantenerse su reino? Ustedes dicen que expulso a los demonios por el poder de Belcebú.'],
+        [19,'Si yo expulso a los demonios por Belcebú, ¿por el poder de quién los expulsan los discípulos de ustedes? Por eso ellos mismos serán sus jueces.'],
+        [20,'Pero si expulso a los demonios con el poder de Dios, entonces es que el Reino de Dios ha llegado a ustedes.'],
+        [21,'Cuando un hombre fuerte y bien armado cuida su casa, sus bienes están seguros.'],
+        [22,'Pero si llega otro más fuerte que él, lo vence, le quita las armas en las que confiaba y reparte lo que le ha arrebatado.'],
+        [23,'Quien no está conmigo está contra mí; y quien no recoge conmigo, desparrama.']
+      ]},
+      {title:'El espíritu que vuelve',verses:[
+        [24,'«Cuando un espíritu impuro sale de una persona, anda por lugares secos buscando descanso. Si no lo encuentra, dice: “Volveré a la casa de donde salí”.'],
+        [25,'Al regresar, la encuentra barrida y arreglada.'],
+        [26,'Entonces va y trae otros siete espíritus peores que él; entran y se instalan allí. Y la situación final de esa persona resulta peor que la primera».']
+      ]},
+      {title:'La verdadera dicha',verses:[
+        [27,'Mientras Jesús decía estas cosas, una mujer de entre la multitud alzó la voz y le dijo: «¡Dichoso el vientre que te llevó y los pechos que te amamantaron!».'],
+        [28,'Pero él respondió: «Más bien, dichosos quienes escuchan la palabra de Dios y la ponen en práctica».']
+      ]},
+      {title:'La señal de Jonás',verses:[
+        [29,'Como la multitud seguía aumentando, Jesús comenzó a decir: «Esta generación es una generación malvada; pide una señal, pero no se le dará otra señal que la de Jonás.'],
+        [30,'Así como Jonás fue una señal para los habitantes de Nínive, también el Hijo del hombre lo será para esta generación.'],
+        [31,'La reina del Sur se levantará en el juicio junto con la gente de esta generación y la condenará, porque vino desde los confines de la tierra para escuchar la sabiduría de Salomón; y aquí hay alguien más grande que Salomón.'],
+        [32,'Los habitantes de Nínive se levantarán en el juicio junto con esta generación y la condenarán, porque ellos se convirtieron al escuchar la predicación de Jonás; y aquí hay alguien más grande que Jonás.']
+      ]},
+      {title:'La lámpara del cuerpo',verses:[
+        [33,'Nadie enciende una lámpara para esconderla o ponerla debajo de un recipiente, sino que la coloca en alto para que quienes entren vean la luz.'],
+        [34,'La lámpara de tu cuerpo es tu ojo. Si tu mirada es limpia, todo tu cuerpo estará iluminado; pero si tu mirada está enferma, también tu cuerpo estará en oscuridad.'],
+        [35,'Procura, entonces, que la luz que hay en ti no se convierta en oscuridad.'],
+        [36,'Si todo tu cuerpo está iluminado y no queda en él ninguna parte oscura, estará tan lleno de luz como cuando una lámpara te ilumina con su resplandor».']
+      ]},
+      {title:'Jesús denuncia la hipocresía',verses:[
+        [37,'Mientras Jesús hablaba, un fariseo lo invitó a comer en su casa. Jesús entró y se sentó a la mesa.'],
+        [38,'El fariseo se sorprendió al ver que Jesús no se había lavado antes de comer, según la costumbre ritual.'],
+        [39,'El Señor le dijo: «Ustedes, los fariseos, limpian por fuera la copa y el plato, pero por dentro están llenos de avaricia y maldad.'],
+        [40,'¡Insensatos! El que hizo lo de fuera, ¿no hizo también lo de dentro?'],
+        [41,'Den más bien como limosna lo que tienen dentro, y así todo será limpio para ustedes.'],
+        [42,'Pero ¡ay de ustedes, fariseos!, que pagan el diezmo de la hierbabuena, de la ruda y de toda clase de hierbas, y descuidan la justicia y el amor de Dios. Esto es lo que debían practicar, sin dejar de cumplir lo otro.'],
+        [43,'¡Ay de ustedes, fariseos!, porque les gusta ocupar los primeros asientos en las sinagogas y recibir saludos en las plazas.'],
+        [44,'¡Ay de ustedes!, porque son como tumbas que no se ven, y la gente camina sobre ellas sin saberlo».'],
+        [45,'Entonces uno de los maestros de la Ley le dijo: «Maestro, al hablar así también nos ofendes a nosotros».'],
+        [46,'Jesús respondió: «¡Ay también de ustedes, maestros de la Ley!, porque imponen a la gente cargas difíciles de llevar, pero ustedes ni siquiera las tocan con un dedo.'],
+        [47,'¡Ay de ustedes!, porque construyen sepulcros para los profetas, mientras sus antepasados los mataron.'],
+        [48,'Así dan testimonio de lo que hicieron sus antepasados y lo aprueban: ellos mataron a los profetas y ustedes construyen sus sepulcros.'],
+        [49,'Por eso la Sabiduría de Dios dijo: “Les enviaré profetas y apóstoles; a unos los matarán y a otros los perseguirán”.'],
+        [50,'Así se pedirá cuentas a esta generación por la sangre de todos los profetas derramada desde la creación del mundo,'],
+        [51,'desde la sangre de Abel hasta la de Zacarías, que murió entre el altar y el santuario. Sí, les digo que se pedirán cuentas a esta generación.'],
+        [52,'¡Ay de ustedes, maestros de la Ley!, porque se han quedado con la llave del conocimiento: ustedes no entraron y tampoco dejaron entrar a quienes querían hacerlo».'],
+        [53,'Cuando Jesús salió de allí, los escribas y fariseos comenzaron a acosarlo con insistencia y a hacerle muchas preguntas,'],
+        [54,'tendiéndole trampas para sorprenderlo en alguna palabra.']
+      ]}
+    ]
+  },
+  {
+    id: 'lucas-12',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 12',
+    reference: 'Lucas 12, 1-59',
+    title: 'Confiar en Dios y vivir preparados',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'La levadura de los fariseos',verses:[
+        [1,'Mientras tanto, se había reunido una multitud tan grande que unos a otros se pisaban. Jesús comenzó a decir primero a sus discípulos: «Cuídense de la levadura de los fariseos, que es la hipocresía.'],
+        [2,'No hay nada oculto que no llegue a descubrirse, ni nada secreto que no llegue a saberse.'],
+        [3,'Por eso, todo lo que hayan dicho en la oscuridad se escuchará a plena luz, y lo que hayan susurrado al oído en las habitaciones se proclamará desde las azoteas.']
+      ]},
+      {title:'A quién debemos temer',verses:[
+        [4,'A ustedes, mis amigos, les digo: no tengan miedo de quienes pueden matar el cuerpo y después no pueden hacer nada más.'],
+        [5,'Les mostraré a quién deben temer: teman a aquel que, después de quitar la vida, tiene autoridad para arrojar al lugar de castigo. Sí, les digo, a ese teman.'],
+        [6,'¿No se venden cinco pajarillos por dos monedas pequeñas? Sin embargo, Dios no se olvida de ninguno de ellos.'],
+        [7,'En cuanto a ustedes, hasta los cabellos de su cabeza están contados. No tengan miedo: ustedes valen más que muchos pajarillos.'],
+        [8,'Les digo que a quien me reconozca delante de la gente, también el Hijo del hombre lo reconocerá delante de los ángeles de Dios.'],
+        [9,'Pero quien me niegue delante de la gente será negado delante de los ángeles de Dios.'],
+        [10,'A quien diga una palabra contra el Hijo del hombre se le podrá perdonar; pero quien blasfeme contra el Espíritu Santo no recibirá perdón.'],
+        [11,'Cuando los lleven a las sinagogas, ante las autoridades y los gobernantes, no se preocupen por cómo defenderse ni por lo que tendrán que decir,'],
+        [12,'porque el Espíritu Santo les enseñará en ese mismo momento lo que deben decir».']
+      ]},
+      {title:'La parábola del rico insensato',verses:[
+        [13,'Uno de entre la multitud le dijo: «Maestro, dile a mi hermano que comparta conmigo la herencia».'],
+        [14,'Jesús le respondió: «Amigo, ¿quién me ha nombrado juez o repartidor entre ustedes?».'],
+        [15,'Y añadió: «Cuídense de toda avaricia, porque la vida de una persona no depende de la abundancia de sus bienes».'],
+        [16,'Entonces les contó esta parábola: «Un hombre rico tuvo una cosecha abundante en sus campos.'],
+        [17,'Se puso a pensar: “¿Qué voy a hacer? No tengo dónde guardar toda mi cosecha”.'],
+        [18,'Y dijo: “Ya sé lo que haré: derribaré mis graneros y construiré otros más grandes; allí guardaré todo mi grano y mis bienes.'],
+        [19,'Luego me diré: tienes muchos bienes guardados para muchos años; descansa, come, bebe y disfruta”.'],
+        [20,'Pero Dios le dijo: “¡Insensato! Esta misma noche te reclamarán la vida. ¿Para quién será todo lo que has acumulado?”.'],
+        [21,'Así sucede con quien acumula riquezas para sí mismo, pero no es rico ante Dios».']
+      ]},
+      {title:'No se inquieten por la vida',verses:[
+        [22,'Después dijo a sus discípulos: «Por eso les digo: no se preocupen por su vida, pensando qué comerán, ni por su cuerpo, pensando con qué se vestirán.'],
+        [23,'La vida vale más que el alimento y el cuerpo más que la ropa.'],
+        [24,'Miren a los cuervos: no siembran ni cosechan, no tienen despensa ni granero, y Dios los alimenta. ¡Cuánto más valen ustedes que las aves!'],
+        [25,'¿Quién de ustedes, por mucho que se preocupe, puede añadir una hora al tiempo de su vida?'],
+        [26,'Si ni siquiera pueden hacer algo tan pequeño, ¿por qué se preocupan por lo demás?'],
+        [27,'Miren cómo crecen los lirios: no trabajan ni hilan. Les digo que ni Salomón, con toda su riqueza, se vistió como uno de ellos.'],
+        [28,'Si Dios viste así a la hierba del campo, que hoy está y mañana se echa al fuego, ¡cuánto más hará por ustedes, gente de poca fe!'],
+        [29,'No anden buscando qué comerán o qué beberán, ni vivan angustiados.'],
+        [30,'Todas esas cosas preocupan a quienes no conocen a Dios; pero el Padre de ustedes sabe que las necesitan.'],
+        [31,'Busquen más bien su Reino, y esas cosas también se les darán.'],
+        [32,'No tengas miedo, pequeño rebaño, porque el Padre ha querido darles el Reino.'],
+        [33,'Vendan sus bienes y den limosna. Háganse bolsas que no se desgasten y guarden en el cielo un tesoro que nunca se acaba, donde no llega el ladrón ni la polilla destruye.'],
+        [34,'Porque donde esté su tesoro, allí estará también su corazón.']
+      ]},
+      {title:'Estar preparados para la llegada del Señor',verses:[
+        [35,'«Manténganse preparados y con las lámparas encendidas.'],
+        [36,'Sean como quienes esperan que su señor vuelva de una boda, para abrirle en cuanto llegue y llame.'],
+        [37,'Dichosos los servidores a quienes el señor encuentre despiertos cuando llegue. Les aseguro que se preparará para servirlos, los hará sentar a la mesa y pasará a atenderlos.'],
+        [38,'Dichosos ellos si los encuentra despiertos, aunque llegue a medianoche o de madrugada.'],
+        [39,'Comprendan esto: si el dueño de una casa supiera a qué hora va a llegar el ladrón, no dejaría que entrara.'],
+        [40,'Ustedes también estén preparados, porque el Hijo del hombre llegará cuando menos lo esperen».'],
+        [41,'Pedro preguntó: «Señor, ¿esta parábola la dices por nosotros o por todos?».'],
+        [42,'El Señor respondió: «¿Quién es el administrador fiel y prudente a quien el señor pondrá al frente de sus servidores para darles a su debido tiempo la ración de alimento?'],
+        [43,'Dichoso ese servidor si su señor, al llegar, lo encuentra cumpliendo con su deber.'],
+        [44,'Les aseguro que lo pondrá al frente de todos sus bienes.'],
+        [45,'Pero si ese servidor piensa: “Mi señor tarda en llegar”, y comienza a golpear a los demás servidores y a comer, beber y emborracharse,'],
+        [46,'su señor llegará el día que menos lo espere y a una hora que no conoce; lo castigará severamente y le dará el destino de los que no fueron fieles.'],
+        [47,'El servidor que conoce la voluntad de su señor y no se prepara ni la cumple recibirá un castigo mayor.'],
+        [48,'En cambio, quien no la conoce y hace algo que merece castigo recibirá uno menor. A quien se le dio mucho, se le exigirá mucho; y a quien se le confió mucho, se le pedirá todavía más».']
+      ]},
+      {title:'Jesús anuncia división y decisión',verses:[
+        [49,'«He venido a traer fuego a la tierra, ¡y cuánto deseo que ya esté encendido!'],
+        [50,'Tengo que recibir un bautismo, y ¡qué angustia siento hasta que se cumpla!'],
+        [51,'¿Piensan que he venido a traer paz a la tierra? No, les digo; he venido a traer división.'],
+        [52,'Desde ahora, en una misma casa estarán enfrentados cinco: tres contra dos y dos contra tres.'],
+        [53,'Estarán divididos el padre contra el hijo y el hijo contra el padre; la madre contra la hija y la hija contra la madre; la suegra contra la nuera y la nuera contra la suegra».']
+      ]},
+      {title:'Reconocer el momento y buscar la reconciliación',verses:[
+        [54,'Jesús decía también a la multitud: «Cuando ven que una nube aparece por el poniente, enseguida dicen que va a llover, y así sucede.'],
+        [55,'Cuando sopla el viento del sur, dicen que hará calor, y así sucede.'],
+        [56,'¡Hipócritas! Saben interpretar el aspecto de la tierra y del cielo, ¿y no saben reconocer el tiempo presente?'],
+        [57,'¿Por qué no juzgan ustedes mismos lo que es justo?'],
+        [58,'Cuando vayas con tu adversario ante el juez, procura arreglarte con él por el camino; no sea que te lleve ante el juez, el juez te entregue al guardia y el guardia te meta en la cárcel.'],
+        [59,'Te digo que no saldrás de allí hasta que hayas pagado hasta la última moneda».']
+      ]}
+    ]
   }
 ];
