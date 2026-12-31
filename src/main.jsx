@@ -16,6 +16,8 @@ function getReadingText(reading) {
 
 function App() {
   const [modal, setModal] = useState('');
+  const [selectedReadingId, setSelectedReadingId] = useState(firstReading.id);
+  const activeReading = readings.find((reading) => reading.id === selectedReadingId) || firstReading;
   const [online, setOnline] = useState(navigator.onLine);
   const [playing, setPlaying] = useState(false);
   const [installPrompt, setInstallPrompt] = useState(null);
@@ -82,7 +84,7 @@ function App() {
       return;
     }
     const utterance = new SpeechSynthesisUtterance(
-      `${firstReading.book}, ${firstReading.chapter}. ${getReadingText(firstReading)}`
+      `${activeReading.book}, ${activeReading.chapter}. ${getReadingText(activeReading)}`
     );
     utterance.lang = 'es-MX';
     utterance.rate = 0.88;
@@ -171,11 +173,15 @@ function App() {
             <button className="close" onClick={() => setModal('')} aria-label="Cerrar ventana"><X /></button>
             {modal === 'reading' && <>
               <span className="eyebrow">LECTURA DEL EVANGELIO</span>
-              <h2 id="modal-title">{firstReading.book}</h2>
-              <h3 className="reading-subtitle">{firstReading.chapter}: {firstReading.title}</h3>
-              <p className="reading-reference">{firstReading.reference}</p>
+              <h2 id="modal-title">{activeReading.book}</h2>
+              <label className="reading-picker-label" htmlFor="reading-picker">Selecciona una lectura</label>
+              <select id="reading-picker" className="reading-picker" value={selectedReadingId} onChange={(event) => { window.speechSynthesis?.cancel(); setPlaying(false); setSelectedReadingId(event.target.value); }}>
+                {readings.map((reading) => <option key={reading.id} value={reading.id}>{reading.chapter} · {reading.title}</option>)}
+              </select>
+              <h3 className="reading-subtitle">{activeReading.chapter}: {activeReading.title}</h3>
+              <p className="reading-reference">{activeReading.reference}</p>
               <div className="scripture-content">
-                {firstReading.sections.map((section) => (
+                {activeReading.sections.map((section) => (
                   <section className="scripture-section" key={section.title}>
                     <h3>{section.title}</h3>
                     {section.verses.map(([number, text]) => (
@@ -184,7 +190,7 @@ function App() {
                   </section>
                 ))}
               </div>
-              <p className="source-note">Texto de referencia: Biblia de Scío de San Miguel (1790–1793). Adaptación propia al español actual. No es el leccionario litúrgico oficial.</p>
+              <p className="source-note">Texto de referencia: Biblia de Scío de San Miguel (edición histórica). Adaptación propia al español actual. No es el leccionario litúrgico oficial.</p>
             </>}
             {modal === 'donate' && <>
               <span className="eyebrow">GRACIAS POR TU GENEROSIDAD</span>
