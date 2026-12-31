@@ -96,7 +96,7 @@ function App() {
   }
 
   async function shareApp() {
-    const text = `${SHARE_MESSAGE}\\n${APP_URL}`;
+    const text = `${SHARE_MESSAGE}\n${APP_URL}`;
     if (navigator.share) {
       try { await navigator.share({ title: 'Un momento con Dios', text: SHARE_MESSAGE, url: APP_URL }); return; }
       catch (error) { if (error?.name === 'AbortError') return; }
