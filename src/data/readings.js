@@ -1653,5 +1653,167 @@ export const readings = [
         [56,'Sus padres quedaron asombrados, pero Jesús les mandó que no contaran a nadie lo que había sucedido.']
       ]}
     ]
+    ,
+  {
+    id: 'lucas-9',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 9',
+    reference: 'Lucas 9, 1-62',
+    title: 'La misión de los discípulos y el camino de Jesús',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'Jesús envía a los Doce',verses:[
+        [1,'Jesús reunió a los Doce y les dio poder y autoridad sobre todos los demonios, y para curar enfermedades.'],
+        [2,'Los envió a anunciar el Reino de Dios y a sanar a los enfermos.'],
+        [3,'Les dijo: «No lleven nada para el camino: ni bastón, ni bolsa, ni pan, ni dinero; tampoco lleven dos túnicas.'],
+        [4,'Cuando entren en una casa, quédense allí hasta que salgan de ese lugar.'],
+        [5,'Si en algún pueblo no los reciben, salgan de allí y sacúdanse el polvo de los pies como testimonio contra ellos».'],
+        [6,'Los discípulos salieron y recorrieron los pueblos, anunciando el Evangelio y curando por todas partes.']
+      ]},
+      {title:'Herodes se pregunta quién es Jesús',verses:[
+        [7,'Herodes, el gobernante, se enteró de todo lo que sucedía y quedó desconcertado, porque algunos decían que Juan había resucitado de entre los muertos.'],
+        [8,'Otros afirmaban que había aparecido Elías, y otros, que había resucitado alguno de los antiguos profetas.'],
+        [9,'Herodes decía: «A Juan lo mandé decapitar. ¿Quién es entonces este de quien oigo tales cosas?». Y buscaba la manera de verlo.']
+      ]},
+      {title:'Jesús alimenta a una gran multitud',verses:[
+        [10,'Cuando los apóstoles regresaron, le contaron a Jesús todo lo que habían hecho. Él los llevó consigo y se retiró a solas hacia una ciudad llamada Betsaida.'],
+        [11,'La gente se enteró y lo siguió. Jesús los recibió, les habló del Reino de Dios y sanó a quienes necesitaban curación.'],
+        [12,'Al comenzar a hacerse tarde, los Doce se acercaron y le dijeron: «Despide a la gente para que vaya a los pueblos y campos cercanos a buscar alojamiento y comida, porque aquí estamos en un lugar despoblado».'],
+        [13,'Jesús les respondió: «Denles ustedes de comer». Ellos dijeron: «No tenemos más que cinco panes y dos pescados, a menos que vayamos a comprar alimento para toda esta gente».'],
+        [14,'Eran unos cinco mil hombres. Jesús dijo a sus discípulos: «Háganlos sentar en grupos de unos cincuenta».'],
+        [15,'Así lo hicieron, y todos se sentaron.'],
+        [16,'Jesús tomó los cinco panes y los dos pescados, levantó la mirada al cielo, pronunció la bendición, los partió y se los dio a los discípulos para que los repartieran entre la gente.'],
+        [17,'Todos comieron hasta quedar satisfechos. Después recogieron los pedazos que habían sobrado y llenaron doce canastos.']
+      ]},
+      {title:'Pedro reconoce a Jesús como el Mesías',verses:[
+        [18,'Un día, mientras Jesús oraba a solas y sus discípulos estaban con él, les preguntó: «¿Quién dice la gente que soy yo?».'],
+        [19,'Ellos respondieron: «Unos dicen que Juan el Bautista; otros, que Elías; y otros, que ha resucitado alguno de los antiguos profetas».'],
+        [20,'Jesús les preguntó: «Y ustedes, ¿quién dicen que soy?». Pedro respondió: «El Mesías de Dios».'],
+        [21,'Jesús les ordenó con firmeza que no se lo dijeran a nadie.'],
+        [22,'Y añadió: «El Hijo del hombre tiene que sufrir mucho; será rechazado por los ancianos, los sumos sacerdotes y los escribas, lo matarán y al tercer día resucitará».']
+      ]},
+      {title:'Seguir a Jesús y cargar con la cruz',verses:[
+        [23,'Después dijo a todos: «Si alguien quiere venir detrás de mí, que renuncie a sí mismo, cargue con su cruz cada día y me siga.'],
+        [24,'Porque quien quiera salvar su vida la perderá, pero quien pierda su vida por mí la salvará.'],
+        [25,'¿De qué le sirve a una persona ganar el mundo entero si se pierde o se destruye a sí misma?'],
+        [26,'Si alguien se avergüenza de mí y de mis palabras, el Hijo del hombre se avergonzará de él cuando venga en su gloria, en la del Padre y en la de los santos ángeles.'],
+        [27,'Les aseguro que algunos de los que están aquí no morirán antes de ver el Reino de Dios».']
+      ]},
+      {title:'La transfiguración de Jesús',verses:[
+        [28,'Unos ocho días después de estas palabras, Jesús tomó consigo a Pedro, Juan y Santiago, y subió al monte para orar.'],
+        [29,'Mientras oraba, el aspecto de su rostro cambió y su ropa se volvió de una blancura resplandeciente.'],
+        [30,'De pronto, dos hombres conversaban con él: eran Moisés y Elías,'],
+        [31,'que aparecieron gloriosos y hablaban de la partida de Jesús, que iba a cumplirse en Jerusalén.'],
+        [32,'Pedro y sus compañeros estaban vencidos por el sueño, pero lograron mantenerse despiertos y vieron la gloria de Jesús y a los dos hombres que estaban con él.'],
+        [33,'Cuando estos se alejaban, Pedro dijo a Jesús: «Maestro, ¡qué bien estamos aquí! Hagamos tres tiendas: una para ti, otra para Moisés y otra para Elías». No sabía lo que decía.'],
+        [34,'Mientras hablaba, apareció una nube que los cubrió. Al entrar ellos en la nube, sintieron temor.'],
+        [35,'Desde la nube se oyó una voz que decía: «Este es mi Hijo, el Elegido. Escúchenlo».'],
+        [36,'Cuando se oyó la voz, Jesús quedó solo. Los discípulos guardaron silencio y por aquellos días no contaron a nadie lo que habían visto.']
+      ]},
+      {title:'Jesús sana a un muchacho',verses:[
+        [37,'Al día siguiente, cuando bajaron del monte, una gran multitud salió al encuentro de Jesús.'],
+        [38,'Un hombre gritó desde la gente: «Maestro, te ruego que mires a mi hijo, porque es mi único hijo.'],
+        [39,'Un espíritu se apodera de él y de pronto grita; lo sacude con violencia y hace que eche espuma por la boca. Lo maltrata y apenas lo deja.'],
+        [40,'Les rogué a tus discípulos que lo expulsaran, pero no pudieron».'],
+        [41,'Jesús respondió: «¡Generación incrédula y extraviada! ¿Hasta cuándo tendré que estar con ustedes y soportarlos? Trae aquí a tu hijo».'],
+        [42,'Cuando el muchacho se acercaba, el demonio lo derribó y lo sacudió con violencia. Jesús reprendió al espíritu impuro, sanó al muchacho y se lo devolvió a su padre.'],
+        [43,'Todos quedaron maravillados ante la grandeza de Dios.']
+      ]},
+      {title:'Jesús anuncia de nuevo su pasión',verses:[
+        [44,'Mientras todos admiraban lo que Jesús hacía, él dijo a sus discípulos: «Presten atención a estas palabras: el Hijo del hombre será entregado en manos de los hombres».'],
+        [45,'Pero ellos no comprendían lo que decía; el sentido permanecía oculto para ellos y tenían miedo de preguntarle.']
+      ]},
+      {title:'Quién es el más importante',verses:[
+        [46,'Los discípulos comenzaron a discutir quién de ellos sería el más importante.'],
+        [47,'Jesús, que conocía lo que pensaban, tomó a un niño, lo puso a su lado'],
+        [48,'y les dijo: «Quien recibe a este niño en mi nombre, me recibe a mí; y quien me recibe a mí, recibe al que me envió. Porque el más pequeño entre todos ustedes, ese es el más grande».']
+      ]},
+      {title:'Quien no está contra ustedes está a favor',verses:[
+        [49,'Juan dijo: «Maestro, vimos a alguien que expulsaba demonios en tu nombre y se lo prohibimos, porque no anda con nosotros».'],
+        [50,'Jesús le respondió: «No se lo prohíban, porque quien no está contra ustedes está a favor de ustedes».']
+      ]},
+      {title:'Jesús se dirige a Jerusalén',verses:[
+        [51,'Cuando se acercaba el tiempo de su partida, Jesús tomó la decisión firme de ir a Jerusalén.'],
+        [52,'Envió mensajeros delante de él. Estos fueron a una aldea de samaritanos para prepararle alojamiento,'],
+        [53,'pero allí no quisieron recibirlo, porque se dirigía a Jerusalén.'],
+        [54,'Al verlo, Santiago y Juan dijeron: «Señor, ¿quieres que mandemos bajar fuego del cielo para que los destruya?».'],
+        [55,'Jesús se volvió y los reprendió.'],
+        [56,'Y se fueron a otra aldea.']
+      ]},
+      {title:'Exigencias del seguimiento',verses:[
+        [57,'Mientras iban de camino, alguien le dijo: «Te seguiré adondequiera que vayas».'],
+        [58,'Jesús le respondió: «Los zorros tienen madrigueras y las aves del cielo nidos, pero el Hijo del hombre no tiene dónde reclinar la cabeza».'],
+        [59,'A otro le dijo: «Sígueme». Pero él respondió: «Señor, déjame ir primero a enterrar a mi padre».'],
+        [60,'Jesús le contestó: «Deja que los muertos entierren a sus muertos; tú ve y anuncia el Reino de Dios».'],
+        [61,'Otro le dijo: «Te seguiré, Señor, pero déjame primero despedirme de mi familia».'],
+        [62,'Jesús le respondió: «Quien pone la mano en el arado y mira hacia atrás no es apto para el Reino de Dios».']
+      ]}
+    ]
+  },
+  {
+    id: 'lucas-10',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 10',
+    reference: 'Lucas 10, 1-42',
+    title: 'La misión de los discípulos y el amor al prójimo',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'Jesús envía a los setenta y dos discípulos',verses:[
+        [1,'Después de esto, el Señor eligió a otros setenta y dos discípulos y los envió de dos en dos delante de él, a todos los pueblos y lugares adonde pensaba ir.'],
+        [2,'Les decía: «La cosecha es abundante, pero los trabajadores son pocos. Rueguen al dueño de la cosecha que envíe trabajadores a recogerla.'],
+        [3,'Vayan; yo los envío como corderos en medio de lobos.'],
+        [4,'No lleven bolsa, ni alforja, ni sandalias; y no se detengan a saludar a nadie por el camino.'],
+        [5,'Cuando entren en una casa, digan primero: “La paz esté en esta casa”.'],
+        [6,'Si allí hay alguien dispuesto a recibir la paz, la paz de ustedes permanecerá con él; si no, volverá a ustedes.'],
+        [7,'Quédense en esa misma casa, coman y beban de lo que tengan, porque el trabajador merece su salario. No anden cambiando de casa en casa.'],
+        [8,'Cuando entren en un pueblo y los reciban, coman lo que les ofrezcan,'],
+        [9,'sanen a los enfermos que haya allí y díganles: “El Reino de Dios está cerca de ustedes”.'],
+        [10,'Pero cuando entren en un pueblo y no los reciban, salgan a sus calles y digan:'],
+        [11,'“Hasta el polvo de su pueblo que se nos ha pegado a los pies lo sacudimos como testimonio contra ustedes. Sin embargo, sepan que el Reino de Dios está cerca”.'],
+        [12,'Les digo que aquel día será más llevadero para Sodoma que para ese pueblo.']
+      ]},
+      {title:'Los pueblos que no se arrepienten',verses:[
+        [13,'«¡Ay de ti, Corazín! ¡Ay de ti, Betsaida! Porque si en Tiro y Sidón se hubieran realizado los milagros que se hicieron entre ustedes, hace tiempo que se habrían convertido, sentándose con ropa de duelo y ceniza.'],
+        [14,'Por eso, en el juicio será más llevadero para Tiro y Sidón que para ustedes.'],
+        [15,'Y tú, Cafarnaúm, ¿acaso piensas elevarte hasta el cielo? Serás precipitada hasta el lugar de los muertos.'],
+        [16,'Quien los escucha a ustedes me escucha a mí; quien los rechaza a ustedes me rechaza a mí; y quien me rechaza a mí rechaza al que me envió».']
+      ]},
+      {title:'Los discípulos regresan con alegría',verses:[
+        [17,'Los setenta y dos regresaron llenos de alegría y dijeron: «Señor, hasta los demonios se nos someten en tu nombre».'],
+        [18,'Jesús les dijo: «Yo veía a Satanás caer del cielo como un relámpago.'],
+        [19,'Les he dado autoridad para caminar sobre serpientes y escorpiones y para vencer toda la fuerza del enemigo; nada podrá hacerles daño.'],
+        [20,'Pero no se alegren porque los espíritus se les someten; alégrense más bien porque sus nombres están escritos en el cielo».']
+      ]},
+      {title:'Jesús alaba al Padre',verses:[
+        [21,'En aquel momento, Jesús se llenó de alegría en el Espíritu Santo y dijo: «Te alabo, Padre, Señor del cielo y de la tierra, porque has ocultado estas cosas a los sabios y entendidos y las has revelado a los sencillos. Sí, Padre, porque así lo has querido.'],
+        [22,'Mi Padre me ha confiado todas las cosas. Nadie conoce quién es el Hijo sino el Padre, ni quién es el Padre sino el Hijo y aquel a quien el Hijo quiera revelarlo».'],
+        [23,'Después se volvió hacia sus discípulos y, a solas, les dijo: «Felices los ojos que ven lo que ustedes ven.'],
+        [24,'Porque les digo que muchos profetas y reyes quisieron ver lo que ustedes ven y no lo vieron, y escuchar lo que ustedes escuchan y no lo escucharon».']
+      ]},
+      {title:'La parábola del buen samaritano',verses:[
+        [25,'Entonces un maestro de la Ley se levantó para ponerlo a prueba y le preguntó: «Maestro, ¿qué debo hacer para heredar la vida eterna?».'],
+        [26,'Jesús le dijo: «¿Qué está escrito en la Ley? ¿Qué lees en ella?».'],
+        [27,'Él respondió: «Amarás al Señor tu Dios con todo tu corazón, con toda tu alma, con todas tus fuerzas y con toda tu mente; y a tu prójimo como a ti mismo».'],
+        [28,'Jesús le dijo: «Has respondido bien. Haz esto y vivirás».'],
+        [29,'Pero el maestro de la Ley, queriendo justificarse, preguntó a Jesús: «¿Y quién es mi prójimo?».'],
+        [30,'Jesús respondió: «Un hombre bajaba de Jerusalén a Jericó y cayó en manos de unos asaltantes. Le quitaron todo, lo golpearon y se fueron, dejándolo medio muerto.'],
+        [31,'Por casualidad, bajaba por aquel camino un sacerdote. Lo vio y pasó de largo por el otro lado.'],
+        [32,'También llegó un levita; al verlo, pasó de largo por el otro lado.'],
+        [33,'Pero un samaritano que iba de viaje llegó junto a él y, al verlo, sintió compasión.'],
+        [34,'Se acercó, vendó sus heridas y les echó aceite y vino. Luego lo subió a su propia montura, lo llevó a una posada y cuidó de él.'],
+        [35,'Al día siguiente sacó dos monedas, se las dio al encargado de la posada y le dijo: “Cuida de él; si gastas algo más, te lo pagaré cuando vuelva”.'],
+        [36,'¿Cuál de estos tres te parece que se portó como prójimo del hombre que cayó en manos de los asaltantes?».'],
+        [37,'El maestro de la Ley respondió: «El que tuvo compasión de él». Jesús le dijo: «Ve y haz tú lo mismo».']
+      ]},
+      {title:'Marta y María reciben a Jesús',verses:[
+        [38,'Mientras iban de camino, Jesús entró en un pueblo. Una mujer llamada Marta lo recibió en su casa.'],
+        [39,'Tenía una hermana llamada María, que se sentó a los pies del Señor para escuchar sus palabras.'],
+        [40,'Marta, en cambio, estaba ocupada con muchos preparativos. Se acercó y dijo: «Señor, ¿no te importa que mi hermana me deje sola con todo el trabajo? Dile que me ayude».'],
+        [41,'El Señor le respondió: «Marta, Marta, estás inquieta y preocupada por muchas cosas;'],
+        [42,'pero pocas cosas son necesarias, o más bien una sola. María ha elegido la mejor parte, y nadie se la quitará».']
+      ]}
+    ]
   }
 ];
