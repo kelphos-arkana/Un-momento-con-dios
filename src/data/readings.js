@@ -67,4 +67,108 @@ export const readings = [
       ]}
     ]
   }
+  ,
+  {
+    id: 'marcos-2',
+    book: 'Evangelio según san Marcos',
+    chapter: 'Capítulo 2',
+    reference: 'Marcos 2, 1-28',
+    title: 'Jesús perdona, llama y enseña',
+    source: 'Biblia de Scío de San Miguel (edición histórica 1807-1808)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      { title: 'Jesús sana a un hombre paralítico', verses: [
+        [1, 'Después de algunos días, Jesús volvió a Cafarnaúm. Se supo que estaba en una casa,'],
+        [2, 'y se reunió tanta gente que ya no había espacio ni siquiera junto a la puerta. Jesús les anunciaba la palabra de Dios.'],
+        [3, 'Entonces llegaron cuatro personas que llevaban a un hombre paralítico.'],
+        [4, 'Como no podían acercarlo a Jesús por la multitud, abrieron el techo sobre el lugar donde él estaba y bajaron la camilla en la que yacía el paralítico.'],
+        [5, 'Al ver la fe de aquellas personas, Jesús dijo al paralítico: «Hijo, tus pecados quedan perdonados».'],
+        [6, 'Algunos escribas estaban sentados allí y pensaban en su interior:'],
+        [7, '«¿Por qué habla así este hombre? Está blasfemando. ¿Quién puede perdonar los pecados, sino solamente Dios?».'],
+        [8, 'Jesús comprendió enseguida lo que pensaban y les dijo: «¿Por qué tienen esos pensamientos en su corazón?'],
+        [9, '¿Qué es más fácil: decirle al paralítico “Tus pecados quedan perdonados”, o decirle “Levántate, toma tu camilla y camina”?'],
+        [10, 'Pues para que sepan que el Hijo del hombre tiene autoridad en la tierra para perdonar los pecados…» Entonces dijo al paralítico:'],
+        [11, '«A ti te digo: levántate, toma tu camilla y vete a tu casa».'],
+        [12, 'El hombre se levantó inmediatamente, tomó su camilla y salió delante de todos. Todos quedaron asombrados y daban gloria a Dios, diciendo: «¡Nunca habíamos visto algo así!».']
+      ]},
+      { title: 'Jesús llama a Leví', verses: [
+        [13, 'Jesús volvió a salir hacia la orilla del mar. Mucha gente acudía a él, y él les enseñaba.'],
+        [14, 'Al pasar, vio a Leví, hijo de Alfeo, sentado en el puesto donde cobraba los impuestos. Jesús le dijo: «Sígueme». Leví se levantó y lo siguió.'],
+        [15, 'Más tarde, Jesús estaba sentado a la mesa en casa de Leví. Muchos cobradores de impuestos y pecadores comían con él y con sus discípulos, pues eran numerosos los que lo seguían.'],
+        [16, 'Cuando los escribas y los fariseos vieron que Jesús comía con pecadores y cobradores de impuestos, preguntaron a sus discípulos: «¿Por qué come y bebe con esa gente?».'],
+        [17, 'Jesús los oyó y respondió: «Los que están sanos no necesitan médico, sino los enfermos. Yo no he venido a llamar a los que se consideran justos, sino a los pecadores».']
+      ]},
+      { title: 'La enseñanza sobre el ayuno', verses: [
+        [18, 'Los discípulos de Juan y los fariseos acostumbraban ayunar. Algunos fueron a preguntarle: «¿Por qué los discípulos de Juan y los de los fariseos ayunan, pero los tuyos no?».'],
+        [19, 'Jesús les respondió: «¿Acaso pueden ayunar los invitados a una boda mientras el novio está con ellos? Mientras lo tienen a su lado, no pueden ayunar.'],
+        [20, 'Pero llegará el día en que les quitarán al novio; entonces sí ayunarán.'],
+        [21, 'Nadie cose un remiendo de tela nueva en un vestido viejo, porque la tela nueva tira de la vieja y el desgarro se hace mayor.'],
+        [22, 'Tampoco se pone vino nuevo en odres viejos. De lo contrario, el vino romperá los odres y se perderán tanto el vino como los odres. El vino nuevo debe ponerse en odres nuevos».']
+      ]},
+      { title: 'Jesús, Señor del sábado', verses: [
+        [23, 'Un sábado, mientras Jesús caminaba entre los sembrados, sus discípulos comenzaron a arrancar espigas.'],
+        [24, 'Los fariseos le dijeron: «Mira, ¿por qué hacen en sábado algo que no está permitido?».'],
+        [25, 'Jesús les respondió: «¿Nunca han leído lo que hizo David cuando él y sus compañeros tuvieron hambre y necesidad?'],
+        [26, '¿Cómo entró en la casa de Dios, en tiempos del sumo sacerdote Abiatar, y comió los panes consagrados, que solo podían comer los sacerdotes, y también dio de ellos a sus compañeros?».'],
+        [27, 'Y añadió: «El sábado fue hecho para el ser humano, y no el ser humano para el sábado.'],
+        [28, 'Por eso, el Hijo del hombre también es Señor del sábado».']
+      ]}
+    ]
+  },
+  {
+    id: 'marcos-3',
+    book: 'Evangelio según san Marcos',
+    chapter: 'Capítulo 3',
+    reference: 'Marcos 3, 1-35',
+    title: 'Jesús sana, elige a los Doce y anuncia el Reino',
+    source: 'Biblia de Scío de San Miguel (edición histórica 1807-1808)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      { title: 'Jesús sana en sábado', verses: [
+        [1, 'Jesús entró de nuevo en la sinagoga. Allí había un hombre que tenía una mano paralizada.'],
+        [2, 'Algunos observaban atentamente a Jesús para ver si lo sanaría en sábado y así poder acusarlo.'],
+        [3, 'Jesús dijo al hombre de la mano paralizada: «Ponte de pie aquí en medio».'],
+        [4, 'Luego preguntó a los demás: «¿Está permitido en sábado hacer el bien o hacer el mal, salvar una vida o destruirla?». Pero ellos guardaron silencio.'],
+        [5, 'Jesús los miró con indignación y tristeza por la dureza de su corazón. Después dijo al hombre: «Extiende la mano». Él la extendió y su mano quedó sana.'],
+        [6, 'Los fariseos salieron y enseguida se reunieron con los herodianos para ponerse de acuerdo sobre cómo acabar con Jesús.']
+      ]},
+      { title: 'La multitud sigue a Jesús', verses: [
+        [7, 'Jesús se retiró con sus discípulos hacia el mar, y mucha gente de Galilea y Judea lo siguió.'],
+        [8, 'También acudieron personas de Jerusalén, Idumea, de la región al otro lado del Jordán y de los alrededores de Tiro y Sidón. Habían oído hablar de todo lo que hacía.'],
+        [9, 'Jesús pidió a sus discípulos que tuvieran preparada una barca para que la multitud no lo aplastara.'],
+        [10, 'Como había sanado a muchos, todos los que padecían alguna enfermedad se acercaban para tocarlo.'],
+        [11, 'Cuando los espíritus impuros lo veían, caían ante él y gritaban:'],
+        [12, '«¡Tú eres el Hijo de Dios!». Pero Jesús les ordenaba con firmeza que no revelaran quién era.']
+      ]},
+      { title: 'Jesús elige a los doce apóstoles', verses: [
+        [13, 'Después Jesús subió a un monte y llamó a los que quiso. Ellos fueron hacia él.'],
+        [14, 'Eligió a doce para que estuvieran con él y para enviarlos a predicar,'],
+        [15, 'dándoles autoridad para sanar enfermedades y expulsar demonios.'],
+        [16, 'Estos son los doce que eligió: Simón, a quien dio el nombre de Pedro;'],
+        [17, 'Santiago, hijo de Zebedeo, y Juan, hermano de Santiago, a quienes llamó Boanerges, que significa «hijos del trueno»;'],
+        [18, 'Andrés, Felipe, Bartolomé, Mateo, Tomás, Santiago hijo de Alfeo, Tadeo, Simón el cananeo'],
+        [19, 'y Judas Iscariote, el mismo que después lo entregó.']
+      ]},
+      { title: 'Jesús y las acusaciones de sus adversarios', verses: [
+        [20, 'Jesús volvió a casa, y se reunió otra vez tanta gente que él y sus discípulos ni siquiera podían comer.'],
+        [21, 'Cuando sus familiares se enteraron, fueron a buscarlo, porque algunos decían que había perdido el juicio.'],
+        [22, 'Los escribas que habían bajado de Jerusalén decían: «Está poseído por Beelzebul» y «Expulsa a los demonios con el poder del jefe de los demonios».'],
+        [23, 'Jesús los llamó y les explicó con comparaciones: «¿Cómo puede Satanás expulsar a Satanás?'],
+        [24, 'Si un reino está dividido contra sí mismo, ese reino no puede mantenerse.'],
+        [25, 'Y si una familia está dividida contra sí misma, tampoco podrá mantenerse.'],
+        [26, 'Si Satanás se rebela contra sí mismo y queda dividido, no podrá subsistir; su fin habrá llegado.'],
+        [27, 'Nadie puede entrar en la casa de un hombre fuerte para robar sus bienes sin antes atarlo. Solo entonces podrá saquear su casa.'],
+        [28, 'Les aseguro que a los seres humanos se les pueden perdonar todos los pecados y todas las blasfemias que pronuncien.'],
+        [29, 'Pero quien blasfeme contra el Espíritu Santo no tendrá perdón jamás: será responsable de un pecado eterno».'],
+        [30, 'Jesús dijo esto porque ellos afirmaban que estaba poseído por un espíritu impuro.']
+      ]},
+      { title: 'La verdadera familia de Jesús', verses: [
+        [31, 'Entonces llegaron la madre y los hermanos de Jesús. Se quedaron afuera y mandaron llamarlo.'],
+        [32, 'Mucha gente estaba sentada alrededor de él. Le dijeron: «Tu madre y tus hermanos están afuera y te buscan».'],
+        [33, 'Jesús les respondió: «¿Quién es mi madre y quiénes son mis hermanos?».'],
+        [34, 'Y mirando a quienes estaban sentados a su alrededor, dijo: «Aquí están mi madre y mis hermanos.'],
+        [35, 'Porque quien cumple la voluntad de Dios, ese es mi hermano, mi hermana y mi madre».']
+      ]}
+    ]
+  }
 ];
