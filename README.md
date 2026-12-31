@@ -16,7 +16,7 @@ npm run dev
 - Interfaz adaptable a móviles y pantallas grandes.
 - Botones grandes, foco visible y controles accesibles por teclado.
 - Compartir con el menú nativo del teléfono o mediante WhatsApp.
-- Textos de lectura incorporados: Marcos 1–13 completos (373 versículos), con adaptación propia al español actual basada en la Biblia histórica de Scío.
+- Textos de lectura incorporados: Marcos 1–16 y Mateo 1–2 completos (726 versículos), con adaptación propia al español actual basada en la Biblia histórica de Scío.
 - Lectura en voz alta mediante la voz española disponible en el dispositivo.
 - Estructura PWA con manifiesto y caché básica para recursos de la aplicación.
 - Flujo de despliegue a GitHub Pages.
@@ -24,7 +24,7 @@ npm run dev
 
 ## Texto bíblico y criterios editoriales
 
-Las lecturas integradas son Marcos 1–13 completos. Se tomó como referencia la traducción católica histórica de Felipe Scío de San Miguel (1790–1793), cuyo texto original es de dominio público por la antigüedad de la obra y la muerte del traductor en 1796. La redacción mostrada en la aplicación es una adaptación propia al español actual: no debe presentarse como cita literal ni como una traducción oficial contemporánea.
+Las lecturas integradas son Marcos 1–16 y Mateo 1–2 completos. Se tomó como referencia la traducción católica histórica de Felipe Scío de San Miguel (1790–1793), cuyo texto original es de dominio público por la antigüedad de la obra y la muerte del traductor en 1796. La redacción mostrada en la aplicación es una adaptación propia al español actual: no debe presentarse como cita literal ni como una traducción oficial contemporánea.
 
 La adaptación busca conservar el sentido del texto, modernizar vocabulario y sintaxis, y facilitar la lectura en pantalla y en voz alta. Antes de ampliar el corpus, se debe cotejar cada pasaje con un ejemplar histórico de dominio público y revisar cuidadosamente la fidelidad bíblica. Las transcripciones, notas, correcciones y ediciones digitales modernas pueden tener condiciones propias, aunque la obra original sea de dominio público.
 
@@ -38,7 +38,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 
 ## Pendientes
 
-1. Revisar y cotejar Marcos 1–13 versículo por versículo con el ejemplar histórico y validar la adaptación.
+1. Revisar y cotejar Marcos 1–16 y Mateo 1–2 versículo por versículo con el ejemplar histórico y validar la adaptación.
 2. Continuar incorporando los demás capítulos y Evangelios con el mismo criterio editorial.
 3. Decidir si más adelante se solicitará autorización para ofrecer el leccionario litúrgico oficial de México.
 4. Probar la voz en distintos Android y permitir elegir voz/velocidad si hace falta.
@@ -54,7 +54,9 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 - Cada capítulo nuevo debe incluir: título de secciones, versículos numerados, redacción clara para lectores mexicanos, texto apto para lectura en voz alta y referencia explícita a la fuente histórica y a la adaptación.
 
 ### Contenido disponible
-- Evangelio según san Marcos: capítulos 1 al 16 completos (678 versículos), en adaptación propia al español actual basada en la Biblia de Scío.
-- Pendientes: los evangelios de Mateo, Lucas y Juan.
+- Evangelio según san Marcos: capítulos 1 al 16 completos (678 versículos).
+- Evangelio según san Mateo: capítulos 1 y 2 completos (48 versículos).
+- Total integrado: 726 versículos.
+- Pendientes: Mateo 3–28 y los evangelios de Lucas y Juan.
 - El capítulo 16 conserva el final largo tradicional (versículos 9–20), identificado expresamente en la ficha del capítulo.
 - La adaptación debe seguir cotejándose con la edición histórica antes de considerarse revisión editorial definitiva.
