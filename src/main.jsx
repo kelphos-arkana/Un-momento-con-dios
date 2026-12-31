@@ -1,0 +1,170 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { BookOpen, HeartHandshake, MessageCircle, Pause, Volume2, X, WifiOff } from 'lucide-react';
+import './styles.css';
+
+const APP_URL = 'https://kelphos-arkana.github.io/Un-momento-con-dios/';
+const SHARE_MESSAGE = '🙏 Te comparto Un momento con Dios, un espacio sencillo para acercarnos a la Palabra del Señor. Que Dios te bendiga. ❤️';
+
+function App() {
+  const [modal, setModal] = useState('');
+  const [online, setOnline] = useState(navigator.onLine);
+  const [playing, setPlaying] = useState(false);
+  const [installPrompt, setInstallPrompt] = useState(null);
+  const [installed, setInstalled] = useState(false);
+  const dialogRef = useRef(null);
+  const today = useMemo(() => new Intl.DateTimeFormat('es-MX', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+  }).format(new Date()), []);
+
+  useEffect(() => {
+    const onlineHandler = () => setOnline(true);
+    const offlineHandler = () => setOnline(false);
+    const installHandler = (event) => { event.preventDefault(); setInstallPrompt(event); };
+    const installedHandler = () => { setInstalled(true); setInstallPrompt(null); };
+    window.addEventListener('online', onlineHandler);
+    window.addEventListener('offline', offlineHandler);
+    window.addEventListener('beforeinstallprompt', installHandler);
+    window.addEventListener('appinstalled', installedHandler);
+    if ('serviceWorker' in navigator && import.meta.env.PROD) {
+      navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+    }
+    return () => {
+      window.removeEventListener('online', onlineHandler);
+      window.removeEventListener('offline', offlineHandler);
+      window.removeEventListener('beforeinstallprompt', installHandler);
+      window.removeEventListener('appinstalled', installedHandler);
+      window.speechSynthesis?.cancel();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!modal) return;
+    dialogRef.current?.focus();
+    const onKeyDown = (event) => { if (event.key === 'Escape') setModal(''); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [modal]);
+
+  function speakNotice() {
+    if (!('speechSynthesis' in window)) {
+      setModal('audio');
+      return;
+    }
+    if (playing) {
+      window.speechSynthesis.pause();
+      setPlaying(false);
+      return;
+    }
+    const message = 'Estamos preparando las lecturas católicas autorizadas para esta aplicación. Muy pronto podrás escuchar aquí el Evangelio del día.';
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(message);
+    utterance.lang = 'es-MX';
+    utterance.rate = 0.88;
+    utterance.onend = () => setPlaying(false);
+    utterance.onerror = () => setPlaying(false);
+    window.speechSynthesis.speak(utterance);
+    setPlaying(true);
+  }
+
+  async function shareApp() {
+    const text = `${SHARE_MESSAGE}\n${APP_URL}`;
+    if (navigator.share) {
+      try { await navigator.share({ title: 'Un momento con Dios', text: SHARE_MESSAGE, url: APP_URL }); return; }
+      catch (error) { if (error?.name === 'AbortError') return; }
+    }
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+  }
+
+  async function installApp() {
+    if (!installPrompt) return;
+    await installPrompt.prompt();
+    await installPrompt.userChoice;
+    setInstallPrompt(null);
+  }
+
+  return (
+    <main className="page">
+      <section className="app-shell" aria-label="Un momento con Dios">
+        <header className="brand">
+          <div className="brand-mark" aria-hidden="true">✝</div>
+          <h1>Un momento con Dios</h1>
+          <p>Un espacio de paz para tu día</p>
+        </header>
+
+        {!online && <div className="connection-note" role="status"><WifiOff size={18} /> Estás sin conexión. Algunas funciones pueden no estar disponibles.</div>}
+
+        <div className="hero-art" role="img" aria-label="Una cruz iluminada por una luz cálida">
+          <div className="sun-glow" />
+          <div className="cross">✝</div>
+          <div className="hero-caption">“Tu palabra es luz para mi camino”</div>
+        </div>
+
+        <section className="reading-heading" aria-labelledby="reading-title">
+          <span className="eyebrow">UN MOMENTO DE FE</span>
+          <h2 id="reading-title">El Evangelio de hoy</h2>
+          <p className="date">{today}</p>
+        </section>
+
+        <section className="preparation-card" aria-live="polite">
+          <span className="preparation-icon" aria-hidden="true">📖</span>
+          <div>
+            <h3>Estamos preparando las lecturas</h3>
+            <p>Queremos ofrecerte el Evangelio católico correcto, con una traducción autorizada. Muy pronto estará aquí.</p>
+          </div>
+        </section>
+
+        <div className="actions">
+          <button className="action-button listen" onClick={speakNotice} aria-pressed={playing}>
+            {playing ? <Pause size={29} /> : <Volume2 size={30} />}
+            <span>{playing ? 'PAUSAR AVISO' : 'ESCUCHAR AVISO'}</span>
+          </button>
+          <button className="action-button read" onClick={() => setModal('reading')}>
+            <BookOpen size={29} />
+            <span>LEER EL EVANGELIO</span>
+          </button>
+          <button className="action-button share" onClick={shareApp}>
+            <MessageCircle size={29} />
+            <span>COMPARTE LA PALABRA DEL SEÑOR</span>
+            <small>Envía esta aplicación por WhatsApp</small>
+          </button>
+          <button className="action-button donate" onClick={() => setModal('donate')}>
+            <HeartHandshake size={30} />
+            <span>DAR UNA LIMOSNA</span>
+          </button>
+          {installPrompt && !installed && <button className="action-button install" onClick={installApp}><span>INSTALAR LA APLICACIÓN</span></button>}
+        </div>
+
+        <footer>Que la paz del Señor esté contigo.</footer>
+        <p className="version">Versión de prueba · Gratuita y sin anuncios</p>
+      </section>
+
+      {modal && (
+        <div className="modal-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setModal(''); }}>
+          <section className="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabIndex={-1} ref={dialogRef}>
+            <button className="close" onClick={() => setModal('')} aria-label="Cerrar ventana"><X /></button>
+            {modal === 'reading' && <>
+              <span className="eyebrow">EL EVANGELIO DE HOY</span>
+              <h2 id="modal-title">Estamos preparando tu lectura</h2>
+              <p className="reading-text">Estamos trabajando para incluir las lecturas católicas correspondientes al calendario litúrgico de México, utilizando una traducción cuyo uso esté autorizado.</p>
+              <p className="notice">No mostraremos textos inventados ni traducciones sin permiso. Esta sección se actualizará cuando la fuente esté confirmada.</p>
+            </>}
+            {modal === 'donate' && <>
+              <span className="eyebrow">GRACIAS POR TU GENEROSIDAD</span>
+              <h2 id="modal-title">Dar una limosna</h2>
+              <p className="reading-text">Las aportaciones serán completamente voluntarias. Estamos definiendo una forma segura y transparente de recibirlas y explicar claramente su destino.</p>
+              <p className="notice">Por ahora no se solicita ni procesa ningún pago. La aplicación seguirá siendo gratuita y sin anuncios.</p>
+            </>}
+            {modal === 'audio' && <>
+              <h2 id="modal-title">Audio no disponible</h2>
+              <p className="reading-text">Este dispositivo no permite reproducir voz desde el navegador. Puedes continuar usando la lectura en pantalla.</p>
+            </>}
+            <button className="modal-ok" onClick={() => setModal('')}>ENTENDIDO</button>
+          </section>
+        </div>
+      )}
+    </main>
+  );
+}
+
+createRoot(document.getElementById('root')).render(<App />);
