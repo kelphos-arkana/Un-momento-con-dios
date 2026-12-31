@@ -663,5 +663,126 @@ export const readings = [
       ]}
     ]
   }
+,
+
+  {
+    id:'marcos-12', book:'Evangelio según san Marcos', chapter:'Capítulo 12',
+    reference:'Marcos 12, 1-44', title:'El amor a Dios y al prójimo',
+    source:'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La parábola de los viñadores',verses:[
+        [1,'Jesús comenzó a hablarles por medio de parábolas: «Un hombre plantó una viña, la rodeó con una cerca, excavó un lagar y construyó una torre. Después la arrendó a unos viñadores y se marchó de viaje.'],
+        [2,'A su debido tiempo envió a un servidor para recibir de los viñadores la parte que le correspondía de los frutos de la viña.'],
+        [3,'Pero ellos lo agarraron, lo golpearon y lo despidieron con las manos vacías.'],
+        [4,'Volvió a enviarles otro servidor; a este lo hirieron en la cabeza y lo trataron con desprecio.'],
+        [5,'Envió a otro, y a este lo mataron. Después envió a muchos más: a unos los golpearon y a otros los mataron.'],
+        [6,'Todavía le quedaba alguien a quien enviar: su hijo amado. Finalmente lo envió, pensando: “Respetarán a mi hijo”.'],
+        [7,'Pero los viñadores se dijeron: “Este es el heredero. Vamos a matarlo y la herencia será nuestra”.'],
+        [8,'Lo agarraron, lo mataron y lo echaron fuera de la viña.'],
+        [9,'¿Qué hará el dueño de la viña? Irá, acabará con esos viñadores y entregará la viña a otros.'],
+        [10,'¿No han leído esta Escritura? “La piedra que rechazaron los constructores se ha convertido en la piedra principal.'],
+        [11,'Esto lo ha hecho el Señor y es admirable a nuestros ojos”».'],
+        [12,'Ellos querían arrestarlo, porque comprendieron que la parábola iba dirigida contra ellos, pero tuvieron miedo de la multitud. Así que lo dejaron y se marcharon.']
+      ]},
+      {title:'El tributo al César',verses:[
+        [13,'Después enviaron a Jesús algunos fariseos y partidarios de Herodes para hacerlo caer en alguna trampa con sus palabras.'],
+        [14,'Se acercaron y le dijeron: «Maestro, sabemos que eres sincero y que no buscas agradar a nadie, sino que enseñas con verdad el camino de Dios. ¿Está permitido pagar el impuesto al César o no? ¿Debemos pagarlo?».'],
+        [15,'Jesús, que conocía su hipocresía, les respondió: «¿Por qué quieren ponerme a prueba? Tráiganme una moneda para verla».'],
+        [16,'Se la llevaron. Jesús les preguntó: «¿De quién es esta imagen y esta inscripción?». Ellos respondieron: «Del César».'],
+        [17,'Entonces Jesús les dijo: «Den al César lo que es del César, y a Dios lo que es de Dios». Y quedaron admirados de él.']
+      ]},
+      {title:'La resurrección de los muertos',verses:[
+        [18,'Luego se acercaron unos saduceos, que niegan la resurrección, y le plantearon esta cuestión:'],
+        [19,'«Maestro, Moisés nos dejó escrito que, si un hombre muere y deja a su esposa sin hijos, su hermano debe casarse con la viuda y dar descendencia al hermano fallecido.'],
+        [20,'Había siete hermanos. El primero se casó y murió sin dejar hijos.'],
+        [21,'El segundo se casó con la viuda y también murió sin dejar descendencia. Lo mismo ocurrió con el tercero.'],
+        [22,'Ninguno de los siete dejó hijos. Finalmente murió también la mujer.'],
+        [23,'Cuando llegue la resurrección, ¿de cuál de ellos será esposa? Porque los siete estuvieron casados con ella».'],
+        [24,'Jesús les respondió: «Están equivocados porque no conocen las Escrituras ni el poder de Dios.'],
+        [25,'Cuando los muertos resuciten, no se casarán ni serán dados en matrimonio, sino que serán como los ángeles en el cielo.'],
+        [26,'Y acerca de que los muertos resucitan, ¿no han leído en el libro de Moisés, en el pasaje de la zarza, cómo Dios le dijo: “Yo soy el Dios de Abraham, el Dios de Isaac y el Dios de Jacob”?'],
+        [27,'Dios no es Dios de muertos, sino de vivos. Ustedes están muy equivocados».']
+      ]},
+      {title:'El mandamiento más importante',verses:[
+        [28,'Uno de los escribas, que había escuchado la discusión, se acercó y, al ver lo bien que Jesús había respondido, le preguntó: «¿Cuál es el primero de todos los mandamientos?».'],
+        [29,'Jesús contestó: «El primero es: Escucha, Israel: el Señor nuestro Dios es el único Señor.'],
+        [30,'Amarás al Señor tu Dios con todo tu corazón, con toda tu alma, con toda tu mente y con todas tus fuerzas.'],
+        [31,'El segundo es este: Amarás a tu prójimo como a ti mismo. No hay mandamiento más importante que estos».'],
+        [32,'El escriba le dijo: «Muy bien, Maestro. Has dicho la verdad: Dios es uno solo y no hay otro fuera de él.'],
+        [33,'Y amarlo con todo el corazón, con toda la inteligencia y con todas las fuerzas, y amar al prójimo como a uno mismo, vale más que todos los sacrificios y ofrendas».'],
+        [34,'Jesús, al ver que había respondido con sensatez, le dijo: «No estás lejos del Reino de Dios». Y nadie se atrevió a hacerle más preguntas.']
+      ]},
+      {title:'El Mesías, hijo de David',verses:[
+        [35,'Mientras enseñaba en el templo, Jesús preguntó: «¿Cómo pueden decir los escribas que el Mesías es hijo de David?'],
+        [36,'El mismo David, inspirado por el Espíritu Santo, dijo: “El Señor dijo a mi Señor: Siéntate a mi derecha, hasta que ponga a tus enemigos debajo de tus pies”.'],
+        [37,'Si David lo llama Señor, ¿cómo puede ser solamente su hijo?». La gran multitud lo escuchaba con gusto.'],
+        [38,'En su enseñanza también decía: «Cuídense de los escribas, que gustan de pasearse con largas vestiduras, recibir saludos en las plazas'],
+        [39,'y ocupar los primeros asientos en las sinagogas y los lugares de honor en los banquetes.'],
+        [40,'Se aprovechan de las viudas y, para disimularlo, hacen largas oraciones. Por eso recibirán una condena más severa».']
+      ]},
+      {title:'La ofrenda de la viuda',verses:[
+        [41,'Jesús se sentó frente al lugar donde se depositaban las ofrendas y observaba cómo la gente echaba dinero. Muchos ricos daban grandes cantidades.'],
+        [42,'Llegó también una viuda pobre y echó dos moneditas de muy poco valor.'],
+        [43,'Jesús llamó a sus discípulos y les dijo: «Les aseguro que esta viuda pobre ha dado más que todos los demás.'],
+        [44,'Porque todos dieron de lo que les sobraba, pero ella, en su pobreza, dio todo lo que tenía para vivir».']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-13', book:'Evangelio según san Marcos', chapter:'Capítulo 13',
+    reference:'Marcos 13, 1-37', title:'Jesús invita a permanecer vigilantes',
+    source:'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús anuncia la destrucción del templo',verses:[
+        [1,'Al salir Jesús del templo, uno de sus discípulos le dijo: «Maestro, mira qué piedras y qué construcciones tan grandes».'],
+        [2,'Jesús le respondió: «¿Ves esos grandes edificios? No quedará piedra sobre piedra; todo será derribado».'],
+        [3,'Después, mientras estaba sentado en el monte de los Olivos, frente al templo, Pedro, Santiago, Juan y Andrés le preguntaron en privado:'],
+        [4,'«Dinos, ¿cuándo sucederá eso y cuál será la señal de que todas estas cosas están por cumplirse?».']
+      ]},
+      {title:'Las pruebas y la perseverancia',verses:[
+        [5,'Jesús comenzó a decirles: «Tengan cuidado de que nadie los engañe.'],
+        [6,'Vendrán muchos usando mi nombre y diciendo: “Yo soy el Mesías”, y engañarán a muchos.'],
+        [7,'Cuando oigan hablar de guerras y rumores de guerras, no se alarmen. Es necesario que estas cosas sucedan, pero todavía no será el fin.'],
+        [8,'Se levantará nación contra nación y reino contra reino. Habrá terremotos en distintos lugares y también hambre. Todo esto será apenas el comienzo de los dolores.'],
+        [9,'Pero ustedes estén atentos. Los entregarán a los tribunales y los golpearán en las sinagogas. Por causa de mí comparecerán ante gobernadores y reyes, para dar testimonio delante de ellos.'],
+        [10,'Antes es necesario que el Evangelio sea anunciado a todas las naciones.'],
+        [11,'Cuando los lleven para entregarlos, no se preocupen de antemano por lo que van a decir. En ese momento digan lo que les sea inspirado, porque no serán ustedes quienes hablen, sino el Espíritu Santo.'],
+        [12,'El hermano entregará a su hermano a la muerte, y el padre a su hijo. Los hijos se levantarán contra sus padres y los harán morir.'],
+        [13,'Todos los odiarán por causa de mi nombre. Pero quien permanezca fiel hasta el final se salvará.']
+      ]},
+      {title:'La gran tribulación',verses:[
+        [14,'Cuando vean la abominación devastadora instalada donde no debe estar —que quien lea trate de comprender—, entonces quienes estén en Judea huyan a los montes.'],
+        [15,'Quien esté en la azotea no baje ni entre en casa para sacar algo.'],
+        [16,'Quien esté en el campo no regrese a buscar su manto.'],
+        [17,'¡Qué difícil será para las mujeres embarazadas y para las que estén amamantando en aquellos días!'],
+        [18,'Oren para que esto no suceda durante el invierno.'],
+        [19,'Aquellos días serán de una tribulación como nunca la hubo desde el comienzo de la creación que Dios hizo, ni volverá a haberla.'],
+        [20,'Si el Señor no acortara aquellos días, nadie se salvaría. Pero los acortó por amor a los elegidos que él escogió.'],
+        [21,'Si entonces alguien les dice: “Miren, aquí está el Mesías” o “Está allá”, no le crean.'],
+        [22,'Porque aparecerán falsos mesías y falsos profetas, que harán señales y prodigios para engañar, si fuera posible, incluso a los elegidos.'],
+        [23,'Ustedes estén atentos. Ya les he advertido de todo.']
+      ]},
+      {title:'La venida del Hijo del hombre',verses:[
+        [24,'En aquellos días, después de esa tribulación, el sol se oscurecerá, la luna dejará de dar su resplandor,'],
+        [25,'las estrellas caerán del cielo y las fuerzas celestiales serán sacudidas.'],
+        [26,'Entonces verán al Hijo del hombre venir entre las nubes con gran poder y gloria.'],
+        [27,'Él enviará a sus ángeles y reunirá a sus elegidos desde los cuatro puntos cardinales, desde los extremos de la tierra hasta los del cielo.']
+      ]},
+      {title:'La lección de la higuera y la vigilancia',verses:[
+        [28,'Aprendan esta comparación de la higuera: cuando sus ramas se ponen tiernas y brotan las hojas, saben que el verano está cerca.'],
+        [29,'De la misma manera, cuando vean que suceden estas cosas, sepan que él está cerca, a las puertas.'],
+        [30,'Les aseguro que no pasará esta generación antes de que todo esto suceda.'],
+        [31,'El cielo y la tierra pasarán, pero mis palabras no pasarán.'],
+        [32,'En cuanto al día y la hora, nadie los conoce: ni los ángeles del cielo ni el Hijo, sino solamente el Padre.'],
+        [33,'Estén atentos y despiertos, porque no saben cuándo llegará ese momento.'],
+        [34,'Sucederá como cuando un hombre se va de viaje: deja su casa, confía a cada servidor su tarea y ordena al portero que permanezca vigilante.'],
+        [35,'Por eso, manténganse despiertos, porque no saben cuándo regresará el dueño de la casa: si al atardecer, a medianoche, al canto del gallo o al amanecer.'],
+        [36,'No sea que llegue de repente y los encuentre dormidos.'],
+        [37,'Lo que les digo a ustedes se lo digo a todos: ¡permanezcan vigilantes!».']
+      ]}
+    ]
+  }
 
 ];
