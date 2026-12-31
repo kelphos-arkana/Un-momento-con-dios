@@ -1653,7 +1653,7 @@ export const readings = [
         [56,'Sus padres quedaron asombrados, pero Jesús les mandó que no contaran a nadie lo que había sucedido.']
       ]}
     ]
-    ,
+  },
   {
     id: 'lucas-9',
     book: 'Evangelio según san Lucas',
@@ -1815,7 +1815,7 @@ export const readings = [
         [42,'pero pocas cosas son necesarias, o más bien una sola. María ha elegido la mejor parte, y nadie se la quitará».']
       ]}
     ]
-    ,
+  },
   {
     id: 'lucas-11',
     book: 'Evangelio según san Lucas',
@@ -1980,7 +1980,7 @@ export const readings = [
         [59,'Te digo que no saldrás de allí hasta que hayas pagado hasta la última moneda».']
       ]}
     ]
-    ,
+  },
   {
     id: 'lucas-13',
     book: 'Evangelio según san Lucas',
