@@ -2197,4 +2197,402 @@ export const readings = [
       ]}
     ]
   }
+,
+{
+  id: "lucas-17",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 17",
+  reference: "Lucas 17, 1-37",
+  title: "La fe, el servicio y la venida del Reino",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "El escándalo y el perdón",
+      verses: [
+        [
+          1,
+          "Jesús dijo a sus discípulos: «Es inevitable que haya ocasiones de caer, pero ¡ay de quien las provoque!"
+        ],
+        [
+          2,
+          "Más le valdría que le ataran al cuello una piedra de molino y lo arrojaran al mar, antes que hacer caer a uno de estos pequeños."
+        ],
+        [
+          3,
+          "Cuídense. Si tu hermano peca, repréndelo; y si se arrepiente, perdónalo."
+        ],
+        [
+          4,
+          "Y si peca contra ti siete veces en un día y siete veces vuelve diciendo: “Me arrepiento”, perdónalo»."
+        ]
+      ]
+    },
+    {
+      title: "La fuerza de la fe",
+      verses: [
+        [
+          5,
+          "Los apóstoles dijeron al Señor: «Auméntanos la fe»."
+        ],
+        [
+          6,
+          "El Señor respondió: «Si tuvieran fe como un grano de mostaza, podrían decirle a esta morera: “Arráncate y plántate en el mar”, y les obedecería»."
+        ]
+      ]
+    },
+    {
+      title: "El servidor humilde",
+      verses: [
+        [
+          7,
+          "«¿Quién de ustedes, si tiene un servidor que ara o cuida el ganado, le dice cuando vuelve del campo: “Ven y siéntate a la mesa”?"
+        ],
+        [
+          8,
+          "¿No le dirá más bien: “Prepárame la cena y sírveme; después comerás tú”? "
+        ],
+        [
+          9,
+          "¿Acaso tiene que agradecerle porque hizo lo que se le mandó?"
+        ],
+        [
+          10,
+          "Así también ustedes, cuando hayan cumplido todo, digan: “Somos servidores que no merecen recompensa; solo hemos cumplido nuestro deber”»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús sana a diez leprosos",
+      verses: [
+        [
+          11,
+          "Mientras Jesús iba camino de Jerusalén, atravesó la región entre Samaría y Galilea."
+        ],
+        [
+          12,
+          "Al entrar en un pueblo, le salieron al encuentro diez hombres enfermos de lepra, que se quedaron a cierta distancia."
+        ],
+        [
+          13,
+          "Levantaron la voz: «¡Jesús, Maestro, ten compasión de nosotros!»."
+        ],
+        [
+          14,
+          "Al verlos, Jesús les dijo: «Vayan a presentarse a los sacerdotes». Y mientras iban, quedaron limpios."
+        ],
+        [
+          15,
+          "Uno de ellos, al verse curado, regresó alabando a Dios en voz alta."
+        ],
+        [
+          16,
+          "Se postró a los pies de Jesús y le dio gracias. Era samaritano."
+        ],
+        [
+          17,
+          "Jesús preguntó: «¿No quedaron limpios los diez? ¿Dónde están los otros nueve?"
+        ],
+        [
+          18,
+          "¿No hubo quien regresara para dar gloria a Dios, sino este extranjero?»."
+        ],
+        [
+          19,
+          "Y le dijo: «Levántate y vete; tu fe te ha salvado»."
+        ]
+      ]
+    },
+    {
+      title: "La llegada del Reino de Dios",
+      verses: [
+        [
+          20,
+          "Los fariseos preguntaron cuándo llegaría el Reino de Dios. Jesús respondió: «El Reino de Dios no viene de manera que pueda observarse como un espectáculo."
+        ],
+        [
+          21,
+          "Tampoco dirán: “Está aquí” o “Está allá”, porque el Reino de Dios está en medio de ustedes»."
+        ],
+        [
+          22,
+          "Después dijo a sus discípulos: «Llegará el tiempo en que desearán ver uno de los días del Hijo del hombre, y no lo verán."
+        ],
+        [
+          23,
+          "Les dirán: “Está allí” o “Está aquí”. No vayan ni los sigan."
+        ],
+        [
+          24,
+          "Porque así como el relámpago ilumina el cielo de un extremo al otro, así será el Hijo del hombre en su día."
+        ],
+        [
+          25,
+          "Pero primero es necesario que padezca mucho y sea rechazado por esta generación."
+        ],
+        [
+          26,
+          "Como sucedió en los días de Noé, así sucederá en los días del Hijo del hombre:"
+        ],
+        [
+          27,
+          "comían, bebían, se casaban y daban en matrimonio, hasta que Noé entró en el arca. Entonces llegó el diluvio y acabó con todos."
+        ],
+        [
+          28,
+          "Lo mismo sucedió en los días de Lot: comían, bebían, compraban, vendían, plantaban y construían."
+        ],
+        [
+          29,
+          "Pero el día en que Lot salió de Sodoma, cayó del cielo una lluvia de fuego y azufre que acabó con todos."
+        ],
+        [
+          30,
+          "Así será el día en que se manifieste el Hijo del hombre."
+        ],
+        [
+          31,
+          "En aquel día, quien esté en la azotea y tenga sus cosas dentro, que no baje a recogerlas; y quien esté en el campo, que no vuelva atrás."
+        ],
+        [
+          32,
+          "Acuérdense de la mujer de Lot."
+        ],
+        [
+          33,
+          "Quien intente conservar su vida la perderá, pero quien la entregue la salvará."
+        ],
+        [
+          34,
+          "Les digo que aquella noche estarán dos en una misma cama: uno será llevado y el otro quedará."
+        ],
+        [
+          35,
+          "Dos mujeres estarán moliendo juntas: una será llevada y la otra quedará."
+        ],
+        [
+          36,
+          "Dos hombres estarán en el campo: uno será llevado y el otro quedará."
+        ],
+        [
+          37,
+          "Ellos preguntaron: «¿Dónde sucederá esto, Señor?». Él respondió: «Donde esté el cuerpo, allí se reunirán los buitres»."
+        ]
+      ]
+    }
+  ]
+},
+{
+  id: "lucas-18",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 18",
+  reference: "Lucas 18, 1-43",
+  title: "La oración perseverante y la misericordia de Jesús",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "La viuda insistente",
+      verses: [
+        [
+          1,
+          "Jesús les contó una parábola para enseñarles que debían orar siempre y no desanimarse."
+        ],
+        [
+          2,
+          "«En una ciudad había un juez que no respetaba a Dios ni tenía consideración por las personas."
+        ],
+        [
+          3,
+          "En aquella ciudad vivía una viuda que acudía a él: “Hazme justicia frente a mi adversario”."
+        ],
+        [
+          4,
+          "Durante mucho tiempo el juez no quiso atenderla, pero después pensó: “Aunque no respeto a Dios ni tengo consideración por nadie,"
+        ],
+        [
+          5,
+          "como esta viuda no deja de insistir, le haré justicia para que no siga molestándome”»."
+        ],
+        [
+          6,
+          "El Señor añadió: «Escuchen lo que dice ese juez injusto."
+        ],
+        [
+          7,
+          "¿Y Dios no hará justicia a sus elegidos, que claman a él día y noche? ¿Los hará esperar?"
+        ],
+        [
+          8,
+          "Les digo que pronto les hará justicia. Pero cuando venga el Hijo del hombre, ¿encontrará fe sobre la tierra?»."
+        ]
+      ]
+    },
+    {
+      title: "El fariseo y el publicano",
+      verses: [
+        [
+          9,
+          "Jesús contó esta parábola a algunos que se tenían por justos y despreciaban a los demás:"
+        ],
+        [
+          10,
+          "«Dos hombres subieron al templo a orar: uno era fariseo y el otro cobrador de impuestos."
+        ],
+        [
+          11,
+          "El fariseo, de pie, oraba así: “Dios mío, te doy gracias porque no soy como los demás: ladrones, injustos, adúlteros, ni como ese cobrador de impuestos."
+        ],
+        [
+          12,
+          "Ayuno dos veces por semana y doy la décima parte de todo lo que gano”."
+        ],
+        [
+          13,
+          "El cobrador de impuestos se quedó a distancia; no se atrevía ni a levantar los ojos al cielo, sino que se golpeaba el pecho: “Dios mío, ten compasión de mí, que soy pecador”."
+        ],
+        [
+          14,
+          "Les digo que este regresó a su casa justificado, y no el otro. Quien se engrandece será humillado, y quien se humilla será engrandecido»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús bendice a los niños",
+      verses: [
+        [
+          15,
+          "También llevaban a Jesús a los niños pequeños para que los tocara. Al verlo, los discípulos los reprendían."
+        ],
+        [
+          16,
+          "Pero Jesús los llamó y dijo: «Dejen que los niños se acerquen a mí; no se lo impidan, porque el Reino de Dios pertenece a quienes son como ellos."
+        ],
+        [
+          17,
+          "Les aseguro que quien no reciba el Reino de Dios como un niño no entrará en él»."
+        ]
+      ]
+    },
+    {
+      title: "El hombre rico",
+      verses: [
+        [
+          18,
+          "Un hombre importante le preguntó: «Maestro bueno, ¿qué debo hacer para heredar la vida eterna?»."
+        ],
+        [
+          19,
+          "Jesús le respondió: «¿Por qué me llamas bueno? Nadie es bueno sino solo Dios."
+        ],
+        [
+          20,
+          "Conoces los mandamientos: no cometerás adulterio, no matarás, no robarás, no darás falso testimonio; honra a tu padre y a tu madre»."
+        ],
+        [
+          21,
+          "Él dijo: «Todo eso lo he cumplido desde mi juventud»."
+        ],
+        [
+          22,
+          "Al oírlo, Jesús le dijo: «Todavía te falta una cosa: vende todo lo que tienes, reparte el dinero entre los pobres y tendrás un tesoro en el cielo. Después ven y sígueme»."
+        ],
+        [
+          23,
+          "Pero al escuchar estas palabras, el hombre se puso muy triste, porque era muy rico."
+        ],
+        [
+          24,
+          "Jesús, al verlo triste, dijo: «¡Qué difícil es para quienes tienen riquezas entrar en el Reino de Dios!"
+        ],
+        [
+          25,
+          "Es más fácil que un camello pase por el ojo de una aguja que un rico entre en el Reino de Dios»."
+        ],
+        [
+          26,
+          "Los que lo escuchaban preguntaron: «Entonces, ¿quién podrá salvarse?»."
+        ],
+        [
+          27,
+          "Jesús respondió: «Lo que es imposible para los seres humanos es posible para Dios»."
+        ],
+        [
+          28,
+          "Pedro dijo: «Nosotros hemos dejado lo que teníamos para seguirte»."
+        ],
+        [
+          29,
+          "Jesús les respondió: «Les aseguro que nadie que haya dejado casa, esposa, hermanos, padres o hijos por el Reino de Dios"
+        ],
+        [
+          30,
+          "dejará de recibir mucho más en este tiempo y, en el mundo futuro, la vida eterna»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús anuncia su pasión",
+      verses: [
+        [
+          31,
+          "Jesús tomó aparte a los Doce y les dijo: «Miren, subimos a Jerusalén. Allí se cumplirá todo lo que los profetas escribieron acerca del Hijo del hombre."
+        ],
+        [
+          32,
+          "Será entregado a los paganos, se burlarán de él, lo insultarán y lo escupirán."
+        ],
+        [
+          33,
+          "Después de azotarlo, lo matarán, pero al tercer día resucitará»."
+        ],
+        [
+          34,
+          "Ellos no comprendieron nada de esto; aquellas palabras les resultaban ocultas y no entendían lo que les decía."
+        ]
+      ]
+    },
+    {
+      title: "Jesús devuelve la vista a un ciego",
+      verses: [
+        [
+          35,
+          "Cuando Jesús se acercaba a Jericó, un ciego estaba sentado junto al camino pidiendo limosna."
+        ],
+        [
+          36,
+          "Al oír pasar a la multitud, preguntó qué sucedía."
+        ],
+        [
+          37,
+          "Le dijeron que pasaba Jesús de Nazaret."
+        ],
+        [
+          38,
+          "Entonces gritó: «¡Jesús, Hijo de David, ten compasión de mí!»."
+        ],
+        [
+          39,
+          "Los que iban delante lo reprendían para que se callara, pero él gritaba todavía más: «¡Hijo de David, ten compasión de mí!»."
+        ],
+        [
+          40,
+          "Jesús se detuvo y mandó que se lo llevaran. Cuando estuvo cerca, le preguntó:"
+        ],
+        [
+          41,
+          "«¿Qué quieres que haga por ti?». Él respondió: «Señor, que pueda ver»."
+        ],
+        [
+          42,
+          "Jesús le dijo: «Recobra la vista; tu fe te ha salvado»."
+        ],
+        [
+          43,
+          "Al instante recobró la vista y siguió a Jesús, glorificando a Dios. Y todo el pueblo, al verlo, alababa a Dios."
+        ]
+      ]
+    }
+  ]
+}
 ];
