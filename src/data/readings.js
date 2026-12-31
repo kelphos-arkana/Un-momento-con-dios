@@ -977,5 +977,82 @@ export const readings = [
       ]}
     ]
   }
+  ,
+  {
+    id:'mateo-1', book:'Evangelio según san Mateo', chapter:'Capítulo 1',
+    reference:'Mateo 1, 1-25', title:'La genealogía y el nacimiento de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La genealogía de Jesucristo',verses:[
+        [1,'Genealogía de Jesucristo, hijo de David, hijo de Abraham.'],
+        [2,'Abraham engendró a Isaac; Isaac engendró a Jacob; Jacob engendró a Judá y a sus hermanos.'],
+        [3,'Judá engendró, de Tamar, a Farés y a Zara. Farés engendró a Esrón, y Esrón engendró a Aram.'],
+        [4,'Aram engendró a Aminadab; Aminadab engendró a Naasón; Naasón engendró a Salmón.'],
+        [5,'Salmón engendró, de Rahab, a Booz; Booz engendró, de Rut, a Obed; y Obed engendró a Jesé.'],
+        [6,'Jesé engendró al rey David. David engendró a Salomón, de la que había sido esposa de Urías.'],
+        [7,'Salomón engendró a Roboam; Roboam engendró a Abías; Abías engendró a Asá.'],
+        [8,'Asá engendró a Josafat; Josafat engendró a Joram; Joram engendró a Ozías.'],
+        [9,'Ozías engendró a Joatam; Joatam engendró a Acaz; Acaz engendró a Ezequías.'],
+        [10,'Ezequías engendró a Manasés; Manasés engendró a Amón; Amón engendró a Josías.'],
+        [11,'Josías engendró a Jeconías y a sus hermanos, en el tiempo de la deportación a Babilonia.'],
+        [12,'Después de la deportación a Babilonia, Jeconías engendró a Salatiel; Salatiel engendró a Zorobabel.'],
+        [13,'Zorobabel engendró a Abiud; Abiud engendró a Eliacim; Eliacim engendró a Azor.'],
+        [14,'Azor engendró a Sadoc; Sadoc engendró a Aquim; Aquim engendró a Eliud.'],
+        [15,'Eliud engendró a Eleazar; Eleazar engendró a Matán; Matán engendró a Jacob.'],
+        [16,'Jacob engendró a José, esposo de María, de la cual nació Jesús, llamado el Cristo.'],
+        [17,'Así, hubo catorce generaciones desde Abraham hasta David; catorce desde David hasta la deportación a Babilonia; y catorce desde la deportación hasta Cristo.']
+      ]},
+      {title:'El anuncio a José y el nacimiento de Jesús',verses:[
+        [18,'El nacimiento de Jesucristo sucedió así: María, su madre, estaba comprometida con José y, antes de vivir juntos, se encontró encinta por obra del Espíritu Santo.'],
+        [19,'José, su esposo, que era justo y no quería exponerla a la deshonra, decidió dejarla en secreto.'],
+        [20,'Mientras pensaba en esto, un ángel del Señor se le apareció en sueños y le dijo: «José, hijo de David, no tengas miedo de recibir a María como esposa, porque el niño que espera viene del Espíritu Santo.'],
+        [21,'Ella dará a luz un hijo, y tú le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados».'],
+        [22,'Todo esto sucedió para que se cumpliera lo que el Señor había anunciado por medio del profeta:'],
+        [23,'«La Virgen concebirá y dará a luz un hijo, y le pondrán por nombre Emmanuel», que significa: «Dios con nosotros».'],
+        [24,'Cuando José despertó, hizo lo que el ángel del Señor le había mandado y recibió a María como esposa.'],
+        [25,'Y, sin haber vivido conyugalmente con ella, María dio a luz un hijo, y José le puso por nombre Jesús.']
+      ]}
+    ]
+  },
+  {
+    id:'mateo-2', book:'Evangelio según san Mateo', chapter:'Capítulo 2',
+    reference:'Mateo 2, 1-23', title:'Los magos, la huida a Egipto y el regreso',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La visita de los magos de Oriente',verses:[
+        [1,'Jesús nació en Belén de Judea, en tiempos del rey Herodes. Entonces llegaron a Jerusalén unos magos procedentes de Oriente.'],
+        [2,'Preguntaban: «¿Dónde está el rey de los judíos que acaba de nacer? Hemos visto su estrella en Oriente y venimos a adorarlo».'],
+        [3,'Al enterarse, el rey Herodes se inquietó, y toda Jerusalén con él.'],
+        [4,'Reunió a los jefes de los sacerdotes y a los escribas del pueblo, y les preguntó dónde debía nacer el Mesías.'],
+        [5,'Ellos le respondieron: «En Belén de Judea, porque así lo escribió el profeta:'],
+        [6,'“Y tú, Belén, tierra de Judá, no eres la menor entre las principales ciudades de Judá, porque de ti saldrá un gobernante que guiará a mi pueblo Israel”».'],
+        [7,'Entonces Herodes llamó en secreto a los magos y averiguó cuidadosamente cuándo había aparecido la estrella.'],
+        [8,'Después los envió a Belén y les dijo: «Vayan e infórmense bien acerca del niño. Cuando lo encuentren, avísenme para que yo también vaya a adorarlo».'],
+        [9,'Después de escuchar al rey, los magos se pusieron en camino. La estrella que habían visto en Oriente iba delante de ellos, hasta que se detuvo sobre el lugar donde estaba el niño.'],
+        [10,'Al ver la estrella, sintieron una alegría inmensa.'],
+        [11,'Entraron en la casa y encontraron al niño con María, su madre. Se postraron y lo adoraron; luego abrieron sus cofres y le ofrecieron oro, incienso y mirra.'],
+        [12,'Y, advertidos en sueños de que no regresaran con Herodes, volvieron a su tierra por otro camino.']
+      ]},
+      {title:'La huida a Egipto',verses:[
+        [13,'Después de que los magos se fueron, un ángel del Señor se apareció en sueños a José y le dijo: «Levántate, toma al niño y a su madre, huye a Egipto y quédate allí hasta que yo te avise, porque Herodes buscará al niño para matarlo».'],
+        [14,'José se levantó, tomó de noche al niño y a su madre, y se retiró a Egipto.'],
+        [15,'Permaneció allí hasta la muerte de Herodes. Así se cumplió lo que el Señor había anunciado por medio del profeta: «De Egipto llamé a mi Hijo».']
+      ]},
+      {title:'La muerte de los niños de Belén',verses:[
+        [16,'Herodes, al darse cuenta de que los magos lo habían engañado, se enfureció y mandó matar a todos los niños de Belén y de sus alrededores que tenían dos años o menos, según el tiempo que había averiguado de los magos.'],
+        [17,'Entonces se cumplió lo anunciado por el profeta Jeremías:'],
+        [18,'«Se oyó una voz en Ramá: llanto y profundo lamento. Raquel llora por sus hijos y no quiere ser consolada, porque ya no están».']
+      ]},
+      {title:'El regreso de Egipto y la llegada a Nazaret',verses:[
+        [19,'Después de la muerte de Herodes, un ángel del Señor se apareció en sueños a José en Egipto'],
+        [20,'y le dijo: «Levántate, toma al niño y a su madre, y regresa a la tierra de Israel, porque ya han muerto los que buscaban quitarle la vida al niño».'],
+        [21,'José se levantó, tomó al niño y a su madre, y regresó a la tierra de Israel.'],
+        [22,'Pero al saber que Arquelao reinaba en Judea en lugar de su padre Herodes, tuvo miedo de ir allá. Después de recibir una advertencia en sueños, se retiró a la región de Galilea'],
+        [23,'y fue a vivir a una ciudad llamada Nazaret. Así se cumplió lo anunciado por los profetas: «Será llamado Nazareno».']
+      ]}
+    ]
+  }
 
 ];
