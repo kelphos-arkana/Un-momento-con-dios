@@ -287,5 +287,134 @@ export const readings = [
         [43,'Jesús les ordenó con firmeza que nadie se enterara de lo sucedido y pidió que le dieran de comer a la niña.']
       ]}
     ]
+  },
+  {
+    id:'marcos-6', book:'Evangelio según san Marcos', chapter:'Capítulo 6',
+    reference:'Marcos 6, 1-56', title:'Jesús enseña, envía y alimenta a la multitud',
+    source:'Biblia de Scío de San Miguel (1797), cotejada con ejemplar histórico',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús es rechazado en su tierra',verses:[
+        [1,'Jesús salió de allí y volvió a su tierra. Sus discípulos lo acompañaban.'],
+        [2,'Cuando llegó el sábado, comenzó a enseñar en la sinagoga. Muchos, al escucharlo, se sorprendían y decían: «¿De dónde ha sacado todo esto? ¿Qué sabiduría es esta que se le ha dado? ¿Y cómo puede hacer tales milagros?».'],
+        [3,'«¿No es este el artesano, el hijo de María, hermano de Santiago, José, Judas y Simón? ¿No viven también aquí sus hermanas?». Y se escandalizaban por causa de él.'],
+        [4,'Jesús les dijo: «Un profeta es despreciado sobre todo en su propia tierra, entre sus parientes y en su casa».'],
+        [5,'No pudo hacer allí muchos milagros; solamente sanó a unos cuantos enfermos imponiéndoles las manos.'],
+        [6,'Y se admiraba de su falta de fe. Después recorrió los pueblos de los alrededores enseñando.']
+      ]},
+      {title:'Jesús envía a los Doce',verses:[
+        [7,'Jesús llamó a los Doce y comenzó a enviarlos de dos en dos. Les dio autoridad sobre los espíritus impuros.'],
+        [8,'Les ordenó que no llevaran nada para el camino, excepto un bastón: ni pan, ni bolsa, ni dinero.'],
+        [9,'Podían llevar sandalias, pero no debían ponerse dos túnicas.'],
+        [10,'También les dijo: «Cuando entren en una casa, quédense allí hasta que salgan de ese lugar.'],
+        [11,'Si en algún sitio no los reciben ni los escuchan, al salir sacúdanse el polvo de los pies como testimonio para ellos».'],
+        [12,'Ellos salieron a anunciar que la gente se convirtiera.'],
+        [13,'Expulsaban muchos demonios, ungían con aceite a numerosos enfermos y los sanaban.']
+      ]},
+      {title:'La muerte de Juan el Bautista',verses:[
+        [14,'El rey Herodes oyó hablar de Jesús, pues su nombre ya era conocido. Algunos decían: «Juan el Bautista ha resucitado de entre los muertos, y por eso actúan en él esos poderes».'],
+        [15,'Otros afirmaban: «Es Elías». Y otros: «Es un profeta, como uno de los antiguos profetas».'],
+        [16,'Al enterarse, Herodes decía: «Es Juan, a quien yo mandé decapitar; ha resucitado».'],
+        [17,'Herodes había mandado arrestar a Juan y lo había encadenado en la cárcel por causa de Herodías, esposa de su hermano Felipe, con quien él se había casado.'],
+        [18,'Juan le decía a Herodes: «No te está permitido tener por esposa a la mujer de tu hermano».'],
+        [19,'Herodías guardaba rencor contra Juan y quería matarlo, pero no podía.'],
+        [20,'Herodes respetaba a Juan, porque sabía que era un hombre justo y santo. Lo protegía y, aunque sus palabras lo desconcertaban, lo escuchaba con gusto.'],
+        [21,'Llegó una ocasión favorable: Herodes celebraba su cumpleaños e invitó a los nobles de su corte, a los oficiales y a los principales de Galilea.'],
+        [22,'Entró la hija de Herodías y bailó. Herodes y sus invitados quedaron complacidos. El rey dijo a la muchacha: «Pídeme lo que quieras y te lo daré».'],
+        [23,'Y le juró: «Te daré lo que me pidas, aunque sea la mitad de mi reino».'],
+        [24,'Ella salió y preguntó a su madre: «¿Qué debo pedir?». Su madre respondió: «La cabeza de Juan el Bautista».'],
+        [25,'La muchacha volvió enseguida ante el rey y le pidió: «Quiero que ahora mismo me des en una bandeja la cabeza de Juan el Bautista».'],
+        [26,'El rey se entristeció mucho, pero por el juramento y por sus invitados no quiso negárselo.'],
+        [27,'Enseguida envió a un guardia con la orden de traer la cabeza de Juan. El guardia fue a la cárcel y lo decapitó.'],
+        [28,'Trajo la cabeza en una bandeja y se la entregó a la muchacha; ella se la dio a su madre.'],
+        [29,'Cuando los discípulos de Juan se enteraron, fueron por su cuerpo y lo colocaron en un sepulcro.']
+      ]},
+      {title:'Jesús alimenta a cinco mil personas',verses:[
+        [30,'Los apóstoles se reunieron con Jesús y le contaron todo lo que habían hecho y enseñado.'],
+        [31,'Jesús les dijo: «Vengan conmigo a un lugar apartado para descansar un poco». Había tanta gente que iba y venía que ni siquiera tenían tiempo para comer.'],
+        [32,'Se fueron en la barca a un lugar solitario y apartado.'],
+        [33,'Pero muchos los vieron partir, los reconocieron y llegaron a pie desde todos los pueblos, adelantándose a ellos.'],
+        [34,'Al desembarcar, Jesús vio a una gran multitud y sintió compasión, porque eran como ovejas sin pastor. Entonces comenzó a enseñarles muchas cosas.'],
+        [35,'Como ya era tarde, sus discípulos se acercaron y le dijeron: «Este lugar está deshabitado y ya es muy tarde.'],
+        [36,'Despide a la gente para que vaya a los campos y pueblos cercanos a comprar algo de comer».'],
+        [37,'Jesús les respondió: «Denles ustedes de comer». Ellos dijeron: «¿Quieres que vayamos a comprar pan por doscientos denarios para darles de comer?».'],
+        [38,'Jesús les preguntó: «¿Cuántos panes tienen? Vayan a verlo». Cuando lo averiguaron, dijeron: «Cinco panes y dos pescados».'],
+        [39,'Jesús ordenó que todos se sentaran en grupos sobre la hierba verde.'],
+        [40,'Se acomodaron en grupos de cien y de cincuenta personas.'],
+        [41,'Jesús tomó los cinco panes y los dos pescados, levantó los ojos al cielo, pronunció la bendición, partió los panes y se los dio a los discípulos para que los repartieran. También distribuyó los dos pescados entre todos.'],
+        [42,'Todos comieron y quedaron satisfechos.'],
+        [43,'Después recogieron doce canastos llenos de los pedazos de pan y de pescado que habían sobrado.'],
+        [44,'Los que comieron los panes eran cinco mil hombres.']
+      ]},
+      {title:'Jesús camina sobre el agua',verses:[
+        [45,'Enseguida Jesús pidió a sus discípulos que subieran a la barca y fueran delante de él hacia Betsaida, mientras despedía a la multitud.'],
+        [46,'Después de despedirlos, subió al monte para orar.'],
+        [47,'Al anochecer, la barca estaba en medio del mar y Jesús se había quedado solo en tierra.'],
+        [48,'Vio que remaban con dificultad, porque tenían el viento en contra. Ya avanzada la noche, Jesús se acercó caminando sobre el mar y parecía que iba a pasar de largo.'],
+        [49,'Cuando lo vieron caminar sobre el agua, pensaron que era un fantasma y comenzaron a gritar.'],
+        [50,'Todos lo vieron y se llenaron de miedo. Pero Jesús les habló enseguida: «¡Ánimo! Soy yo. No tengan miedo».'],
+        [51,'Subió a la barca con ellos y el viento se calmó. Ellos quedaron profundamente asombrados,'],
+        [52,'porque todavía no habían comprendido lo ocurrido con los panes: su corazón seguía sin entender.']
+      ]},
+      {title:'Jesús sana a los enfermos en Genesaret',verses:[
+        [53,'Cuando llegaron a la otra orilla, desembarcaron en la región de Genesaret y amarraron la barca.'],
+        [54,'Apenas bajaron, la gente reconoció a Jesús.'],
+        [55,'Recorrieron toda aquella región y comenzaron a llevarle en camillas a los enfermos, allí donde escuchaban que él estaba.'],
+        [56,'A cualquier lugar al que llegaba —pueblos, ciudades o campos— ponían a los enfermos en las plazas y le rogaban que les permitiera tocar siquiera el borde de su manto. Y todos los que lo tocaban quedaban sanos.']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-7', book:'Evangelio según san Marcos', chapter:'Capítulo 7',
+    reference:'Marcos 7, 1-37', title:'La pureza del corazón y la fe que confía',
+    source:'Biblia de Scío de San Miguel (1797), cotejada con ejemplar histórico',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La tradición y los mandamientos de Dios',verses:[
+        [1,'Los fariseos y algunos escribas que habían llegado de Jerusalén se reunieron alrededor de Jesús.'],
+        [2,'Vieron que algunos de sus discípulos comían con las manos sin lavar, es decir, consideradas impuras, y los criticaron.'],
+        [3,'Los fariseos y muchos judíos no comen sin lavarse cuidadosamente las manos, siguiendo la tradición de sus antepasados.'],
+        [4,'Cuando vuelven de la plaza, no comen sin antes lavarse. También conservan otras muchas costumbres, como lavar vasos, jarras y recipientes de metal.'],
+        [5,'Los fariseos y los escribas preguntaron a Jesús: «¿Por qué tus discípulos no siguen la tradición de nuestros antepasados y comen con las manos sin lavar?».'],
+        [6,'Jesús les respondió: «Bien profetizó Isaías acerca de ustedes, hipócritas, cuando escribió: “Este pueblo me honra con los labios, pero su corazón está lejos de mí.'],
+        [7,'De nada sirve que me rindan culto, porque enseñan como doctrina mandamientos humanos”.'],
+        [8,'Ustedes dejan de lado el mandamiento de Dios y se aferran a las tradiciones de los hombres».'],
+        [9,'Y añadió: «Con tal de conservar sus tradiciones, dejan sin efecto el mandamiento de Dios.'],
+        [10,'Moisés dijo: “Honra a tu padre y a tu madre”, y también: “Quien maldiga a su padre o a su madre será condenado a muerte”.'],
+        [11,'Pero ustedes dicen que basta con que alguien declare a su padre o a su madre: “Lo que podría ayudarte es corbán”, es decir, una ofrenda dedicada a Dios.'],
+        [12,'Así ya no le permiten hacer nada por su padre o por su madre.'],
+        [13,'De ese modo anulan la palabra de Dios por la tradición que ustedes mismos transmiten. Y hacen muchas otras cosas semejantes».']
+      ]},
+      {title:'Lo que verdaderamente hace impuro al ser humano',verses:[
+        [14,'Jesús llamó de nuevo a la multitud y les dijo: «Escúchenme todos y comprendan esto:'],
+        [15,'Nada de lo que entra desde fuera en una persona puede hacerla impura. Lo que la hace impura es lo que sale de su interior.'],
+        [16,'Quien tenga oídos para escuchar, que escuche».'],
+        [17,'Cuando Jesús se apartó de la multitud y entró en casa, sus discípulos le preguntaron por el sentido de aquella enseñanza.'],
+        [18,'Él les dijo: «¿También ustedes tienen tan poca comprensión? ¿No entienden que nada de lo que entra desde fuera puede hacer impura a una persona,'],
+        [19,'porque no entra en su corazón, sino en el estómago, y después sale del cuerpo?». Así declaró puros todos los alimentos.'],
+        [20,'Y añadió: «Lo que sale de la persona es lo que la hace impura.'],
+        [21,'Porque del interior, del corazón humano, salen los malos pensamientos, las inmoralidades, los robos, los homicidios y los adulterios;'],
+        [22,'también la avaricia, la maldad, el engaño, la indecencia, la envidia, la blasfemia, el orgullo y la insensatez.'],
+        [23,'Todas estas cosas malas salen de dentro y hacen impura a la persona».']
+      ]},
+      {title:'La fe de una mujer extranjera',verses:[
+        [24,'Jesús salió de allí y se dirigió a la región de Tiro. Entró en una casa y quería que nadie lo supiera, pero no pudo permanecer oculto.'],
+        [25,'Una mujer cuya hija estaba dominada por un espíritu impuro oyó hablar de Jesús, fue a su encuentro y se arrojó a sus pies.'],
+        [26,'La mujer era pagana, de origen sirofenicio, y le rogaba que expulsara al demonio de su hija.'],
+        [27,'Jesús le dijo: «Deja que primero se alimenten los hijos, porque no está bien tomar el pan de los hijos y echárselo a los perritos».'],
+        [28,'Ella respondió: «Es verdad, Señor, pero también los perritos, debajo de la mesa, comen las migajas que dejan caer los hijos».'],
+        [29,'Jesús le dijo: «Por lo que has respondido, puedes irte: el demonio ya ha salido de tu hija».'],
+        [30,'La mujer volvió a su casa y encontró a la niña acostada en la cama; el demonio ya había salido de ella.']
+      ]},
+      {title:'Jesús sana a un hombre sordo',verses:[
+        [31,'Jesús salió de la región de Tiro, pasó por Sidón y llegó al mar de Galilea, atravesando la región de la Decápolis.'],
+        [32,'Le llevaron a un hombre sordo que apenas podía hablar y le rogaron que pusiera la mano sobre él.'],
+        [33,'Jesús lo apartó de la multitud, le puso los dedos en los oídos y, con saliva, le tocó la lengua.'],
+        [34,'Después levantó los ojos al cielo, suspiró y le dijo: «¡Effetá!», que significa: «¡Ábrete!».'],
+        [35,'Enseguida se le abrieron los oídos, se soltó el impedimento de su lengua y comenzó a hablar con claridad.'],
+        [36,'Jesús les pidió que no se lo contaran a nadie. Pero cuanto más se lo prohibía, más lo divulgaban.'],
+        [37,'La gente estaba profundamente asombrada y decía: «¡Todo lo ha hecho bien! Hace oír a los sordos y hablar a los mudos».']
+      ]}
+    ]
   }
 ];
