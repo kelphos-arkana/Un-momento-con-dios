@@ -3053,4 +3053,528 @@ export const readings = [
     }
   ]
 }
+,
+{
+  id: "lucas-21",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 21",
+  reference: "Lucas 21, 1-38",
+  title: "Permanezcan despiertos y confíen en Dios",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "La ofrenda de la viuda",
+      verses: [
+        [
+          1,
+          "Jesús levantó la mirada y vio a los ricos que depositaban sus ofrendas en el tesoro del templo."
+        ],
+        [
+          2,
+          "También vio a una viuda pobre que echaba dos moneditas."
+        ],
+        [
+          3,
+          "Entonces dijo: «Les aseguro que esta viuda pobre ha dado más que todos."
+        ],
+        [
+          4,
+          "Porque todos ellos dieron de lo que les sobraba, pero ella, en su pobreza, dio todo lo que tenía para vivir»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús anuncia la destrucción del templo",
+      verses: [
+        [
+          5,
+          "Algunos hablaban del templo, admirados por sus hermosas piedras y las ofrendas que lo adornaban. Jesús dijo:"
+        ],
+        [
+          6,
+          "«Llegará el día en que todo lo que ustedes contemplan será destruido; no quedará piedra sobre piedra»."
+        ],
+        [
+          7,
+          "Le preguntaron: «Maestro, ¿cuándo sucederá eso y cuál será la señal de que está por ocurrir?»."
+        ],
+        [
+          8,
+          "Jesús respondió: «Tengan cuidado de que nadie los engañe. Muchos vendrán usando mi nombre y diciendo: “Yo soy”, o “El tiempo está cerca”. No los sigan."
+        ],
+        [
+          9,
+          "Cuando oigan hablar de guerras y revoluciones, no se alarmen. Es necesario que estas cosas sucedan primero, pero el fin no llegará inmediatamente»."
+        ],
+        [
+          10,
+          "Después les dijo: «Se levantará nación contra nación y reino contra reino."
+        ],
+        [
+          11,
+          "Habrá grandes terremotos, hambre y epidemias en diversos lugares; sucederán cosas aterradoras y grandes señales en el cielo."
+        ],
+        [
+          12,
+          "Pero antes de todo esto, los perseguirán y los entregarán a las sinagogas y a las cárceles; los llevarán ante reyes y gobernadores por causa de mi nombre."
+        ],
+        [
+          13,
+          "Esto les dará ocasión de dar testimonio."
+        ],
+        [
+          14,
+          "Propónganse no preparar de antemano su defensa,"
+        ],
+        [
+          15,
+          "porque yo les daré palabras y sabiduría que ninguno de sus adversarios podrá resistir ni contradecir."
+        ],
+        [
+          16,
+          "Incluso sus padres, hermanos, parientes y amigos los entregarán, y a algunos de ustedes los matarán."
+        ],
+        [
+          17,
+          "Todos los odiarán por causa de mi nombre."
+        ],
+        [
+          18,
+          "Pero ni un solo cabello de su cabeza se perderá."
+        ],
+        [
+          19,
+          "Con su perseverancia salvarán sus vidas."
+        ]
+      ]
+    },
+    {
+      title: "La venida del Hijo del hombre",
+      verses: [
+        [
+          20,
+          "«Cuando vean a Jerusalén rodeada de ejércitos, sepan que se acerca su destrucción."
+        ],
+        [
+          21,
+          "Entonces, quienes estén en Judea huyan a las montañas; quienes estén dentro de la ciudad salgan de ella, y quienes estén en el campo no entren."
+        ],
+        [
+          22,
+          "Porque serán días de castigo, en los que se cumplirá todo lo que está escrito."
+        ],
+        [
+          23,
+          "¡Ay de las mujeres que estén embarazadas o criando en aquellos días! Habrá gran angustia en la tierra y castigo sobre este pueblo."
+        ],
+        [
+          24,
+          "Caerán a filo de espada y serán llevados cautivos a todas las naciones. Jerusalén será pisoteada por los pueblos hasta que se cumpla el tiempo señalado para ellos."
+        ],
+        [
+          25,
+          "«Habrá señales en el sol, la luna y las estrellas; en la tierra, las naciones estarán angustiadas y desconcertadas por el estruendo del mar y de sus olas."
+        ],
+        [
+          26,
+          "Los hombres desfallecerán de miedo ante lo que amenaza al mundo, porque las fuerzas del cielo serán sacudidas."
+        ],
+        [
+          27,
+          "Entonces verán al Hijo del hombre venir en una nube, con gran poder y gloria."
+        ],
+        [
+          28,
+          "Cuando comiencen a suceder estas cosas, levántense y alcen la cabeza, porque se acerca su liberación»."
+        ]
+      ]
+    },
+    {
+      title: "La parábola de la higuera",
+      verses: [
+        [
+          29,
+          "Jesús les contó esta parábola: «Miren la higuera y todos los árboles."
+        ],
+        [
+          30,
+          "Cuando ven que brotan, saben por ustedes mismos que el verano está cerca."
+        ],
+        [
+          31,
+          "De la misma manera, cuando vean que suceden estas cosas, sepan que el Reino de Dios está cerca."
+        ],
+        [
+          32,
+          "Les aseguro que no pasará esta generación hasta que todo esto suceda."
+        ],
+        [
+          33,
+          "El cielo y la tierra pasarán, pero mis palabras no pasarán."
+        ],
+        [
+          34,
+          "«Cuídense de que sus corazones no se emboten por los excesos, la embriaguez y las preocupaciones de la vida, y que aquel día los sorprenda de repente."
+        ],
+        [
+          35,
+          "Porque llegará como una trampa sobre todos los habitantes de la tierra."
+        ],
+        [
+          36,
+          "Permanezcan despiertos y oren en todo momento, para que tengan fuerzas para escapar de todo lo que debe suceder y puedan presentarse ante el Hijo del hombre»."
+        ],
+        [
+          37,
+          "Durante el día Jesús enseñaba en el templo; por la noche salía y se quedaba en el monte llamado de los Olivos."
+        ],
+        [
+          38,
+          "Y todo el pueblo acudía temprano al templo para escucharlo."
+        ]
+      ]
+    }
+  ]
+},
+{
+  id: "lucas-22",
+  book: "Evangelio según san Lucas",
+  chapter: "Capítulo 22",
+  reference: "Lucas 22, 1-71",
+  title: "La última cena y la pasión de Jesús",
+  source: "Biblia de Scío de San Miguel (1790-1793)",
+  adaptation: "Adaptación propia al español actual basada en el texto histórico de Scío.",
+  sections: [
+    {
+      title: "La conspiración contra Jesús",
+      verses: [
+        [
+          1,
+          "Se acercaba la fiesta de los panes sin levadura, llamada Pascua."
+        ],
+        [
+          2,
+          "Los sumos sacerdotes y los escribas buscaban cómo matar a Jesús, pero temían al pueblo."
+        ],
+        [
+          3,
+          "Entonces Satanás entró en Judas, llamado Iscariote, que pertenecía al grupo de los Doce."
+        ],
+        [
+          4,
+          "Judas fue a hablar con los sumos sacerdotes y los jefes de la guardia del templo para acordar cómo entregárselo."
+        ],
+        [
+          5,
+          "Ellos se alegraron y acordaron darle dinero."
+        ],
+        [
+          6,
+          "Judas aceptó y buscaba una oportunidad para entregarlo sin que la multitud se diera cuenta."
+        ]
+      ]
+    },
+    {
+      title: "Preparativos para la Pascua",
+      verses: [
+        [
+          7,
+          "Llegó el día de los panes sin levadura, en el que debía sacrificarse el cordero pascual."
+        ],
+        [
+          8,
+          "Jesús envió a Pedro y a Juan, diciéndoles: «Vayan a preparar la Pascua para que la comamos»."
+        ],
+        [
+          9,
+          "Ellos le preguntaron: «¿Dónde quieres que la preparemos?»."
+        ],
+        [
+          10,
+          "Él respondió: «Al entrar en la ciudad encontrarán a un hombre que lleva un cántaro de agua. Síganlo hasta la casa donde entre,"
+        ],
+        [
+          11,
+          "y díganle al dueño: “El Maestro pregunta dónde está la habitación en la que comerá la Pascua con sus discípulos”."
+        ],
+        [
+          12,
+          "Él les mostrará una sala grande, preparada en el piso de arriba. Allí hagan los preparativos»."
+        ],
+        [
+          13,
+          "Fueron y encontraron todo tal como Jesús les había dicho, y prepararon la Pascua."
+        ]
+      ]
+    },
+    {
+      title: "La última cena",
+      verses: [
+        [
+          14,
+          "Cuando llegó la hora, Jesús se sentó a la mesa con los apóstoles."
+        ],
+        [
+          15,
+          "Les dijo: «He deseado ardientemente comer esta Pascua con ustedes antes de padecer."
+        ],
+        [
+          16,
+          "Porque les digo que ya no la comeré hasta que alcance su cumplimiento en el Reino de Dios»."
+        ],
+        [
+          17,
+          "Tomó una copa, dio gracias y dijo: «Tomen esto y repártanlo entre ustedes."
+        ],
+        [
+          18,
+          "Porque les digo que desde ahora no beberé del fruto de la vid hasta que llegue el Reino de Dios»."
+        ],
+        [
+          19,
+          "Luego tomó pan, dio gracias, lo partió y se lo dio, diciendo: «Esto es mi cuerpo, que se entrega por ustedes. Hagan esto en memoria mía»."
+        ],
+        [
+          20,
+          "Después de cenar, hizo lo mismo con la copa y dijo: «Esta copa es la nueva alianza en mi sangre, que se derrama por ustedes."
+        ],
+        [
+          21,
+          "Pero miren: la mano del que me entrega está conmigo en la mesa."
+        ],
+        [
+          22,
+          "El Hijo del hombre se va, según lo que está determinado; pero ¡ay de aquel que lo entrega!»."
+        ],
+        [
+          23,
+          "Entonces comenzaron a preguntarse unos a otros quién de ellos sería capaz de hacer eso."
+        ]
+      ]
+    },
+    {
+      title: "Quién es el más importante",
+      verses: [
+        [
+          24,
+          "También surgió entre ellos una discusión sobre quién debía ser considerado el más importante."
+        ],
+        [
+          25,
+          "Jesús les dijo: «Los reyes de las naciones las dominan, y quienes ejercen autoridad sobre ellas reciben el título de benefactores."
+        ],
+        [
+          26,
+          "Pero ustedes no deben actuar así. Al contrario, el mayor entre ustedes sea como el más joven, y quien gobierna, como el que sirve."
+        ],
+        [
+          27,
+          "Porque ¿quién es más importante: el que está sentado a la mesa o el que sirve? ¿No es el que está sentado? Sin embargo, yo estoy entre ustedes como quien sirve."
+        ],
+        [
+          28,
+          "Ustedes han permanecido conmigo en mis pruebas."
+        ],
+        [
+          29,
+          "Por eso yo les concedo el Reino, como mi Padre me lo concedió a mí,"
+        ],
+        [
+          30,
+          "para que coman y beban a mi mesa en mi Reino y se sienten en tronos para juzgar a las doce tribus de Israel»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús anuncia la negación de Pedro",
+      verses: [
+        [
+          31,
+          "El Señor dijo: «Simón, Simón, Satanás ha pedido permiso para ponerlos a prueba, como se hace con el trigo."
+        ],
+        [
+          32,
+          "Pero yo he rogado por ti, para que tu fe no desfallezca. Y tú, cuando hayas vuelto a mí, fortalece a tus hermanos»."
+        ],
+        [
+          33,
+          "Pedro le respondió: «Señor, estoy dispuesto a ir contigo a la cárcel y hasta la muerte»."
+        ],
+        [
+          34,
+          "Jesús le contestó: «Pedro, te digo que hoy no cantará el gallo antes de que hayas negado tres veces que me conoces»."
+        ],
+        [
+          35,
+          "Después les preguntó: «Cuando los envié sin bolsa, sin alforja y sin sandalias, ¿les faltó algo?». Ellos respondieron: «Nada»."
+        ],
+        [
+          36,
+          "Entonces les dijo: «Ahora, en cambio, quien tenga una bolsa, que la lleve; y lo mismo quien tenga una alforja. Y quien no tenga espada, que venda su manto y compre una."
+        ],
+        [
+          37,
+          "Porque les digo que debe cumplirse en mí lo que está escrito: Fue contado entre los malhechores. En efecto, lo que se refiere a mí está llegando a su cumplimiento»."
+        ],
+        [
+          38,
+          "Ellos dijeron: «Señor, aquí hay dos espadas». Él les respondió: «Basta»."
+        ]
+      ]
+    },
+    {
+      title: "Jesús ora en el monte de los Olivos",
+      verses: [
+        [
+          39,
+          "Jesús salió y se dirigió, como de costumbre, al monte de los Olivos; sus discípulos lo siguieron."
+        ],
+        [
+          40,
+          "Al llegar al lugar, les dijo: «Oren para no caer en la tentación»."
+        ],
+        [
+          41,
+          "Se alejó de ellos a la distancia de un tiro de piedra, se arrodilló y oró:"
+        ],
+        [
+          42,
+          "«Padre, si quieres, aparta de mí esta copa; pero que no se haga mi voluntad, sino la tuya»."
+        ],
+        [
+          43,
+          "Entonces se le apareció un ángel del cielo que lo fortalecía."
+        ],
+        [
+          44,
+          "En medio de su angustia, oraba con mayor insistencia, y su sudor se volvió como gotas de sangre que caían hasta el suelo."
+        ],
+        [
+          45,
+          "Cuando terminó de orar, se levantó y fue hacia sus discípulos; los encontró dormidos por la tristeza."
+        ],
+        [
+          46,
+          "Les dijo: «¿Por qué duermen? Levántense y oren para no caer en la tentación»."
+        ]
+      ]
+    },
+    {
+      title: "El arresto de Jesús",
+      verses: [
+        [
+          47,
+          "Todavía estaba hablando cuando llegó una multitud. Judas, uno de los Doce, iba delante y se acercó a Jesús para besarlo."
+        ],
+        [
+          48,
+          "Jesús le dijo: «Judas, ¿con un beso entregas al Hijo del hombre?»."
+        ],
+        [
+          49,
+          "Los que estaban con Jesús, al ver lo que iba a suceder, preguntaron: «Señor, ¿atacamos con la espada?»."
+        ],
+        [
+          50,
+          "Y uno de ellos hirió al servidor del sumo sacerdote y le cortó la oreja derecha."
+        ],
+        [
+          51,
+          "Pero Jesús dijo: «¡Déjenlo! ¡Basta!». Tocó la oreja del hombre y lo sanó."
+        ],
+        [
+          52,
+          "Después Jesús dijo a los sumos sacerdotes, a los jefes de la guardia del templo y a los ancianos que habían venido contra él: «¿Han salido con espadas y palos como si yo fuera un asaltante?"
+        ],
+        [
+          53,
+          "Todos los días estaba con ustedes en el templo y no me arrestaron. Pero esta es su hora y el poder de las tinieblas»."
+        ]
+      ]
+    },
+    {
+      title: "Pedro niega a Jesús",
+      verses: [
+        [
+          54,
+          "Lo arrestaron y lo llevaron a la casa del sumo sacerdote. Pedro lo seguía de lejos."
+        ],
+        [
+          55,
+          "Habían encendido una fogata en medio del patio y estaban sentados alrededor. Pedro se sentó entre ellos."
+        ],
+        [
+          56,
+          "Una sirvienta lo vio sentado junto al fuego, lo miró fijamente y dijo: «Este también estaba con él»."
+        ],
+        [
+          57,
+          "Pero Pedro lo negó: «Mujer, no lo conozco»."
+        ],
+        [
+          58,
+          "Poco después, otro lo vio y dijo: «Tú también eres uno de ellos». Pedro respondió: «No, hombre, no lo soy»."
+        ],
+        [
+          59,
+          "Como una hora más tarde, otro insistió: «Seguro que este también estaba con él, porque es galileo»."
+        ],
+        [
+          60,
+          "Pedro contestó: «Hombre, no sé de qué hablas». En ese mismo momento, mientras aún hablaba, cantó el gallo."
+        ],
+        [
+          61,
+          "El Señor se volvió y miró a Pedro. Entonces Pedro recordó las palabras que Jesús le había dicho: «Antes de que cante el gallo, hoy me negarás tres veces»."
+        ],
+        [
+          62,
+          "Salió afuera y lloró amargamente."
+        ]
+      ]
+    },
+    {
+      title: "Jesús es insultado y llevado ante el consejo",
+      verses: [
+        [
+          63,
+          "Los hombres que custodiaban a Jesús se burlaban de él y lo golpeaban."
+        ],
+        [
+          64,
+          "Le vendaron los ojos y le preguntaban: «¡Adivina! ¿Quién te golpeó?»."
+        ],
+        [
+          65,
+          "Y lo insultaban de muchas otras maneras."
+        ],
+        [
+          66,
+          "Cuando amaneció, se reunió el consejo de los ancianos del pueblo, con los sumos sacerdotes y los escribas. Llevaron a Jesús ante su tribunal"
+        ],
+        [
+          67,
+          "y le dijeron: «Si tú eres el Mesías, dínoslo». Él respondió: «Si se lo digo, no me creerán,"
+        ],
+        [
+          68,
+          "y si les hago una pregunta, no me responderán."
+        ],
+        [
+          69,
+          "Pero desde ahora el Hijo del hombre estará sentado a la derecha del poder de Dios»."
+        ],
+        [
+          70,
+          "Todos preguntaron: «Entonces, ¿tú eres el Hijo de Dios?». Él les respondió: «Ustedes mismos dicen que lo soy»."
+        ],
+        [
+          71,
+          "Ellos dijeron: «¿Qué necesidad tenemos ya de testigos? Nosotros mismos lo hemos oído de su propia boca»."
+        ]
+      ]
+    }
+  ]
+}
 ];
