@@ -38,7 +38,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 
 ## Pendientes
 
-1. Revisar y cotejar Marcos 1–16 y Mateo 1–2 versículo por versículo con el ejemplar histórico y validar la adaptación.
+1. Revisar y cotejar los capítulos incorporados versículo por versículo con el ejemplar histórico y validar la adaptación.
 2. Continuar incorporando los demás capítulos y Evangelios con el mismo criterio editorial.
 3. Decidir si más adelante se solicitará autorización para ofrecer el leccionario litúrgico oficial de México.
 4. Probar la voz en distintos Android y permitir elegir voz/velocidad si hace falta.
@@ -47,8 +47,8 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 7. Probar instalación, accesibilidad y funcionamiento sin conexión en teléfonos reales.
 
 ## Estado del contenido bíblico
-- Marcos 1 está integrado como primera lectura de prueba.
-- Los capítulos 10–16 de Marcos y los Evangelios de Mateo, Lucas y Juan siguen pendientes de adaptación y cotejo.
+- Marcos 1–16 y Mateo 1–2 ya están incorporados.
+- Pendientes de adaptación: Mateo 3–28 y los evangelios de Lucas y Juan.
 - La fuente histórica de referencia identificada para el trabajo es la Biblia de Scío. La versión web consultada sirve para localizar y contrastar pasajes, pero no se asumirá que la transcripción o la base de datos de un sitio moderno tiene licencia libre.
 - No se publicará como texto bíblico una paráfrasis incompleta ni se marcará como capítulo completo hasta verificar todos sus versículos, su numeración y su sentido.
 - Cada capítulo nuevo debe incluir: título de secciones, versículos numerados, redacción clara para lectores mexicanos, texto apto para lectura en voz alta y referencia explícita a la fuente histórica y a la adaptación.
