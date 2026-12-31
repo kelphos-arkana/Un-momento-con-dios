@@ -1054,5 +1054,75 @@ export const readings = [
       ]}
     ]
   }
-
+,
+  {
+    id:'mateo-3', book:'Evangelio según san Mateo', chapter:'Capítulo 3',
+    reference:'Mateo 3, 1-17', title:'Juan el Bautista y el bautismo de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La predicación de Juan el Bautista',verses:[
+        [1,'Por aquellos días se presentó Juan el Bautista, predicando en el desierto de Judea.'],
+        [2,'Decía: «Conviértanse, porque el Reino de los cielos está cerca».'],
+        [3,'Juan es aquel de quien habló el profeta Isaías: «Una voz grita en el desierto: Preparen el camino del Señor; enderecen sus senderos».'],
+        [4,'Juan llevaba un vestido hecho de pelo de camello y un cinturón de cuero alrededor de la cintura. Se alimentaba de langostas y miel silvestre.'],
+        [5,'Acudían a él personas de Jerusalén, de toda Judea y de toda la región cercana al Jordán.'],
+        [6,'Eran bautizadas por él en el río Jordán, mientras confesaban sus pecados.'],
+        [7,'Al ver que muchos fariseos y saduceos se acercaban para recibir el bautismo, Juan les dijo: «¡Raza de víboras! ¿Quién les ha enseñado a escapar del juicio que se acerca?'],
+        [8,'Den frutos que demuestren una verdadera conversión.'],
+        [9,'Y no se confíen diciendo: “Tenemos a Abraham por padre”. Porque les aseguro que Dios puede hacer surgir hijos de Abraham incluso de estas piedras.'],
+        [10,'El hacha ya está puesta a la raíz de los árboles. Todo árbol que no da buen fruto será cortado y arrojado al fuego.'],
+        [11,'Yo los bautizo con agua como señal de conversión; pero el que viene después de mí es más poderoso que yo. Ni siquiera soy digno de llevar sus sandalias. Él los bautizará con el Espíritu Santo y con fuego.'],
+        [12,'Tiene en su mano el instrumento para limpiar la era: recogerá el trigo en su granero y quemará la paja en un fuego que no se apaga.']
+      ]},
+      {title:'El bautismo de Jesús',verses:[
+        [13,'Entonces Jesús llegó desde Galilea al Jordán y se presentó ante Juan para que lo bautizara.'],
+        [14,'Juan intentaba impedírselo y le decía: «Soy yo quien necesita ser bautizado por ti, ¿y tú vienes a mí?».'],
+        [15,'Jesús le respondió: «Déjalo por ahora, porque conviene que cumplamos todo lo que Dios quiere». Entonces Juan aceptó.'],
+        [16,'Después de ser bautizado, Jesús salió enseguida del agua. En ese momento se abrieron los cielos y vio al Espíritu de Dios descender como una paloma y posarse sobre él.'],
+        [17,'Y se oyó una voz del cielo que decía: «Este es mi Hijo amado, en quien me complazco».']
+      ]}
+    ]
+  },
+  {
+    id:'mateo-4', book:'Evangelio según san Mateo', chapter:'Capítulo 4',
+    reference:'Mateo 4, 1-25', title:'Las tentaciones de Jesús y el comienzo de su misión',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús es tentado en el desierto',verses:[
+        [1,'Entonces Jesús fue conducido por el Espíritu al desierto, para ser tentado por el diablo.'],
+        [2,'Después de ayunar cuarenta días y cuarenta noches, sintió hambre.'],
+        [3,'El tentador se acercó y le dijo: «Si eres Hijo de Dios, ordena que estas piedras se conviertan en panes».'],
+        [4,'Jesús respondió: «Está escrito: El ser humano no vive solamente de pan, sino de toda palabra que sale de la boca de Dios».'],
+        [5,'Entonces el diablo lo llevó a la ciudad santa y lo puso en lo más alto del templo.'],
+        [6,'Y le dijo: «Si eres Hijo de Dios, tírate abajo, porque está escrito: Dios dará órdenes a sus ángeles acerca de ti, y ellos te sostendrán con sus manos para que tu pie no tropiece con una piedra».'],
+        [7,'Jesús le respondió: «También está escrito: No tentarás al Señor, tu Dios».'],
+        [8,'De nuevo el diablo lo llevó a un monte muy alto y le mostró todos los reinos del mundo y su grandeza.'],
+        [9,'Le dijo: «Te daré todo esto si te postras y me adoras».'],
+        [10,'Jesús le respondió: «Aléjate, Satanás, porque está escrito: Adorarás al Señor, tu Dios, y solamente a él servirás».'],
+        [11,'Entonces el diablo lo dejó, y unos ángeles se acercaron para servirle.']
+      ]},
+      {title:'Jesús comienza a predicar en Galilea',verses:[
+        [12,'Cuando Jesús supo que Juan había sido encarcelado, se retiró a Galilea.'],
+        [13,'Dejó Nazaret y fue a vivir a Cafarnaúm, junto al mar, en la región de Zabulón y Neftalí.'],
+        [14,'Así se cumplió lo anunciado por el profeta Isaías:'],
+        [15,'«Tierra de Zabulón y tierra de Neftalí, camino del mar, al otro lado del Jordán, Galilea de los pueblos.'],
+        [16,'El pueblo que vivía en tinieblas vio una gran luz; sobre quienes habitaban en una región de sombras de muerte brilló una luz».'],
+        [17,'Desde entonces Jesús comenzó a predicar: «Conviértanse, porque el Reino de los cielos está cerca».']
+      ]},
+      {title:'Jesús llama a sus primeros discípulos',verses:[
+        [18,'Mientras caminaba junto al mar de Galilea, Jesús vio a dos hermanos: Simón, llamado Pedro, y Andrés, su hermano. Estaban echando una red al mar, pues eran pescadores.'],
+        [19,'Jesús les dijo: «Síganme, y los haré pescadores de hombres».'],
+        [20,'Ellos dejaron inmediatamente las redes y lo siguieron.'],
+        [21,'Más adelante vio a otros dos hermanos: Santiago, hijo de Zebedeo, y Juan, su hermano. Estaban en la barca con su padre, arreglando las redes, y Jesús los llamó.'],
+        [22,'Ellos dejaron enseguida la barca y a su padre, y lo siguieron.']
+      ]},
+      {title:'Jesús enseña y sana a la multitud',verses:[
+        [23,'Jesús recorría toda Galilea. Enseñaba en las sinagogas, anunciaba el Evangelio del Reino y sanaba toda clase de enfermedades y dolencias entre la gente.'],
+        [24,'Su fama se extendió por toda Siria. Le llevaban a todos los que sufrían enfermedades y dolores, a los poseídos por demonios, a quienes padecían convulsiones y a los paralíticos; y él los sanaba.'],
+        [25,'Lo seguían grandes multitudes de Galilea, de la Decápolis, de Jerusalén, de Judea y de la región situada al otro lado del Jordán.']
+      ]}
+    ]
+  }
 ];
