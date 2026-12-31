@@ -40,15 +40,49 @@ function App() {
 
   useEffect(() => {
     if (!modal) return;
+    const previouslyFocused = document.activeElement;
     dialogRef.current?.focus();
-    const onKeyDown = (event) => { if (event.key === 'Escape') setModal(''); };
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        setModal('');
+        return;
+      }
+      if (event.key !== 'Tab' || !dialogRef.current) return;
+      const focusable = dialogRef.current.querySelectorAll(
+        'button:not([disabled]), a[href], input:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusable.length) {
+        event.preventDefault();
+        dialogRef.current.focus();
+        return;
+      }
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    };
+
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      if (previouslyFocused?.isConnected) previouslyFocused.focus();
+    };
   }, [modal]);
 
   function speakNotice() {
     if (!('speechSynthesis' in window)) {
       setModal('audio');
+      return;
+    }
+    if (window.speechSynthesis.paused) {
+      window.speechSynthesis.resume();
+      setPlaying(true);
       return;
     }
     if (playing) {
