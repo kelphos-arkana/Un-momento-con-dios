@@ -77,3 +77,29 @@ footer { margin-top: 20px; text-align: center; color: #786b59; font: italic 15px
   .reading-modal { padding: 28px 17px 18px; }
   .scripture-verse { font-size: 17px; line-height: 1.68; }
 }
+
+
+.reading-picker-label {
+  display: block;
+  margin: 1.25rem 0 .45rem;
+  color: var(--ink, #4b3b2b);
+  font-weight: 700;
+  text-align: left;
+}
+.reading-picker {
+  display: block;
+  width: 100%;
+  min-height: 3.25rem;
+  margin-bottom: 1.25rem;
+  padding: .75rem 2.5rem .75rem .9rem;
+  border: 2px solid #c8a66a;
+  border-radius: 14px;
+  background: #fffdf8;
+  color: #3f3428;
+  font: inherit;
+  font-size: 1rem;
+}
+.reading-picker:focus-visible {
+  outline: 3px solid #8b6a36;
+  outline-offset: 3px;
+}
