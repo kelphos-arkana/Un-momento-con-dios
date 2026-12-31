@@ -416,5 +416,133 @@ export const readings = [
         [37,'La gente estaba profundamente asombrada y decía: «¡Todo lo ha hecho bien! Hace oír a los sordos y hablar a los mudos».']
       ]}
     ]
+  },
+  {
+    id:'marcos-8', book:'Evangelio según san Marcos', chapter:'Capítulo 8',
+    reference:'Marcos 8, 1-38', title:'El pan compartido y el camino de la cruz',
+    source:'Biblia de Scío de San Miguel, tercera edición histórica (Madrid, 1807-1808)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús alimenta a cuatro mil personas',verses:[
+        [1,'En aquellos días se reunió de nuevo una gran multitud. Como no tenían qué comer, Jesús llamó a sus discípulos y les dijo:'],
+        [2,'«Siento compasión de esta gente, porque llevan ya tres días conmigo y no tienen qué comer.'],
+        [3,'Si los despido en ayunas, algunos se desmayarán por el camino, pues varios han venido desde lejos».'],
+        [4,'Sus discípulos le respondieron: «¿Cómo podría alguien conseguir pan suficiente para alimentar a todos en este lugar deshabitado?».'],
+        [5,'Jesús les preguntó: «¿Cuántos panes tienen?». Ellos respondieron: «Siete».'],
+        [6,'Entonces pidió a la gente que se sentara en el suelo. Tomó los siete panes, dio gracias, los partió y se los entregó a sus discípulos para que los repartieran. Ellos los distribuyeron entre la multitud.'],
+        [7,'Tenían también unos cuantos pescados pequeños. Jesús los bendijo y pidió que también los repartieran.'],
+        [8,'Todos comieron hasta quedar satisfechos, y recogieron siete canastos con los pedazos que sobraron.'],
+        [9,'Eran alrededor de cuatro mil personas. Después Jesús las despidió.'],
+        [10,'Enseguida subió a la barca con sus discípulos y llegó a la región de Dalmanuta.']
+      ]},
+      {title:'La señal que piden los fariseos',verses:[
+        [11,'Llegaron unos fariseos y comenzaron a discutir con Jesús. Para ponerlo a prueba, le pidieron una señal del cielo.'],
+        [12,'Jesús suspiró profundamente y dijo: «¿Por qué esta generación pide una señal? Les aseguro que no se le dará ninguna señal».'],
+        [13,'Los dejó, volvió a subir a la barca y se dirigió a la otra orilla.']
+      ]},
+      {title:'La levadura de los fariseos',verses:[
+        [14,'Los discípulos se habían olvidado de llevar pan y solo tenían un pan en la barca.'],
+        [15,'Jesús les advirtió: «Estén atentos y cuídense de la levadura de los fariseos y de la levadura de Herodes».'],
+        [16,'Ellos comentaban entre sí: «Lo dice porque no tenemos pan».'],
+        [17,'Jesús se dio cuenta y les dijo: «¿Por qué hablan de que no tienen pan? ¿Todavía no comprenden ni entienden? ¿Tienen el corazón endurecido?'],
+        [18,'Tienen ojos, ¿y no ven? Tienen oídos, ¿y no oyen? ¿Ya no recuerdan?'],
+        [19,'Cuando repartí cinco panes entre cinco mil personas, ¿cuántos canastos llenos de pedazos recogieron?». Le respondieron: «Doce».'],
+        [20,'«Y cuando repartí siete panes entre cuatro mil, ¿cuántos canastos recogieron?». Contestaron: «Siete».'],
+        [21,'Entonces les dijo: «¿Todavía no entienden?».']
+      ]},
+      {title:'Jesús devuelve la vista a un ciego',verses:[
+        [22,'Llegaron a Betsaida. Allí llevaron a Jesús a un ciego y le suplicaron que lo tocara.'],
+        [23,'Jesús tomó al ciego de la mano y lo condujo fuera del pueblo. Le puso saliva en los ojos, le impuso las manos y le preguntó: «¿Ves algo?».'],
+        [24,'El hombre comenzó a ver y dijo: «Veo personas; parecen árboles que caminan».'],
+        [25,'Jesús volvió a poner las manos sobre sus ojos. Entonces el hombre vio con claridad: quedó curado y podía distinguirlo todo perfectamente.'],
+        [26,'Jesús lo envió a su casa y le dijo: «No entres en el pueblo ni se lo cuentes a nadie allí».']
+      ]},
+      {title:'Pedro reconoce a Jesús como el Mesías',verses:[
+        [27,'Jesús y sus discípulos salieron hacia los pueblos de Cesarea de Filipo. Por el camino les preguntó: «¿Quién dice la gente que soy yo?».'],
+        [28,'Ellos respondieron: «Unos dicen que Juan el Bautista; otros, que Elías; y otros, que uno de los profetas».'],
+        [29,'Jesús les preguntó: «Y ustedes, ¿quién dicen que soy?». Pedro respondió: «Tú eres el Mesías».'],
+        [30,'Jesús les ordenó que no hablaran de él con nadie.']
+      ]},
+      {title:'Jesús anuncia su pasión y enseña a seguirlo',verses:[
+        [31,'Entonces comenzó a enseñarles que el Hijo del hombre debía sufrir mucho, ser rechazado por los ancianos, los sumos sacerdotes y los escribas, morir y resucitar al tercer día.'],
+        [32,'Les hablaba claramente de esto. Pedro lo llevó aparte y comenzó a reprenderlo.'],
+        [33,'Pero Jesús se volvió, miró a sus discípulos y reprendió a Pedro: «¡Aléjate de mí, Satanás! Tú no piensas según Dios, sino según los seres humanos».'],
+        [34,'Después llamó a la multitud junto con sus discípulos y les dijo: «Si alguien quiere seguirme, que renuncie a sí mismo, cargue con su cruz y me siga.'],
+        [35,'Porque quien quiera salvar su vida la perderá; pero quien pierda su vida por mí y por el Evangelio, la salvará.'],
+        [36,'¿De qué le sirve a una persona ganar el mundo entero si pierde su vida?'],
+        [37,'¿Qué podría dar a cambio de su vida?'],
+        [38,'Quien se avergüence de mí y de mis palabras en medio de esta generación infiel y pecadora, también el Hijo del hombre se avergonzará de él cuando venga en la gloria de su Padre, acompañado de los santos ángeles».']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-9', book:'Evangelio según san Marcos', chapter:'Capítulo 9',
+    reference:'Marcos 9, 1-50', title:'La gloria de Jesús y la humildad de sus discípulos',
+    source:'Biblia de Scío de San Miguel, tercera edición histórica (Madrid, 1807-1808)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La transfiguración de Jesús',verses:[
+        [1,'Jesús añadió: «Les aseguro que algunos de los que están aquí no morirán antes de ver llegar el Reino de Dios con poder».'],
+        [2,'Seis días después, Jesús tomó consigo a Pedro, a Santiago y a Juan, los llevó solos a un monte alto y se transfiguró delante de ellos.'],
+        [3,'Sus vestidos se volvieron resplandecientes y de una blancura extraordinaria, tanto que nadie en el mundo podría blanquearlos de esa manera.'],
+        [4,'Entonces se les aparecieron Elías y Moisés, que conversaban con Jesús.'],
+        [5,'Pedro dijo a Jesús: «Maestro, ¡qué bien estamos aquí! Hagamos tres tiendas: una para ti, otra para Moisés y otra para Elías».'],
+        [6,'No sabía qué decir, porque estaban llenos de temor.'],
+        [7,'Entonces apareció una nube que los cubrió con su sombra, y desde la nube se oyó una voz: «Este es mi Hijo amado. Escúchenlo».'],
+        [8,'De pronto, al mirar alrededor, ya no vieron a nadie con ellos, sino solamente a Jesús.'],
+        [9,'Mientras bajaban del monte, Jesús les ordenó que no contaran a nadie lo que habían visto hasta que el Hijo del hombre resucitara de entre los muertos.'],
+        [10,'Ellos guardaron el secreto, aunque se preguntaban qué significaría resucitar de entre los muertos.'],
+        [11,'Entonces le preguntaron: «¿Por qué dicen los escribas que primero debe venir Elías?».'],
+        [12,'Jesús respondió: «Es verdad que Elías viene primero y restaura todas las cosas. Pero ¿por qué está escrito que el Hijo del hombre debe sufrir mucho y ser despreciado?'],
+        [13,'Les digo que Elías ya vino, y le hicieron todo lo que quisieron, tal como estaba escrito acerca de él».']
+      ]},
+      {title:'Jesús sana a un muchacho atormentado',verses:[
+        [14,'Al llegar adonde estaban los demás discípulos, vieron a una gran multitud alrededor de ellos y a unos escribas discutiendo.'],
+        [15,'En cuanto la gente vio a Jesús, quedó sorprendida y corrió a saludarlo.'],
+        [16,'Jesús les preguntó: «¿De qué están discutiendo con ellos?».'],
+        [17,'Uno de la multitud respondió: «Maestro, te he traído a mi hijo, que está dominado por un espíritu que le impide hablar.'],
+        [18,'Cuando el espíritu se apodera de él, lo derriba, le hace echar espuma por la boca, rechinar los dientes y quedarse rígido. Pedí a tus discípulos que lo expulsaran, pero no pudieron».'],
+        [19,'Jesús respondió: «¡Generación incrédula! ¿Hasta cuándo tendré que estar con ustedes? ¿Hasta cuándo tendré que soportarlos? Tráiganme al muchacho».'],
+        [20,'Se lo llevaron. Apenas el espíritu vio a Jesús, sacudió violentamente al muchacho, que cayó al suelo y se revolcaba echando espuma por la boca.'],
+        [21,'Jesús preguntó al padre: «¿Desde cuándo le sucede esto?». Él respondió: «Desde niño.'],
+        [22,'Muchas veces lo arroja al fuego o al agua para acabar con él. Si puedes hacer algo, ten compasión de nosotros y ayúdanos».'],
+        [23,'Jesús le dijo: «¿Cómo que “si puedes”? Todo es posible para quien tiene fe».'],
+        [24,'El padre respondió enseguida entre lágrimas: «¡Creo! Ayuda mi falta de fe».'],
+        [25,'Jesús vio que la multitud se agolpaba. Entonces reprendió al espíritu impuro: «Espíritu que impides hablar y oír, te lo ordeno: sal de él y no vuelvas a entrar».'],
+        [26,'El espíritu gritó, sacudió violentamente al muchacho y salió. El niño quedó como muerto, y muchos decían que había muerto.'],
+        [27,'Pero Jesús lo tomó de la mano, lo levantó y el muchacho se puso de pie.'],
+        [28,'Cuando Jesús entró en casa, sus discípulos le preguntaron en privado: «¿Por qué nosotros no pudimos expulsarlo?».'],
+        [29,'Él les respondió: «Esta clase solo puede salir por medio de la oración».']
+      ]},
+      {title:'Jesús anuncia de nuevo su muerte y resurrección',verses:[
+        [30,'Salieron de allí y atravesaron Galilea. Jesús no quería que nadie lo supiera,'],
+        [31,'porque estaba enseñando a sus discípulos. Les decía: «El Hijo del hombre será entregado en manos de los hombres; lo matarán, y tres días después de su muerte resucitará».'],
+        [32,'Pero ellos no entendían lo que quería decir y tenían miedo de preguntarle.']
+      ]},
+      {title:'El mayor es quien sirve',verses:[
+        [33,'Llegaron a Cafarnaúm. Cuando estuvieron en casa, Jesús les preguntó: «¿De qué discutían por el camino?».'],
+        [34,'Ellos guardaron silencio, porque por el camino habían discutido sobre quién era el más importante.'],
+        [35,'Jesús se sentó, llamó a los Doce y les dijo: «Si alguien quiere ser el primero, que sea el último de todos y el servidor de todos».'],
+        [36,'Después tomó a un niño, lo puso en medio de ellos y, abrazándolo, les dijo:'],
+        [37,'«Quien recibe en mi nombre a uno de estos niños, me recibe a mí; y quien me recibe a mí, no me recibe solamente a mí, sino también al que me envió».']
+      ]},
+      {title:'Quien no está contra nosotros está a nuestro favor',verses:[
+        [38,'Juan le dijo: «Maestro, vimos a alguien expulsar demonios en tu nombre y se lo prohibimos, porque no nos sigue».'],
+        [39,'Jesús respondió: «No se lo prohíban. Nadie que haga un milagro en mi nombre podrá después hablar mal de mí.'],
+        [40,'Quien no está contra nosotros está a nuestro favor.'],
+        [41,'Les aseguro que quien les dé un vaso de agua por pertenecer ustedes a Cristo no quedará sin recompensa.']
+      ]},
+      {title:'Evitar el pecado y buscar la paz',verses:[
+        [42,'«Y quien haga caer en pecado a uno de estos pequeños que creen en mí, más le valdría que le ataran al cuello una piedra de molino y lo arrojaran al mar.'],
+        [43,'Si tu mano te lleva a pecar, córtala. Más te vale entrar en la vida con una sola mano que ir con las dos al lugar del castigo, al fuego que no se apaga.'],
+        [44,'Allí el gusano no muere y el fuego no se apaga.'],
+        [45,'Y si tu pie te lleva a pecar, córtalo. Más te vale entrar en la vida cojo que ser arrojado con los dos pies al lugar del castigo.'],
+        [46,'Allí el gusano no muere y el fuego no se apaga.'],
+        [47,'Y si tu ojo te lleva a pecar, sácatelo. Más te vale entrar en el Reino de Dios con un solo ojo que ser arrojado con los dos al lugar del castigo,'],
+        [48,'donde el gusano no muere y el fuego no se apaga.'],
+        [49,'Todos serán purificados por el fuego, como la sal purifica los alimentos.'],
+        [50,'La sal es buena, pero si pierde su sabor, ¿con qué volverá a ser salada? Tengan sal en ustedes mismos y vivan en paz unos con otros».']
+      ]}
+    ]
   }
 ];
