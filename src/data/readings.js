@@ -1980,5 +1980,121 @@ export const readings = [
         [59,'Te digo que no saldrás de allí hasta que hayas pagado hasta la última moneda».']
       ]}
     ]
+    ,
+  {
+    id: 'lucas-13',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 13',
+    reference: 'Lucas 13, 1-35',
+    title: 'La conversión y el Reino de Dios',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'Llamado a la conversión',verses:[
+        [1,'En aquel momento llegaron algunas personas a contarle a Jesús lo que había sucedido con unos galileos cuya sangre Pilato había mezclado con la de sus sacrificios.'],
+        [2,'Jesús les respondió: «¿Piensan que esos galileos eran más pecadores que los demás por haber sufrido semejante destino?'],
+        [3,'Les digo que no. Y si ustedes no se convierten, todos perecerán de manera semejante.'],
+        [4,'¿Y aquellos dieciocho sobre quienes cayó la torre de Siloé y los mató? ¿Piensan que eran más culpables que los demás habitantes de Jerusalén?'],
+        [5,'Les digo que no. Y si ustedes no se convierten, todos perecerán».']
+      ]},
+      {title:'La parábola de la higuera que no da fruto',verses:[
+        [6,'Entonces les contó esta parábola: «Un hombre tenía una higuera plantada en su viña. Fue a buscar fruto en ella y no encontró nada.'],
+        [7,'Dijo al encargado de la viña: “Hace tres años que vengo a buscar fruto en esta higuera y no encuentro. Córtala. ¿Para qué va a ocupar terreno inútilmente?”.'],
+        [8,'Pero el encargado respondió: “Señor, déjala todavía este año. Voy a cavar alrededor y echarle abono.'],
+        [9,'Quizá dé fruto en adelante. Si no, entonces la cortarás”».']
+      ]},
+      {title:'Jesús sana a una mujer en sábado',verses:[
+        [10,'Un sábado, Jesús estaba enseñando en una sinagoga.'],
+        [11,'Había allí una mujer que desde hacía dieciocho años tenía un espíritu que la mantenía enferma. Andaba encorvada y no podía enderezarse.'],
+        [12,'Al verla, Jesús la llamó y le dijo: «Mujer, quedas libre de tu enfermedad».'],
+        [13,'Puso las manos sobre ella y, en ese mismo instante, se enderezó y comenzó a glorificar a Dios.'],
+        [14,'Pero el jefe de la sinagoga, indignado porque Jesús había curado en sábado, dijo a la gente: «Hay seis días para trabajar; vengan a curarse en esos días, y no en sábado».'],
+        [15,'El Señor le respondió: «¡Hipócritas! ¿Acaso no desata cada uno de ustedes su buey o su burro del pesebre en sábado para llevarlo a beber?'],
+        [16,'Y esta mujer, que es hija de Abraham y a quien Satanás tuvo atada durante dieciocho años, ¿no debía quedar libre de esa atadura en sábado?».'],
+        [17,'Al decir esto, sus adversarios quedaron avergonzados, mientras la multitud se alegraba por las maravillas que él realizaba.']
+      ]},
+      {title:'Las parábolas del grano de mostaza y de la levadura',verses:[
+        [18,'Jesús dijo entonces: «¿A qué se parece el Reino de Dios? ¿Con qué puedo compararlo?'],
+        [19,'Se parece a un grano de mostaza que alguien tomó y sembró en su huerto. Creció y se convirtió en un árbol, y las aves del cielo hicieron sus nidos en sus ramas».'],
+        [20,'Y añadió: «¿Con qué compararé el Reino de Dios?'],
+        [21,'Se parece a la levadura que una mujer mezcló con una gran cantidad de harina, hasta que toda la masa quedó fermentada».']
+      ]},
+      {title:'La puerta estrecha',verses:[
+        [22,'Jesús recorría ciudades y pueblos mientras enseñaba, camino de Jerusalén.'],
+        [23,'Alguien le preguntó: «Señor, ¿son pocos los que se salvan?». Jesús les respondió:'],
+        [24,'«Esfuércense por entrar por la puerta estrecha, porque les digo que muchos intentarán entrar y no podrán.'],
+        [25,'Cuando el dueño de la casa se levante y cierre la puerta, ustedes se quedarán afuera, llamando y diciendo: “Señor, ábrenos”. Pero él responderá: “No sé de dónde son”.'],
+        [26,'Entonces dirán: “Comimos y bebimos contigo, y enseñaste en nuestras plazas”.'],
+        [27,'Pero él les contestará: “No sé de dónde son. Aléjense de mí todos ustedes que practican la injusticia”.'],
+        [28,'Allí habrá llanto y rechinar de dientes, cuando vean a Abraham, Isaac, Jacob y a todos los profetas en el Reino de Dios, mientras ustedes quedan fuera.'],
+        [29,'Vendrán personas del oriente y del occidente, del norte y del sur, y se sentarán a la mesa en el Reino de Dios.'],
+        [30,'Hay últimos que serán primeros, y primeros que serán últimos».']
+      ]},
+      {title:'Jesús lamenta el rechazo de Jerusalén',verses:[
+        [31,'En ese momento se acercaron algunos fariseos y le dijeron: «Sal de aquí, porque Herodes quiere matarte».'],
+        [32,'Jesús les respondió: «Vayan a decirle a ese zorro: hoy y mañana expulso demonios y realizo curaciones, y al tercer día terminaré mi obra.'],
+        [33,'Sin embargo, hoy, mañana y pasado mañana debo seguir mi camino, porque no corresponde que un profeta muera fuera de Jerusalén.'],
+        [34,'¡Jerusalén, Jerusalén, que matas a los profetas y apedreas a quienes te son enviados! ¡Cuántas veces quise reunir a tus hijos como una gallina reúne a sus polluelos bajo las alas, y ustedes no quisieron!'],
+        [35,'Miren, su casa quedará abandonada. Les digo que no volverán a verme hasta que llegue el día en que digan: “¡Bendito el que viene en nombre del Señor!”».']
+      ]}
+    ]
+  },
+  {
+    id: 'lucas-14',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 14',
+    reference: 'Lucas 14, 1-35',
+    title: 'La humildad y el costo del seguimiento',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'Jesús sana a un hombre en sábado',verses:[
+        [1,'Un sábado, Jesús fue a comer a casa de uno de los principales fariseos. Ellos lo observaban atentamente.'],
+        [2,'Había delante de él un hombre enfermo de hidropesía.'],
+        [3,'Jesús preguntó a los maestros de la Ley y a los fariseos: «¿Está permitido curar en sábado o no?».'],
+        [4,'Ellos guardaron silencio. Jesús tomó al hombre, lo curó y lo despidió.'],
+        [5,'Después les dijo: «Si a uno de ustedes se le cae un hijo o un buey en un pozo, ¿no lo saca enseguida, incluso en sábado?».'],
+        [6,'Y no pudieron responderle a esto.']
+      ]},
+      {title:'La humildad en los primeros lugares',verses:[
+        [7,'Al observar cómo los invitados elegían los lugares de honor, Jesús les contó una parábola:'],
+        [8,'«Cuando alguien te invite a una boda, no ocupes el primer lugar. Puede ser que haya sido invitada una persona más importante que tú,'],
+        [9,'y que quien los invitó a los dos se acerque y te diga: “Déjale tu lugar”. Entonces tendrás que ir, avergonzado, a ocupar el último puesto.'],
+        [10,'Cuando te inviten, ve y ocupa el último lugar. Así, cuando llegue quien te invitó, podrá decirte: “Amigo, sube a un lugar mejor”. Entonces recibirás honor delante de todos los invitados.'],
+        [11,'Porque quien se engrandece será humillado, y quien se humilla será engrandecido».']
+      ]},
+      {title:'Invitar a quienes no pueden devolver el favor',verses:[
+        [12,'Jesús dijo también a quien lo había invitado: «Cuando ofrezcas una comida o una cena, no invites solamente a tus amigos, hermanos, parientes o vecinos ricos, porque ellos podrían invitarte a su vez y así te devolverían el favor.'],
+        [13,'Cuando des un banquete, invita a los pobres, a los lisiados, a los cojos y a los ciegos.'],
+        [14,'Serás dichoso porque ellos no pueden pagarte; recibirás tu recompensa cuando resuciten los justos».']
+      ]},
+      {title:'La parábola del gran banquete',verses:[
+        [15,'Al oír esto, uno de los que estaban a la mesa le dijo: «¡Dichoso quien participe del banquete en el Reino de Dios!».'],
+        [16,'Jesús le respondió: «Un hombre preparó una gran cena e invitó a muchas personas.'],
+        [17,'Cuando llegó la hora, envió a su servidor a decir a los invitados: “Vengan, que todo está preparado”.'],
+        [18,'Pero todos comenzaron a disculparse. El primero dijo: “Compré un terreno y tengo que ir a verlo; te ruego que me disculpes”.'],
+        [19,'Otro dijo: “Compré cinco yuntas de bueyes y voy a probarlas; te ruego que me disculpes”.'],
+        [20,'Y otro dijo: “Acabo de casarme y por eso no puedo ir”.'],
+        [21,'El servidor regresó y contó todo a su señor. Entonces el dueño de la casa, enojado, dijo: “Sal enseguida por las plazas y calles de la ciudad, y trae aquí a los pobres, a los lisiados, a los ciegos y a los cojos”.'],
+        [22,'El servidor volvió y dijo: “Señor, ya hice lo que ordenaste, y todavía queda lugar”.'],
+        [23,'El señor le dijo: “Ve por los caminos y los cercados, e invita a entrar a todos los que encuentres, para que se llene mi casa.'],
+        [24,'Porque les digo que ninguno de aquellos invitados probará mi cena”».']
+      ]},
+      {title:'El costo de seguir a Jesús',verses:[
+        [25,'Mucha gente acompañaba a Jesús. Él se volvió y les dijo:'],
+        [26,'«Si alguien viene conmigo y no me ama más que a su padre, a su madre, a su esposa, a sus hijos, a sus hermanos y hermanas, e incluso más que a su propia vida, no puede ser mi discípulo.'],
+        [27,'Quien no carga con su cruz y me sigue no puede ser mi discípulo.'],
+        [28,'¿Quién de ustedes, si quiere construir una torre, no se sienta primero a calcular los gastos y ver si tiene con qué terminarla?'],
+        [29,'No sea que, después de poner los cimientos y no poder acabarla, todos los que la vean comiencen a burlarse'],
+        [30,'y digan: “Este hombre comenzó a construir y no pudo terminar”.'],
+        [31,'¿O qué rey, si va a enfrentarse en una guerra con otro rey, no se sienta primero a pensar si con diez mil soldados podrá hacer frente al que viene contra él con veinte mil?'],
+        [32,'Y si ve que no puede, mientras el otro todavía está lejos, envía una embajada para pedir condiciones de paz.'],
+        [33,'De la misma manera, cualquiera de ustedes que no renuncie a todo lo que posee no puede ser mi discípulo.']
+      ]},
+      {title:'La sal que pierde su sabor',verses:[
+        [34,'«La sal es buena, pero si pierde su sabor, ¿con qué se le devolverá?'],
+        [35,'Ya no sirve ni para la tierra ni para el abono; hay que tirarla. Quien tenga oídos para escuchar, que escuche».']
+      ]}
+    ]
   }
 ];
