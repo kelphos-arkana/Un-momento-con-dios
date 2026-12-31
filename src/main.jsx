@@ -56,7 +56,7 @@ function App() {
       if (event.key === 'Escape') { setModal(''); return; }
       if (event.key !== 'Tab' || !dialogRef.current) return;
       const focusable = dialogRef.current.querySelectorAll(
-        'button:not([disabled]), a[href], input:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        'button:not([disabled]), a[href], input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
       );
       if (!focusable.length) { event.preventDefault(); dialogRef.current.focus(); return; }
       const first = focusable[0];
