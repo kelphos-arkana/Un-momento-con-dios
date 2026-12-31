@@ -544,5 +544,124 @@ export const readings = [
         [50,'La sal es buena, pero si pierde su sabor, ¿con qué volverá a ser salada? Tengan sal en ustedes mismos y vivan en paz unos con otros».']
       ]}
     ]
+  },
+
+  {
+    id: 'marcos-10', book: 'Evangelio según san Marcos', chapter: 'Capítulo 10',
+    reference: 'Marcos 10, 1-52', title: 'Jesús enseña el camino del Reino',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      { title: 'El matrimonio y los niños', verses: [
+        [1,'Jesús salió de allí y llegó a la región de Judea, al otro lado del Jordán. La gente volvió a reunirse a su alrededor y él, como acostumbraba, les enseñaba.'],
+        [2,'Se acercaron unos fariseos para ponerlo a prueba y le preguntaron si un hombre podía divorciarse de su esposa.'],
+        [3,'Jesús les respondió: «¿Qué les mandó Moisés?».'],
+        [4,'Ellos dijeron: «Moisés permitió escribir un documento de divorcio y separarse».'],
+        [5,'Jesús les contestó: «Moisés les escribió ese mandamiento por la dureza de su corazón.'],
+        [6,'Pero desde el principio de la creación, Dios los hizo hombre y mujer.'],
+        [7,'Por eso el hombre dejará a su padre y a su madre y se unirá a su esposa,'],
+        [8,'y los dos serán una sola carne. Así que ya no son dos, sino una sola carne.'],
+        [9,'Por tanto, lo que Dios ha unido, que no lo separe el hombre».'],
+        [10,'Cuando estuvieron en casa, los discípulos volvieron a preguntarle sobre este asunto.'],
+        [11,'Él les dijo: «Quien se divorcia de su esposa y se casa con otra comete adulterio contra ella.'],
+        [12,'Y si una mujer se divorcia de su marido y se casa con otro, comete adulterio».'],
+        [13,'Le presentaban unos niños para que los tocara, pero los discípulos reprendían a quienes los acercaban.'],
+        [14,'Al verlo, Jesús se indignó y les dijo: «Dejen que los niños se acerquen a mí; no se lo impidan, porque el Reino de Dios pertenece a quienes son como ellos.'],
+        [15,'Les aseguro que quien no reciba el Reino de Dios como un niño, no entrará en él».'],
+        [16,'Y abrazaba a los niños, imponía las manos sobre ellos y los bendecía.']
+      ]},
+      { title: 'El hombre rico', verses: [
+        [17,'Cuando Jesús se puso de nuevo en camino, un hombre corrió hacia él, se arrodilló y le preguntó: «Maestro bueno, ¿qué debo hacer para alcanzar la vida eterna?».'],
+        [18,'Jesús le respondió: «¿Por qué me llamas bueno? Nadie es bueno sino solo Dios.'],
+        [19,'Conoces los mandamientos: no cometas adulterio, no mates, no robes, no des falso testimonio, no engañes; honra a tu padre y a tu madre».'],
+        [20,'El hombre le respondió: «Maestro, todo eso lo he cumplido desde mi juventud».'],
+        [21,'Jesús lo miró con amor y le dijo: «Una cosa te falta: ve, vende todo lo que tienes y dáselo a los pobres; así tendrás un tesoro en el cielo. Después ven y sígueme».'],
+        [22,'Al oír esto, el hombre se entristeció y se fue afligido, porque tenía muchas riquezas.'],
+        [23,'Jesús miró a su alrededor y dijo a sus discípulos: «¡Qué difícil será para quienes tienen riquezas entrar en el Reino de Dios!».'],
+        [24,'Los discípulos se sorprendieron de sus palabras. Jesús volvió a decirles: «Hijos, ¡qué difícil es entrar en el Reino de Dios cuando se confía en las riquezas!'],
+        [25,'Es más fácil que un camello pase por el ojo de una aguja que un rico entre en el Reino de Dios».'],
+        [26,'Ellos se asombraron todavía más y se preguntaban: «Entonces, ¿quién podrá salvarse?».'],
+        [27,'Jesús los miró y dijo: «Para los hombres es imposible, pero no para Dios; porque para Dios todo es posible».'],
+        [28,'Pedro comenzó a decirle: «Mira, nosotros lo hemos dejado todo y te hemos seguido».'],
+        [29,'Jesús respondió: «Les aseguro que nadie que haya dejado casa, hermanos, hermanas, padre, madre, hijos o tierras por mí y por el Evangelio,'],
+        [30,'dejará de recibir cien veces más ahora, en este tiempo —casas, hermanos, hermanas, madres, hijos y tierras, junto con persecuciones— y, en el mundo futuro, la vida eterna.'],
+        [31,'Pero muchos de los primeros serán últimos, y los últimos serán primeros».']
+      ]},
+      { title: 'Jesús anuncia su pasión', verses: [
+        [32,'Iban de camino hacia Jerusalén. Jesús caminaba delante de ellos y los discípulos estaban sorprendidos; quienes lo seguían tenían miedo. Jesús apartó de nuevo a los Doce y comenzó a explicarles lo que le sucedería:'],
+        [33,'«Subimos a Jerusalén. El Hijo del hombre será entregado a los jefes de los sacerdotes, a los escribas y a los ancianos. Lo condenarán a muerte y lo entregarán a los paganos.'],
+        [34,'Se burlarán de él, lo escupirán, lo azotarán y lo matarán; pero al tercer día resucitará».']
+      ]},
+      { title: 'El servicio y la curación de Bartimeo', verses: [
+        [35,'Santiago y Juan, hijos de Zebedeo, se acercaron a Jesús y le dijeron: «Maestro, queremos que nos concedas lo que vamos a pedirte».'],
+        [36,'Él les preguntó: «¿Qué quieren que haga por ustedes?».'],
+        [37,'Ellos respondieron: «Concédenos sentarnos en tu gloria, uno a tu derecha y otro a tu izquierda».'],
+        [38,'Jesús les dijo: «No saben lo que piden. ¿Pueden beber el cáliz que yo voy a beber o recibir el bautismo con que seré bautizado?».'],
+        [39,'Ellos contestaron: «Podemos». Jesús les dijo: «Beberán el cáliz que yo bebo y recibirán el bautismo que yo recibo,'],
+        [40,'pero sentarse a mi derecha o a mi izquierda no me corresponde concederlo; esos lugares son para quienes han sido destinados».'],
+        [41,'Cuando los otros diez lo oyeron, comenzaron a indignarse contra Santiago y Juan.'],
+        [42,'Jesús los llamó y les dijo: «Ustedes saben que quienes son considerados gobernantes de las naciones las dominan, y sus poderosos las oprimen.'],
+        [43,'Pero entre ustedes no debe ser así. Al contrario, quien quiera ser grande entre ustedes, que se haga servidor de los demás;'],
+        [44,'y quien quiera ser el primero, que se haga servidor de todos.'],
+        [45,'Porque el Hijo del hombre no vino para que lo sirvieran, sino para servir y entregar su vida como rescate por muchos».'],
+        [46,'Llegaron a Jericó. Cuando Jesús salía de allí con sus discípulos y una gran multitud, Bartimeo, un ciego hijo de Timeo, estaba sentado junto al camino pidiendo limosna.'],
+        [47,'Al oír que era Jesús de Nazaret, comenzó a gritar: «¡Jesús, Hijo de David, ten compasión de mí!».'],
+        [48,'Muchos lo reprendían para que se callara, pero él gritaba todavía más: «¡Hijo de David, ten compasión de mí!».'],
+        [49,'Jesús se detuvo y dijo que lo llamaran. Llamaron al ciego y le dijeron: «Ánimo, levántate; te está llamando».'],
+        [50,'Él arrojó su manto, se levantó de un salto y fue hacia Jesús.'],
+        [51,'Jesús le preguntó: «¿Qué quieres que haga por ti?». El ciego respondió: «Maestro, que pueda ver».'],
+        [52,'Jesús le dijo: «Vete; tu fe te ha salvado». Enseguida recobró la vista y siguió a Jesús por el camino.']
+      ]}
+    ]
+  },
+  {
+    id: 'marcos-11', book: 'Evangelio según san Marcos', chapter: 'Capítulo 11',
+    reference: 'Marcos 11, 1-33', title: 'Jesús entra en Jerusalén',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      { title: 'La entrada en Jerusalén', verses: [
+        [1,'Cuando se acercaban a Jerusalén, junto a Betfagé y Betania, cerca del monte de los Olivos, Jesús envió a dos de sus discípulos.'],
+        [2,'Les dijo: «Vayan a la aldea que está enfrente. Al entrar encontrarán un burrito atado, sobre el que nadie ha montado todavía. Desátenlo y tráiganlo.'],
+        [3,'Si alguien les pregunta por qué lo hacen, respondan: “El Señor lo necesita y enseguida lo devolverá”».'],
+        [4,'Ellos fueron y encontraron al burrito atado junto a una puerta, en la calle, y lo desataron.'],
+        [5,'Algunos de los que estaban allí les preguntaron: «¿Por qué desatan al burrito?».'],
+        [6,'Ellos respondieron como Jesús les había indicado, y los dejaron llevárselo.'],
+        [7,'Llevaron el burrito a Jesús, pusieron sus mantos sobre él y Jesús montó.'],
+        [8,'Muchos extendían sus mantos por el camino; otros cortaban ramas de los campos y las tendían.'],
+        [9,'Los que iban delante y los que seguían detrás gritaban: «¡Hosanna!'],
+        [10,'¡Bendito el que viene en nombre del Señor! ¡Bendito el Reino que llega, el de nuestro padre David! ¡Hosanna en las alturas!».'],
+        [11,'Jesús entró en Jerusalén y fue al templo. Después de observarlo todo, como ya era tarde, salió hacia Betania con los Doce.']
+      ]},
+      { title: 'La higuera y el templo', verses: [
+        [12,'Al día siguiente, cuando salieron de Betania, Jesús tuvo hambre.'],
+        [13,'Vio a lo lejos una higuera con hojas y se acercó para ver si encontraba fruto. Pero al llegar no encontró más que hojas, porque no era tiempo de higos.'],
+        [14,'Entonces dijo a la higuera: «Que nadie vuelva a comer fruto de ti». Y sus discípulos lo oyeron.'],
+        [15,'Llegaron a Jerusalén. Jesús entró en el templo y comenzó a expulsar a quienes vendían y compraban allí. Volcó las mesas de los cambistas y los asientos de quienes vendían palomas.'],
+        [16,'Tampoco permitía que nadie atravesara el templo transportando objetos.'],
+        [17,'Y les enseñaba: «¿No está escrito: “Mi casa será llamada casa de oración para todas las naciones”? Pero ustedes la han convertido en una cueva de ladrones».'],
+        [18,'Los jefes de los sacerdotes y los escribas se enteraron y buscaban cómo acabar con él, porque le tenían miedo: toda la gente estaba admirada de su enseñanza.'],
+        [19,'Al llegar la tarde, Jesús salió de la ciudad.'],
+        [20,'A la mañana siguiente, al pasar, vieron que la higuera se había secado desde la raíz.'],
+        [21,'Pedro recordó lo sucedido y dijo: «Maestro, mira: la higuera que maldijiste se ha secado».']
+      ]},
+      { title: 'La fe y el perdón', verses: [
+        [22,'Jesús les respondió: «Tengan fe en Dios.'],
+        [23,'Les aseguro que si alguien le dice a este monte: “Levántate y arrójate al mar”, y no duda en su corazón, sino que cree que sucederá lo que dice, así sucederá.'],
+        [24,'Por eso les digo: todo lo que pidan en la oración, crean que ya lo han recibido y lo obtendrán.'],
+        [25,'Y cuando estén orando, perdonen si tienen algo contra alguien, para que también su Padre que está en los cielos les perdone sus faltas.'],
+        [26,'Pero si ustedes no perdonan, tampoco su Padre que está en los cielos les perdonará sus faltas».']
+      ]},
+      { title: 'La autoridad de Jesús', verses: [
+        [27,'Volvieron a Jerusalén. Mientras Jesús caminaba por el templo, se acercaron los jefes de los sacerdotes, los escribas y los ancianos.'],
+        [28,'Le preguntaron: «¿Con qué autoridad haces estas cosas? ¿Quién te dio autoridad para hacerlas?».'],
+        [29,'Jesús les respondió: «Yo también les haré una pregunta. Contéstenme y les diré con qué autoridad hago estas cosas.'],
+        [30,'El bautismo de Juan, ¿venía del cielo o de los hombres? Respóndanme».'],
+        [31,'Ellos discutían entre sí: «Si decimos que venía del cielo, nos preguntará por qué no le creímos.'],
+        [32,'Pero si decimos que venía de los hombres…». Temían a la gente, porque todos consideraban que Juan era verdaderamente un profeta.'],
+        [33,'Por eso respondieron a Jesús: «No lo sabemos». Jesús les dijo: «Entonces tampoco yo les diré con qué autoridad hago estas cosas».']
+      ]}
+    ]
   }
+
 ];
