@@ -16,7 +16,7 @@ npm run dev
 - Interfaz adaptable a móviles y pantallas grandes.
 - Botones grandes, foco visible y controles accesibles por teclado.
 - Compartir con el menú nativo del teléfono o mediante WhatsApp.
-- Primer texto de lectura incorporado: Marcos 1 completo, con adaptación propia a español actual basada en la Biblia histórica de Scío.
+- Textos de lectura incorporados: Marcos 1, 2 y 3 completos (108 versículos), con adaptación propia al español actual basada en la Biblia histórica de Scío.
 - Lectura en voz alta mediante la voz española disponible en el dispositivo.
 - Estructura PWA con manifiesto y caché básica para recursos de la aplicación.
 - Flujo de despliegue a GitHub Pages.
@@ -24,7 +24,7 @@ npm run dev
 
 ## Texto bíblico y criterios editoriales
 
-La primera lectura integrada es Marcos 1 completo. Se tomó como referencia la traducción católica histórica de Felipe Scío de San Miguel (1790–1793), cuyo texto original es de dominio público por la antigüedad de la obra y la muerte del traductor en 1796. La redacción mostrada en la aplicación es una adaptación propia al español actual: no debe presentarse como cita literal ni como una traducción oficial contemporánea.
+Las lecturas integradas son Marcos 1, 2 y 3 completos. Se tomó como referencia la traducción católica histórica de Felipe Scío de San Miguel (1790–1793), cuyo texto original es de dominio público por la antigüedad de la obra y la muerte del traductor en 1796. La redacción mostrada en la aplicación es una adaptación propia al español actual: no debe presentarse como cita literal ni como una traducción oficial contemporánea.
 
 La adaptación busca conservar el sentido del texto, modernizar vocabulario y sintaxis, y facilitar la lectura en pantalla y en voz alta. Antes de ampliar el corpus, se debe cotejar cada pasaje con un ejemplar histórico de dominio público y revisar cuidadosamente la fidelidad bíblica. Las transcripciones, notas, correcciones y ediciones digitales modernas pueden tener condiciones propias, aunque la obra original sea de dominio público.
 
