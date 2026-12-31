@@ -2097,4 +2097,104 @@ export const readings = [
       ]}
     ]
   }
+,
+  {
+    id: 'lucas-15',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 15',
+    reference: 'Lucas 15, 1-32',
+    title: 'La alegría de Dios por quien regresa',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'La oveja perdida',verses:[
+        [1,'Todos los cobradores de impuestos y los pecadores se acercaban a Jesús para escucharlo.'],
+        [2,'Los fariseos y los escribas murmuraban: «Este recibe a los pecadores y come con ellos».'],
+        [3,'Entonces Jesús les contó esta parábola:'],
+        [4,'«Si uno de ustedes tiene cien ovejas y pierde una, ¿no deja las noventa y nueve en el campo y va a buscar la que se perdió hasta encontrarla?'],
+        [5,'Cuando la encuentra, la carga con alegría sobre sus hombros,'],
+        [6,'y al llegar a casa reúne a sus amigos y vecinos y les dice: “Alégrense conmigo, porque encontré la oveja que se me había perdido”.'],
+        [7,'Les digo que de la misma manera habrá más alegría en el cielo por un pecador que se convierte que por noventa y nueve justos que no necesitan convertirse».']
+      ]},
+      {title:'La moneda perdida',verses:[
+        [8,'«¿O qué mujer, si tiene diez monedas y pierde una, no enciende una lámpara, barre la casa y busca con cuidado hasta encontrarla?'],
+        [9,'Cuando la encuentra, reúne a sus amigas y vecinas y les dice: “Alégrense conmigo, porque encontré la moneda que había perdido”.'],
+        [10,'Les digo que así se alegran los ángeles de Dios por un pecador que se convierte».']
+      ]},
+      {title:'La parábola del hijo pródigo',verses:[
+        [11,'Jesús añadió: «Un hombre tenía dos hijos.'],
+        [12,'El menor dijo a su padre: “Padre, dame la parte de la herencia que me corresponde”. Y el padre repartió sus bienes entre los dos.'],
+        [13,'Pocos días después, el hijo menor reunió todo lo suyo, se fue a un país lejano y allí malgastó su fortuna viviendo sin medida.'],
+        [14,'Cuando lo había gastado todo, sobrevino una gran hambre en aquella región y comenzó a pasar necesidad.'],
+        [15,'Fue entonces a ponerse al servicio de un habitante de aquel país, que lo envió a sus campos a cuidar cerdos.'],
+        [16,'Tenía tantas ganas de llenar el estómago con las algarrobas que comían los cerdos, pero nadie le daba nada.'],
+        [17,'Entonces recapacitó y dijo: “¡Cuántos trabajadores de mi padre tienen pan de sobra, mientras yo aquí me muero de hambre!'],
+        [18,'Me levantaré, iré a mi padre y le diré: Padre, he pecado contra el cielo y contra ti.'],
+        [19,'Ya no merezco que me llames hijo; trátame como a uno de tus trabajadores”.'],
+        [20,'Se levantó y volvió a la casa de su padre. Cuando todavía estaba lejos, su padre lo vio y se conmovió profundamente. Corrió a su encuentro, lo abrazó y lo cubrió de besos.'],
+        [21,'El hijo le dijo: “Padre, he pecado contra el cielo y contra ti. Ya no merezco que me llames hijo”.'],
+        [22,'Pero el padre dijo a sus servidores: “¡Pronto! Traigan la mejor ropa y vístanlo; pónganle un anillo en la mano y sandalias en los pies.'],
+        [23,'Traigan el ternero más gordo y mátenlo. Vamos a comer y celebrar,'],
+        [24,'porque este hijo mío estaba muerto y ha vuelto a la vida; estaba perdido y lo hemos encontrado”. Y comenzaron la fiesta.']
+      ]},
+      {title:'El hermano mayor',verses:[
+        [25,'«El hijo mayor estaba en el campo. Al regresar, cuando se acercaba a la casa, oyó la música y los bailes.'],
+        [26,'Llamó a uno de los servidores y le preguntó qué estaba pasando.'],
+        [27,'El servidor le respondió: “Tu hermano ha vuelto, y tu padre mandó matar el ternero más gordo porque lo ha recuperado sano y salvo”.'],
+        [28,'Él se enojó y no quería entrar. Su padre salió a rogarle que entrara.'],
+        [29,'Pero él respondió: “Hace tantos años que te sirvo y nunca desobedecí una orden tuya; sin embargo, jamás me diste un cabrito para celebrar con mis amigos.'],
+        [30,'Y ahora que vuelve ese hijo tuyo, que ha malgastado tus bienes con malas compañías, mandas matar para él el ternero más gordo”.'],
+        [31,'El padre le dijo: “Hijo, tú siempre estás conmigo y todo lo mío es tuyo.'],
+        [32,'Pero era necesario celebrar y alegrarnos, porque este hermano tuyo estaba muerto y ha vuelto a la vida; estaba perdido y lo hemos encontrado”».']
+      ]}
+    ]
+  },
+  {
+    id: 'lucas-16',
+    book: 'Evangelio según san Lucas',
+    chapter: 'Capítulo 16',
+    reference: 'Lucas 16, 1-31',
+    title: 'La fidelidad y el verdadero tesoro',
+    source: 'Biblia de Scío de San Miguel (1790-1793)',
+    adaptation: 'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections: [
+      {title:'La parábola del administrador astuto',verses:[
+        [1,'Jesús dijo también a sus discípulos: «Había un hombre rico que tenía un administrador. Le llegaron noticias de que este malgastaba sus bienes.'],
+        [2,'Lo llamó y le dijo: “¿Qué es lo que oigo de ti? Rinde cuentas de tu administración, porque ya no podrás seguir administrando”.'],
+        [3,'El administrador pensó: “¿Qué voy a hacer ahora que mi señor me quita el trabajo? No tengo fuerzas para cavar y me da vergüenza pedir limosna.'],
+        [4,'Ya sé lo que haré para que, cuando me despidan, haya quienes me reciban en sus casas”.'],
+        [5,'Llamó uno por uno a los deudores de su señor. Al primero le preguntó: “¿Cuánto debes a mi señor?”.'],
+        [6,'Él respondió: “Cien barriles de aceite”. El administrador le dijo: “Toma tu recibo, siéntate pronto y escribe cincuenta”.'],
+        [7,'Después preguntó a otro: “Y tú, ¿cuánto debes?”. Respondió: “Cien medidas de trigo”. Le dijo: “Toma tu recibo y escribe ochenta”.'],
+        [8,'El señor elogió al administrador injusto por haber actuado con astucia. Porque los hijos de este mundo son más hábiles en sus asuntos que los hijos de la luz.'],
+        [9,'Y yo les digo: háganse amigos con las riquezas de este mundo, para que cuando estas se terminen los reciban en las moradas eternas.'],
+        [10,'Quien es fiel en lo poco también es fiel en lo mucho; y quien es injusto en lo poco también es injusto en lo mucho.'],
+        [11,'Si no fueron fieles con las riquezas de este mundo, ¿quién les confiará las verdaderas?'],
+        [12,'Y si no fueron fieles con lo ajeno, ¿quién les dará lo que les pertenece?'],
+        [13,'Ningún servidor puede servir a dos señores: odiará a uno y amará al otro, o será fiel a uno y despreciará al otro. No pueden servir a Dios y al dinero».']
+      ]},
+      {title:'Jesús denuncia el amor al dinero',verses:[
+        [14,'Los fariseos, que eran amigos del dinero, escuchaban todo esto y se burlaban de Jesús.'],
+        [15,'Él les dijo: «Ustedes se presentan como justos delante de la gente, pero Dios conoce sus corazones. Lo que los seres humanos consideran valioso puede ser despreciable ante Dios.'],
+        [16,'La Ley y los profetas llegaron hasta Juan. Desde entonces se anuncia la Buena Noticia del Reino de Dios, y todos se esfuerzan por entrar en él.'],
+        [17,'Pero es más fácil que desaparezcan el cielo y la tierra que se pierda una sola tilde de la Ley.'],
+        [18,'Quien se divorcia de su esposa y se casa con otra comete adulterio; y quien se casa con una mujer divorciada de su marido también comete adulterio».']
+      ]},
+      {title:'El rico y el pobre Lázaro',verses:[
+        [19,'«Había un hombre rico que vestía de púrpura y lino fino y cada día celebraba grandes banquetes.'],
+        [20,'A la puerta de su casa estaba tendido un pobre llamado Lázaro, cubierto de llagas,'],
+        [21,'que deseaba saciarse con lo que caía de la mesa del rico. Hasta los perros se acercaban a lamerle las llagas.'],
+        [22,'Un día murió el pobre y los ángeles lo llevaron junto a Abraham. También murió el rico y fue sepultado.'],
+        [23,'En el lugar de los muertos, en medio de los tormentos, levantó los ojos y vio a Abraham a lo lejos, y a Lázaro junto a él.'],
+        [24,'Entonces gritó: “Padre Abraham, ten compasión de mí. Envía a Lázaro para que moje la punta de su dedo en agua y refresque mi lengua, porque sufro mucho en este fuego”.'],
+        [25,'Pero Abraham le respondió: “Hijo, recuerda que durante tu vida recibiste tus bienes, mientras que Lázaro recibió males. Ahora él encuentra aquí consuelo, y tú sufres.'],
+        [26,'Además, entre nosotros y ustedes hay un gran abismo, de modo que quienes quieran pasar de aquí hasta ustedes no pueden, ni tampoco pueden cruzar desde allí hasta nosotros”.'],
+        [27,'El rico dijo: “Entonces te ruego, padre, que lo envíes a la casa de mi padre,'],
+        [28,'porque tengo cinco hermanos. Que vaya a advertirles, para que no terminen también ellos en este lugar de tormento”.'],
+        [29,'Abraham respondió: “Tienen a Moisés y a los profetas; que los escuchen”.'],
+        [30,'Pero él insistió: “No, padre Abraham. Si alguien de entre los muertos va a verlos, se convertirán”.'],
+        [31,'Abraham le dijo: “Si no escuchan a Moisés y a los profetas, tampoco se convencerán aunque alguien resucite de entre los muertos”».']
+      ]}
+    ]
+  }
 ];
