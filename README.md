@@ -57,7 +57,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 ### Contenido disponible
 - Evangelio según san Marcos: capítulos 1 al 16 completos (678 versículos).
 - Evangelio según san Mateo: capítulos 1 al 28 completos (1,071 versículos).
-- Evangelio según san Lucas: capítulos 1 y 2 incorporados (132 versículos).
+- Evangelio según san Lucas: capítulos 1 al 4 incorporados (214 versículos).
 - Total integrado: 1,963 versículos.
 - Pendientes: Lucas 5–24 y Juan 1–21.
 - El capítulo 16 conserva el final largo tradicional (versículos 9–20), identificado expresamente en la ficha del capítulo.
