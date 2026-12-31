@@ -53,12 +53,8 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 - No se publicará como texto bíblico una paráfrasis incompleta ni se marcará como capítulo completo hasta verificar todos sus versículos, su numeración y su sentido.
 - Cada capítulo nuevo debe incluir: título de secciones, versículos numerados, redacción clara para lectores mexicanos, texto apto para lectura en voz alta y referencia explícita a la fuente histórica y a la adaptación.
 
-
 ### Contenido disponible
-- Evangelio según san Marcos: capítulos 1 al 11 completos (458 versículos), en adaptación propia al español actual basada en la Biblia de Scío.
-- Pendientes: Marcos 12–16 y los evangelios de Mateo, Lucas y Juan.
-
-
-### Contenido disponible
-- Evangelio según san Marcos: capítulos 1 al 13 completos (539 versículos), en adaptación propia al español actual basada en la Biblia de Scío.
-- Pendientes: Marcos 14–16 y los evangelios de Mateo, Lucas y Juan.
+- Evangelio según san Marcos: capítulos 1 al 16 completos (678 versículos), en adaptación propia al español actual basada en la Biblia de Scío.
+- Pendientes: los evangelios de Mateo, Lucas y Juan.
+- El capítulo 16 conserva el final largo tradicional (versículos 9–20), identificado expresamente en la ficha del capítulo.
+- La adaptación debe seguir cotejándose con la edición histórica antes de considerarse revisión editorial definitiva.
