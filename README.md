@@ -16,7 +16,7 @@ npm run dev
 - Interfaz adaptable a móviles y pantallas grandes.
 - Botones grandes, foco visible y controles accesibles por teclado.
 - Compartir con el menú nativo del teléfono o mediante WhatsApp.
-- Textos de lectura incorporados: Marcos 1–16 y Mateo 1–28 completos (1,749 versículos), con adaptación propia al español actual basada en la Biblia histórica de Scío.
+- Textos de lectura incorporados: Marcos 1–16 y Mateo 1–28 completos (1,881 versículos), con adaptación propia al español actual basada en la Biblia histórica de Scío.
 - Lectura en voz alta mediante la voz española disponible en el dispositivo.
 - Estructura PWA con manifiesto y caché básica para recursos de la aplicación.
 - Flujo de despliegue a GitHub Pages.
@@ -48,7 +48,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 
 ## Estado del contenido bíblico
 - Marcos 1–16 y Mateo 1–28 ya están incorporados.
-- Pendientes de adaptación: Lucas 1–24 y Juan 1–21.
+- Pendientes de adaptación: Lucas 3–24 y Juan 1–21.
 - La fuente histórica de referencia identificada para el trabajo es la Biblia de Scío. La versión web consultada sirve para localizar y contrastar pasajes, pero no se asumirá que la transcripción o la base de datos de un sitio moderno tiene licencia libre.
 - No se publicará como texto bíblico una paráfrasis incompleta ni se marcará como capítulo completo hasta verificar todos sus versículos, su numeración y su sentido.
 - Cada capítulo nuevo debe incluir: título de secciones, versículos numerados, redacción clara para lectores mexicanos, texto apto para lectura en voz alta y referencia explícita a la fuente histórica y a la adaptación.
