@@ -1509,4 +1509,149 @@ export const readings = [
       ]}
     ]
   }
+  ,
+  {
+    id:'lucas-7', book:'Evangelio según san Lucas', chapter:'Capítulo 7',
+    reference:'Lucas 7, 1-50', title:'La fe, la compasión y el perdón de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús sana al servidor de un centurión',verses:[
+        [1,'Cuando Jesús terminó de enseñar todo esto al pueblo, entró en Cafarnaúm.'],
+        [2,'Un centurión tenía un servidor muy querido que estaba enfermo y a punto de morir.'],
+        [3,'Al oír hablar de Jesús, envió a unos ancianos de los judíos para pedirle que fuera a sanar a su servidor.'],
+        [4,'Ellos se acercaron a Jesús y le suplicaron con insistencia: «Merece que le concedas esto,'],
+        [5,'porque ama a nuestro pueblo y él mismo nos construyó la sinagoga».'],
+        [6,'Jesús se fue con ellos. Cuando ya estaba cerca de la casa, el centurión envió a unos amigos para decirle: «Señor, no te molestes, porque no soy digno de que entres bajo mi techo.'],
+        [7,'Por eso tampoco me consideré digno de ir personalmente a buscarte. Pero di una palabra y mi servidor quedará sano.'],
+        [8,'Porque yo también estoy bajo autoridad y tengo soldados a mis órdenes. Le digo a uno: “Ve”, y va; a otro: “Ven”, y viene; y a mi servidor: “Haz esto”, y lo hace».'],
+        [9,'Al escuchar esto, Jesús quedó admirado. Se volvió hacia la multitud que lo seguía y dijo: «Les aseguro que ni siquiera en Israel he encontrado una fe tan grande».'],
+        [10,'Cuando los enviados regresaron a la casa, encontraron sano al servidor.']
+      ]},
+      {title:'Jesús devuelve la vida al hijo de una viuda',verses:[
+        [11,'Poco después, Jesús fue a una ciudad llamada Naín, acompañado por sus discípulos y por una gran multitud.'],
+        [12,'Al acercarse a la puerta de la ciudad, llevaban a enterrar a un joven, hijo único de su madre, que era viuda. Mucha gente de la ciudad la acompañaba.'],
+        [13,'Al verla, el Señor sintió compasión por ella y le dijo: «No llores».'],
+        [14,'Se acercó y tocó el féretro. Los que lo llevaban se detuvieron. Entonces dijo: «Joven, yo te lo ordeno: levántate».'],
+        [15,'El muerto se incorporó y comenzó a hablar. Jesús se lo entregó a su madre.'],
+        [16,'Todos quedaron llenos de temor y daban gloria a Dios, diciendo: «Un gran profeta ha surgido entre nosotros» y «Dios ha visitado a su pueblo».'],
+        [17,'La noticia de lo sucedido se extendió por toda Judea y por las regiones cercanas.']
+      ]},
+      {title:'Juan el Bautista envía mensajeros a Jesús',verses:[
+        [18,'Los discípulos de Juan le contaron todas estas cosas. Entonces Juan llamó a dos de ellos'],
+        [19,'y los envió al Señor para preguntarle: «¿Eres tú el que tenía que venir o debemos esperar a otro?».'],
+        [20,'Cuando aquellos hombres llegaron, le dijeron: «Juan el Bautista nos envía a preguntarte: ¿Eres tú el que tenía que venir o debemos esperar a otro?».'],
+        [21,'En ese momento Jesús sanó a muchas personas de enfermedades, dolencias y espíritus malignos, y devolvió la vista a muchos ciegos.'],
+        [22,'Después les respondió: «Vayan a contarle a Juan lo que han visto y oído: los ciegos ven, los cojos caminan, los enfermos de lepra quedan limpios, los sordos oyen, los muertos resucitan y a los pobres se les anuncia la buena noticia.'],
+        [23,'Feliz quien no se escandalice de mí».'],
+        [24,'Cuando los enviados de Juan se fueron, Jesús comenzó a hablar de él a la multitud: «¿Qué salieron a ver al desierto? ¿Una caña sacudida por el viento?'],
+        [25,'Entonces, ¿qué salieron a ver? ¿A un hombre vestido con ropa elegante? Los que llevan vestidos lujosos y viven entre comodidades están en los palacios.'],
+        [26,'Entonces, ¿qué salieron a ver? ¿A un profeta? Sí, les digo, y mucho más que un profeta.'],
+        [27,'Él es aquel de quien está escrito: “Mira, envío a mi mensajero delante de ti; él preparará tu camino”.'],
+        [28,'Les digo que entre los nacidos de mujer no hay nadie más grande que Juan; sin embargo, el más pequeño en el Reino de Dios es más grande que él».'],
+        [29,'Todo el pueblo que escuchó a Juan, incluso los cobradores de impuestos, reconoció la justicia de Dios y recibió su bautismo.'],
+        [30,'Pero los fariseos y los maestros de la ley rechazaron el propósito de Dios para ellos, porque no se hicieron bautizar por Juan.'],
+        [31,'Jesús añadió: «¿Con quién compararé a la gente de esta generación? ¿A quién se parece?'],
+        [32,'Se parece a unos niños sentados en la plaza que se gritan unos a otros: “Les tocamos la flauta y no bailaron; cantamos canciones tristes y no lloraron”.'],
+        [33,'Porque vino Juan el Bautista, que no comía pan ni bebía vino, y ustedes dicen: “Tiene un demonio”.'],
+        [34,'Vino el Hijo del hombre, que come y bebe, y dicen: “Ahí tienen a un comilón y bebedor, amigo de cobradores de impuestos y pecadores”.'],
+        [35,'Pero la sabiduría queda justificada por todos sus hijos».']
+      ]},
+      {title:'Una mujer pecadora recibe el perdón',verses:[
+        [36,'Un fariseo invitó a Jesús a comer con él. Jesús entró en su casa y se sentó a la mesa.'],
+        [37,'En la ciudad vivía una mujer conocida como pecadora. Al enterarse de que Jesús estaba comiendo en casa del fariseo, llevó un frasco de alabastro con perfume.'],
+        [38,'Se colocó detrás de Jesús, junto a sus pies, y comenzó a llorar. Sus lágrimas mojaban los pies de Jesús, y ella los secaba con sus cabellos; los besaba y los ungía con el perfume.'],
+        [39,'Al ver esto, el fariseo que lo había invitado pensó: «Si este hombre fuera profeta, sabría quién es y qué clase de mujer lo está tocando: una pecadora».'],
+        [40,'Jesús tomó la palabra y le dijo: «Simón, tengo algo que decirte». Él respondió: «Maestro, habla».'],
+        [41,'Jesús continuó: «Un prestamista tenía dos deudores. Uno le debía quinientas monedas y el otro cincuenta.'],
+        [42,'Como ninguno podía pagarle, les perdonó la deuda a los dos. ¿Cuál de ellos lo amará más?».'],
+        [43,'Simón respondió: «Supongo que aquel a quien le perdonó más». Jesús le dijo: «Has respondido correctamente».'],
+        [44,'Entonces se volvió hacia la mujer y dijo a Simón: «¿Ves a esta mujer? Entré en tu casa y no me diste agua para los pies; ella, en cambio, los ha mojado con sus lágrimas y los ha secado con sus cabellos.'],
+        [45,'Tú no me diste un beso; ella, desde que entré, no ha dejado de besar mis pies.'],
+        [46,'Tú no ungiste mi cabeza con aceite; ella ha ungido mis pies con perfume.'],
+        [47,'Por eso te digo que sus muchos pecados le han sido perdonados, porque ha amado mucho. A quien se le perdona poco, ama poco».'],
+        [48,'Después dijo a la mujer: «Tus pecados quedan perdonados».'],
+        [49,'Los que estaban sentados a la mesa comenzaron a preguntarse: «¿Quién es este, que hasta perdona los pecados?».'],
+        [50,'Pero Jesús dijo a la mujer: «Tu fe te ha salvado. Vete en paz».']
+      ]}
+    ]
+  },
+  {
+    id:'lucas-8', book:'Evangelio según san Lucas', chapter:'Capítulo 8',
+    reference:'Lucas 8, 1-56', title:'La Palabra, la fe y el poder de Jesús',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Las mujeres que acompañaban a Jesús',verses:[
+        [1,'Después de esto, Jesús recorría ciudades y pueblos anunciando la buena noticia del Reino de Dios. Lo acompañaban los Doce'],
+        [2,'y algunas mujeres que habían sido curadas de espíritus malignos y enfermedades: María, llamada Magdalena, de la que habían salido siete demonios;'],
+        [3,'Juana, esposa de Cusa, administrador de Herodes; Susana y muchas otras. Ellas los ayudaban con sus propios recursos.']
+      ]},
+      {title:'La parábola del sembrador',verses:[
+        [4,'Como se reunía una gran multitud y acudía gente de distintas ciudades, Jesús les contó esta parábola:'],
+        [5,'«Un sembrador salió a sembrar. Mientras esparcía la semilla, una parte cayó junto al camino; fue pisoteada y las aves del cielo se la comieron.'],
+        [6,'Otra parte cayó sobre piedras. Brotó, pero se secó por falta de humedad.'],
+        [7,'Otra parte cayó entre espinos. Los espinos crecieron junto con ella y la ahogaron.'],
+        [8,'Otra parte cayó en tierra buena. Brotó y dio fruto al ciento por uno». Después de decir esto, exclamó: «Quien tenga oídos para escuchar, que escuche».'],
+        [9,'Sus discípulos le preguntaron qué significaba esta parábola.'],
+        [10,'Él respondió: «A ustedes se les concede conocer los misterios del Reino de Dios; a los demás se les habla por medio de parábolas, para que miren sin ver y escuchen sin comprender.'],
+        [11,'Este es el significado de la parábola: la semilla es la palabra de Dios.'],
+        [12,'Los que están junto al camino son quienes escuchan, pero luego viene el diablo y les quita la palabra del corazón, para que no crean ni se salven.'],
+        [13,'Los que están sobre piedras son quienes reciben la palabra con alegría cuando la escuchan, pero no tienen raíces: creen por un tiempo y, cuando llega la prueba, abandonan.'],
+        [14,'La semilla que cayó entre espinos representa a quienes escuchan, pero, mientras siguen su camino, las preocupaciones, las riquezas y los placeres de la vida los van ahogando y no llegan a madurar.'],
+        [15,'La semilla en tierra buena representa a quienes escuchan la palabra con un corazón noble y sincero, la conservan y dan fruto con perseverancia».']
+      ]},
+      {title:'La lámpara que se coloca en alto',verses:[
+        [16,'«Nadie enciende una lámpara para cubrirla con una vasija o ponerla debajo de la cama. La coloca en un candelero para que quienes entren vean la luz.'],
+        [17,'Porque no hay nada oculto que no llegue a descubrirse, ni nada secreto que no llegue a conocerse y hacerse público.'],
+        [18,'Presten atención a cómo escuchan: al que tiene se le dará más; pero al que no tiene, hasta lo que cree tener se le quitará».']
+      ]},
+      {title:'La verdadera familia de Jesús',verses:[
+        [19,'La madre y los hermanos de Jesús fueron a verlo, pero no podían acercarse a él por causa de la multitud.'],
+        [20,'Alguien le avisó: «Tu madre y tus hermanos están afuera y quieren verte».'],
+        [21,'Él respondió: «Mi madre y mis hermanos son quienes escuchan la palabra de Dios y la ponen en práctica».']
+      ]},
+      {title:'Jesús calma la tempestad',verses:[
+        [22,'Un día, Jesús subió a una barca con sus discípulos y les dijo: «Crucemos a la otra orilla del lago». Y se hicieron a la mar.'],
+        [23,'Mientras navegaban, Jesús se quedó dormido. De pronto se desató una fuerte tormenta sobre el lago; la barca se llenaba de agua y estaban en peligro.'],
+        [24,'Los discípulos se acercaron y lo despertaron, diciendo: «¡Maestro, Maestro, nos hundimos!». Jesús se levantó, reprendió al viento y al oleaje, y estos se calmaron. Volvió la tranquilidad.'],
+        [25,'Entonces les preguntó: «¿Dónde está su fe?». Ellos, llenos de temor y admiración, se decían unos a otros: «¿Quién es este, que manda incluso al viento y al agua, y le obedecen?».']
+      ]},
+      {title:'Jesús libera a un hombre en la región de los gerasenos',verses:[
+        [26,'Llegaron a la región de los gerasenos, frente a Galilea.'],
+        [27,'Cuando Jesús bajó a tierra, salió a su encuentro un hombre de la ciudad que estaba dominado por demonios desde hacía mucho tiempo. No llevaba ropa ni vivía en una casa, sino entre las tumbas.'],
+        [28,'Al ver a Jesús, gritó, cayó a sus pies y dijo con voz fuerte: «¿Qué tienes que ver conmigo, Jesús, Hijo del Dios Altísimo? Te ruego que no me atormentes».'],
+        [29,'Decía esto porque Jesús había ordenado al espíritu impuro que saliera de aquel hombre. Muchas veces se apoderaba de él; lo sujetaban con cadenas y grilletes para mantenerlo vigilado, pero rompía las ataduras y el demonio lo llevaba a lugares solitarios.'],
+        [30,'Jesús le preguntó: «¿Cómo te llamas?». Él respondió: «Legión», porque eran muchos los demonios que habían entrado en él.'],
+        [31,'Y le suplicaban que no los mandara al abismo.'],
+        [32,'Había allí una gran piara de cerdos que estaba comiendo en la ladera del monte. Los demonios le rogaron que les permitiera entrar en ellos, y Jesús se lo permitió.'],
+        [33,'Los demonios salieron del hombre y entraron en los cerdos. La piara se lanzó por el precipicio hacia el lago y se ahogó.'],
+        [34,'Al ver lo sucedido, los que cuidaban los cerdos huyeron y contaron la noticia en la ciudad y en los campos.'],
+        [35,'La gente salió a ver qué había pasado. Al llegar junto a Jesús, encontraron al hombre del que habían salido los demonios sentado a sus pies, vestido y en su sano juicio; y tuvieron miedo.'],
+        [36,'Los que habían presenciado el hecho les contaron cómo había sido liberado aquel hombre.'],
+        [37,'Entonces toda la gente de la región de los gerasenos pidió a Jesús que se alejara, porque estaban llenos de temor. Jesús subió a la barca y regresó.'],
+        [38,'El hombre del que habían salido los demonios le rogaba que lo dejara acompañarlo, pero Jesús lo despidió diciendo:'],
+        [39,'«Vuelve a tu casa y cuenta todo lo que Dios ha hecho por ti». El hombre se fue y anunció por toda la ciudad lo que Jesús había hecho por él.']
+      ]},
+      {title:'La hija de Jairo y la mujer que toca el manto de Jesús',verses:[
+        [40,'Cuando Jesús regresó, la multitud lo recibió, porque todos lo estaban esperando.'],
+        [41,'Entonces llegó un hombre llamado Jairo, que era jefe de la sinagoga. Se postró a los pies de Jesús y le suplicó que fuera a su casa,'],
+        [42,'porque tenía una hija única, de unos doce años, que estaba a punto de morir. Mientras Jesús iba, la multitud lo apretaba por todos lados.'],
+        [43,'Había una mujer que padecía hemorragias desde hacía doce años y que había gastado todo lo que tenía en médicos, sin que nadie pudiera curarla.'],
+        [44,'Se acercó por detrás y tocó el borde del manto de Jesús. En ese mismo instante se detuvo la hemorragia.'],
+        [45,'Jesús preguntó: «¿Quién me ha tocado?». Todos lo negaban, y Pedro dijo: «Maestro, la multitud te rodea y te aprieta».'],
+        [46,'Pero Jesús insistió: «Alguien me ha tocado, porque he sentido que ha salido de mí una fuerza».'],
+        [47,'Al ver que no podía permanecer oculta, la mujer se acercó temblando, se postró ante él y contó delante de todos por qué lo había tocado y cómo había quedado sana en ese mismo instante.'],
+        [48,'Jesús le dijo: «Hija, tu fe te ha salvado. Vete en paz».'],
+        [49,'Todavía estaba hablando cuando llegó alguien de la casa del jefe de la sinagoga y le dijo a Jairo: «Tu hija ha muerto. No molestes ya al Maestro».'],
+        [50,'Pero Jesús, al oírlo, le dijo: «No tengas miedo; solamente cree, y ella se salvará».'],
+        [51,'Al llegar a la casa, no permitió que entrara nadie con él, excepto Pedro, Juan, Santiago y los padres de la niña.'],
+        [52,'Todos lloraban y se lamentaban por ella. Jesús dijo: «No lloren; no está muerta, sino dormida».'],
+        [53,'Ellos se burlaban de él, porque sabían que la niña había muerto.'],
+        [54,'Jesús la tomó de la mano y dijo en voz alta: «Niña, levántate».'],
+        [55,'Su espíritu volvió a ella y se levantó enseguida. Jesús ordenó que le dieran de comer.'],
+        [56,'Sus padres quedaron asombrados, pero Jesús les mandó que no contaran a nadie lo que había sucedido.']
+      ]}
+    ]
+  }
 ];
