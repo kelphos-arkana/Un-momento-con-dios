@@ -171,4 +171,121 @@ export const readings = [
       ]}
     ]
   }
+  ,
+  {
+    id:'marcos-4', book:'Evangelio según san Marcos', chapter:'Capítulo 4',
+    reference:'Marcos 4, 1-41', title:'La Palabra de Dios y el Reino',
+    source:'Biblia de Scío de San Miguel, edición histórica',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'La parábola del sembrador',verses:[
+        [1,'Jesús comenzó otra vez a enseñar junto al mar. Se reunió tanta gente que tuvo que subir a una barca y sentarse en ella, mientras la multitud permanecía en tierra, a la orilla.'],
+        [2,'Les enseñaba muchas cosas por medio de parábolas. En su enseñanza les decía:'],
+        [3,'«Escuchen: un sembrador salió a sembrar.'],
+        [4,'Mientras sembraba, una parte de la semilla cayó junto al camino. Vinieron las aves y se la comieron.'],
+        [5,'Otra parte cayó en terreno pedregoso, donde había poca tierra. Brotó pronto, porque la tierra no tenía profundidad,'],
+        [6,'pero cuando salió el sol se quemó y se secó, porque no tenía raíces.'],
+        [7,'Otra parte cayó entre espinos. Los espinos crecieron, la ahogaron y no dio fruto.'],
+        [8,'Otra parte cayó en tierra buena: brotó, creció y dio fruto; unas semillas produjeron treinta, otras sesenta y otras cien veces más».'],
+        [9,'Y añadió: «Quien tenga oídos para escuchar, que escuche».']
+      ]},
+      {title:'Por qué Jesús enseña con parábolas',verses:[
+        [10,'Cuando Jesús se quedó a solas, los que estaban cerca de él, junto con los Doce, le preguntaron por el significado de las parábolas.'],
+        [11,'Él les dijo: «A ustedes se les ha concedido conocer el misterio del Reino de Dios; a los que están fuera, en cambio, todo se les anuncia por medio de parábolas,'],
+        [12,'para que miren y no vean, y escuchen y no comprendan; no sea que se conviertan y reciban el perdón».'],
+        [13,'Después les preguntó: «¿No entienden esta parábola? Entonces, ¿cómo comprenderán las demás?'],
+        [14,'El sembrador siembra la Palabra.'],
+        [15,'Los que están junto al camino son aquellos en quienes se siembra la Palabra; apenas la escuchan, llega Satanás y se lleva la Palabra sembrada en ellos.'],
+        [16,'Los que reciben la semilla en terreno pedregoso son quienes escuchan la Palabra y la reciben enseguida con alegría,'],
+        [17,'pero no tienen raíces profundas y duran poco. Cuando llegan las dificultades o la persecución por causa de la Palabra, enseguida abandonan.'],
+        [18,'Otros son como la semilla que cayó entre espinos: escuchan la Palabra,'],
+        [19,'pero las preocupaciones de este mundo, el engaño de las riquezas y los deseos de otras cosas entran y ahogan la Palabra, que queda sin fruto.'],
+        [20,'Y los que reciben la semilla en tierra buena son quienes escuchan la Palabra, la acogen y dan fruto: unos treinta, otros sesenta y otros cien veces más».']
+      ]},
+      {title:'La lámpara y la medida',verses:[
+        [21,'Jesús también les decía: «¿Acaso se trae una lámpara para ponerla debajo de un recipiente o de una cama? ¿No se coloca sobre el candelero?'],
+        [22,'Porque no hay nada oculto que no llegue a descubrirse, ni nada escondido que no salga a la luz.'],
+        [23,'Quien tenga oídos para escuchar, que escuche».'],
+        [24,'Y les decía: «Presten atención a lo que escuchan. La medida que usen con los demás será la que se use con ustedes, y todavía recibirán más.'],
+        [25,'Porque al que tiene se le dará más; pero al que no tiene, hasta lo que cree tener se le quitará».']
+      ]},
+      {title:'La semilla que crece por sí sola',verses:[
+        [26,'Jesús decía también: «El Reino de Dios se parece a un hombre que esparce la semilla en la tierra.'],
+        [27,'Pasa las noches y los días durmiendo o despierto, y la semilla germina y crece sin que él sepa cómo.'],
+        [28,'La tierra produce fruto por sí misma: primero aparece el tallo, después la espiga y finalmente el grano lleno en la espiga.'],
+        [29,'Y cuando el fruto está maduro, el hombre mete la hoz, porque ha llegado el tiempo de la cosecha».']
+      ]},
+      {title:'La parábola del grano de mostaza',verses:[
+        [30,'Jesús decía: «¿Con qué podemos comparar el Reino de Dios? ¿Con qué parábola podemos explicarlo?'],
+        [31,'Es como un grano de mostaza: cuando se siembra en la tierra, es una de las semillas más pequeñas;'],
+        [32,'pero, una vez sembrado, crece y llega a ser más grande que las plantas del huerto. Echa ramas tan grandes que las aves del cielo pueden refugiarse a su sombra».'],
+        [33,'Con muchas parábolas semejantes les anunciaba la Palabra, según podían comprenderla.'],
+        [34,'No les hablaba sin parábolas; pero, cuando estaba a solas con sus discípulos, les explicaba todo.']
+      ]},
+      {title:'Jesús calma la tempestad',verses:[
+        [35,'Ese mismo día, al caer la tarde, Jesús les dijo: «Pasemos a la otra orilla».'],
+        [36,'Dejaron a la multitud y se llevaron a Jesús en la barca, tal como estaba. Otras barcas también lo acompañaban.'],
+        [37,'Entonces se levantó una gran tormenta. Las olas golpeaban la barca y comenzaba a llenarse de agua.'],
+        [38,'Jesús estaba en la parte de atrás, dormido sobre un cojín. Lo despertaron y le dijeron: «Maestro, ¿no te importa que nos hundamos?».'],
+        [39,'Jesús se levantó, reprendió al viento y dijo al mar: «¡Silencio! ¡Quédate quieto!». El viento cesó y llegó una gran calma.'],
+        [40,'Después les dijo: «¿Por qué tienen tanto miedo? ¿Todavía no tienen fe?».'],
+        [41,'Ellos quedaron sobrecogidos y se preguntaban unos a otros: «¿Quién es este, que hasta el viento y el mar lo obedecen?».']
+      ]}
+    ]
+  },
+  {
+    id:'marcos-5', book:'Evangelio según san Marcos', chapter:'Capítulo 5',
+    reference:'Marcos 5, 1-43', title:'Jesús libera, sana y devuelve la vida',
+    source:'Biblia de Scío de San Miguel, edición histórica',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús libera a un hombre atormentado',verses:[
+        [1,'Llegaron a la otra orilla del mar, a la región de los gerasenos.'],
+        [2,'Apenas Jesús bajó de la barca, salió a su encuentro desde los sepulcros un hombre dominado por un espíritu impuro.'],
+        [3,'Vivía entre los sepulcros y nadie podía sujetarlo, ni siquiera con cadenas.'],
+        [4,'Muchas veces lo habían atado con grillos y cadenas, pero él rompía las cadenas y destrozaba los grillos. Nadie tenía fuerza para dominarlo.'],
+        [5,'Día y noche andaba entre los sepulcros y por los montes, gritando y golpeándose con piedras.'],
+        [6,'Cuando vio a Jesús desde lejos, corrió hacia él y se postró a sus pies.'],
+        [7,'Gritando con fuerza, dijo: «¿Qué tienes que ver conmigo, Jesús, Hijo de Dios Altísimo? Te ruego por Dios que no me atormentes».'],
+        [8,'Porque Jesús le había dicho: «Espíritu impuro, sal de este hombre».'],
+        [9,'Jesús le preguntó: «¿Cómo te llamas?». Él respondió: «Me llamo Legión, porque somos muchos».'],
+        [10,'Y le suplicaba insistentemente que no los expulsara de aquella región.'],
+        [11,'Había allí, en la ladera del monte, una gran piara de cerdos que estaba comiendo.'],
+        [12,'Los espíritus le rogaron: «Envíanos a los cerdos para que entremos en ellos».'],
+        [13,'Jesús se lo permitió. Los espíritus impuros salieron del hombre y entraron en los cerdos. La piara, que era de unos dos mil animales, se lanzó por la pendiente al mar y se ahogó.'],
+        [14,'Los que cuidaban los cerdos huyeron y llevaron la noticia a la ciudad y a los campos. La gente fue a ver qué había sucedido.'],
+        [15,'Cuando llegaron junto a Jesús, vieron al hombre que había estado dominado por la legión sentado, vestido y en su sano juicio; y tuvieron miedo.'],
+        [16,'Los que habían presenciado lo ocurrido les contaron lo que había pasado con el hombre y con los cerdos.'],
+        [17,'Entonces comenzaron a pedirle a Jesús que se marchara de aquella región.'],
+        [18,'Cuando Jesús subía a la barca, el hombre que había sido liberado le rogó que lo dejara acompañarlo.'],
+        [19,'Pero Jesús no se lo permitió. Le dijo: «Vuelve a tu casa con los tuyos y cuéntales todo lo que el Señor ha hecho por ti y cómo ha tenido misericordia de ti».'],
+        [20,'El hombre se fue y comenzó a anunciar por la región de la Decápolis todo lo que Jesús había hecho por él. Todos quedaban maravillados.']
+      ]},
+      {title:'La hija de Jairo y la mujer enferma',verses:[
+        [21,'Jesús volvió en la barca a la otra orilla. Se reunió a su alrededor una gran multitud, y él permaneció junto al mar.'],
+        [22,'Llegó uno de los jefes de la sinagoga, llamado Jairo. Al ver a Jesús, se arrojó a sus pies'],
+        [23,'y le suplicó con insistencia: «Mi hija está a punto de morir. Ven, pon tus manos sobre ella para que sane y viva».'],
+        [24,'Jesús se fue con él. Mucha gente lo seguía y lo apretujaba.'],
+        [25,'Había allí una mujer que llevaba doce años enferma, con hemorragias.'],
+        [26,'Había sufrido mucho en manos de numerosos médicos, había gastado todo lo que tenía y, en vez de mejorar, estaba cada vez peor.'],
+        [27,'Oyó hablar de Jesús y se acercó por detrás entre la multitud para tocar su manto.'],
+        [28,'Pensaba: «Con solo tocar su ropa quedaré sana».'],
+        [29,'En ese mismo instante se detuvo la hemorragia y sintió en su cuerpo que estaba curada de su enfermedad.'],
+        [30,'Jesús se dio cuenta enseguida de que había salido poder de él. Se volvió hacia la multitud y preguntó: «¿Quién ha tocado mi ropa?».'],
+        [31,'Sus discípulos le dijeron: «Ves que la gente te aprieta por todas partes, ¿y preguntas quién te ha tocado?».'],
+        [32,'Pero Jesús seguía mirando alrededor para descubrir quién lo había hecho.'],
+        [33,'La mujer, temblando de miedo y sabiendo lo que le había sucedido, se acercó, se arrodilló ante él y le contó toda la verdad.'],
+        [34,'Jesús le dijo: «Hija, tu fe te ha salvado. Vete en paz y queda libre de tu enfermedad».'],
+        [35,'Mientras Jesús hablaba, llegaron unos enviados de la casa del jefe de la sinagoga y dijeron: «Tu hija ha muerto. ¿Para qué seguir molestando al Maestro?».'],
+        [36,'Jesús, al escuchar el mensaje, dijo a Jairo: «No tengas miedo; solamente ten fe».'],
+        [37,'No permitió que lo acompañara nadie, excepto Pedro, Santiago y Juan, hermano de Santiago.'],
+        [38,'Llegaron a la casa del jefe de la sinagoga. Jesús vio el alboroto, a la gente llorando y dando grandes lamentos.'],
+        [39,'Entró y les dijo: «¿Por qué hacen tanto ruido y lloran? La niña no está muerta; está dormida».'],
+        [40,'Ellos se burlaban de él. Pero Jesús hizo salir a todos, tomó consigo al padre y a la madre de la niña y a los que lo acompañaban, y entró donde estaba ella.'],
+        [41,'Tomó a la niña de la mano y le dijo: «Talitá kum», que significa: «Niña, yo te lo digo, levántate».'],
+        [42,'La niña se levantó inmediatamente y comenzó a caminar; tenía doce años. Todos quedaron profundamente asombrados.'],
+        [43,'Jesús les ordenó con firmeza que nadie se enterara de lo sucedido y pidió que le dieran de comer a la niña.']
+      ]}
+    ]
+  }
 ];
