@@ -1,4 +1,4 @@
-const CACHE_NAME = 'un-momento-con-dios-v20';
+const CACHE_NAME = 'un-momento-con-dios-v21';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
