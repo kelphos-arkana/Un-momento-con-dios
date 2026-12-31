@@ -16,16 +16,19 @@ npm run dev
 - Interfaz adaptable a móviles y pantallas grandes.
 - Botones grandes, foco visible y controles accesibles por teclado.
 - Compartir con el menú nativo del teléfono o mediante WhatsApp.
-- Lectura en voz alta mediante la voz española disponible en el dispositivo (el texto litúrgico se habilitará al confirmar su fuente).
+- Primer texto de lectura incorporado: Marcos 1 completo, con adaptación propia a español actual basada en la Biblia histórica de Scío.
+- Lectura en voz alta mediante la voz española disponible en el dispositivo.
 - Estructura PWA con manifiesto y caché básica para recursos de la aplicación.
 - Flujo de despliegue a GitHub Pages.
 - Donaciones aún deshabilitadas: no se procesa ningún pago.
 
-## Lecturas católicas: requisito antes de publicar
+## Texto bíblico y criterios editoriales
 
-La aplicación debe utilizar las lecturas del calendario litúrgico aplicable en México y una traducción bíblica cuyo titular haya autorizado expresamente la reproducción y distribución digital. Que una página publique una lectura no significa que su licencia permita reutilizarla en esta aplicación. No se rasparán ni copiarán textos protegidos sin permiso.
+La primera lectura integrada es Marcos 1 completo. Se tomó como referencia la traducción católica histórica de Felipe Scío de San Miguel (1790–1793), cuyo texto original es de dominio público por la antigüedad de la obra y la muerte del traductor en 1796. La redacción mostrada en la aplicación es una adaptación propia al español actual: no debe presentarse como cita literal ni como una traducción oficial contemporánea.
 
-Mientras se obtiene autorización, la pantalla informa claramente que las lecturas están en preparación. El calendario litúrgico puede integrarse por separado, pero no sustituye el texto autorizado del Evangelio.
+La adaptación busca conservar el sentido del texto, modernizar vocabulario y sintaxis, y facilitar la lectura en pantalla y en voz alta. Antes de ampliar el corpus, se debe cotejar cada pasaje con un ejemplar histórico de dominio público y revisar cuidadosamente la fidelidad bíblica. Las transcripciones, notas, correcciones y ediciones digitales modernas pueden tener condiciones propias, aunque la obra original sea de dominio público.
+
+La aplicación presenta por ahora una selección de lectura bíblica y no el leccionario litúrgico oficial de México. Para ofrecer el Evangelio correspondiente a cada día litúrgico será necesario integrar y verificar ese calendario por separado.
 
 ## Publicación
 
@@ -35,9 +38,10 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 
 ## Pendientes
 
-1. Obtener permiso/licencia para los textos litúrgicos y confirmar el calendario de México.
-2. Integrar lecturas diarias y referencias bíblicas verificables.
-3. Probar la voz en distintos Android y permitir elegir voz/velocidad si hace falta.
-4. Definir una opción de donación transparente, segura y voluntaria.
-5. Sustituir la ilustración provisional por arte final.
-6. Probar instalación, accesibilidad y funcionamiento sin conexión en teléfonos reales.
+1. Cotejar Marcos 1 con un ejemplar histórico de dominio público y validar la adaptación.
+2. Continuar incorporando los demás capítulos y Evangelios con el mismo criterio editorial.
+3. Decidir si más adelante se solicitará autorización para ofrecer el leccionario litúrgico oficial de México.
+4. Probar la voz en distintos Android y permitir elegir voz/velocidad si hace falta.
+5. Definir una opción de donación transparente, segura y voluntaria.
+6. Sustituir la ilustración provisional por arte final.
+7. Probar instalación, accesibilidad y funcionamiento sin conexión en teléfonos reales.
