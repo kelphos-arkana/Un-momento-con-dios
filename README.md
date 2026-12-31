@@ -47,7 +47,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 7. Probar instalación, accesibilidad y funcionamiento sin conexión en teléfonos reales.
 
 ## Estado del contenido bíblico
-- Marcos 1–16 y Mateo 1–24 ya están incorporados.
+- Marcos 1–16 y Mateo 1–26 ya están incorporados.
 - Pendientes de adaptación: Mateo 27–28 y los evangelios de Lucas y Juan.
 - La fuente histórica de referencia identificada para el trabajo es la Biblia de Scío. La versión web consultada sirve para localizar y contrastar pasajes, pero no se asumirá que la transcripción o la base de datos de un sitio moderno tiene licencia libre.
 - No se publicará como texto bíblico una paráfrasis incompleta ni se marcará como capítulo completo hasta verificar todos sus versículos, su numeración y su sentido.
@@ -55,7 +55,7 @@ URL prevista: https://kelphos-arkana.github.io/Un-momento-con-dios/
 
 ### Contenido disponible
 - Evangelio según san Marcos: capítulos 1 al 16 completos (678 versículos).
-- Evangelio según san Mateo: capítulos 1 al 22 completos (864 versículos).
+- Evangelio según san Mateo: capítulos 1 al 26 completos (985 versículos).
 - Total integrado: 1,663 versículos.
 - Pendientes: Mateo 27–28 y los evangelios de Lucas y Juan.
 - El capítulo 16 conserva el final largo tradicional (versículos 9–20), identificado expresamente en la ficha del capítulo.
