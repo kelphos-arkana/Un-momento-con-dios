@@ -1248,5 +1248,108 @@ export const readings = [
         [34,'No se angustien por el día de mañana, porque el mañana traerá sus propias preocupaciones. A cada día le basta su propio trabajo».']
       ]}
     ]
+  },
+  {
+    id:'mateo-7', book:'Evangelio según san Mateo', chapter:'Capítulo 7',
+    reference:'Mateo 7, 1-29', title:'No juzgar, confiar en Dios y construir sobre roca',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'No juzgar a los demás',verses:[
+        [1,'«No juzguen, para que no sean juzgados.'],
+        [2,'Porque con el juicio con que juzguen serán juzgados, y con la medida con que midan se les medirá.'],
+        [3,'¿Por qué miras la astilla que está en el ojo de tu hermano y no adviertes la viga que está en el tuyo?'],
+        [4,'¿Cómo puedes decirle a tu hermano: “Déjame quitarte la astilla del ojo”, cuando tienes una viga en el tuyo?'],
+        [5,'¡Hipócrita! Saca primero la viga de tu propio ojo y entonces podrás ver bien para quitar la astilla del ojo de tu hermano.'],
+        [6,'No den lo sagrado a los perros ni arrojen sus perlas a los cerdos, no sea que las pisoteen y después se vuelvan contra ustedes y los despedacen.']
+      ]},
+      {title:'Pidan, busquen y llamen',verses:[
+        [7,'«Pidan y se les dará; busquen y encontrarán; llamen y se les abrirá.'],
+        [8,'Porque todo el que pide recibe, el que busca encuentra y al que llama se le abre.'],
+        [9,'¿Quién de ustedes, si su hijo le pide pan, le dará una piedra?'],
+        [10,'¿O si le pide un pescado, le dará una serpiente?'],
+        [11,'Si ustedes, aun siendo imperfectos, saben dar cosas buenas a sus hijos, ¡cuánto más su Padre que está en los cielos dará cosas buenas a quienes se las pidan!'],
+        [12,'Traten a los demás como quieren que ellos los traten a ustedes. En esto se resumen la Ley y los Profetas.']
+      ]},
+      {title:'La puerta estrecha',verses:[
+        [13,'«Entren por la puerta estrecha, porque ancha es la puerta y amplio el camino que lleva a la perdición, y muchos entran por él.'],
+        [14,'Pero estrecha es la puerta y angosto el camino que lleva a la vida, y pocos lo encuentran.']
+      ]},
+      {title:'Reconocer a los falsos profetas',verses:[
+        [15,'«Cuídense de los falsos profetas. Se acercan vestidos de ovejas, pero por dentro son lobos feroces.'],
+        [16,'Por sus frutos los reconocerán. ¿Acaso se recogen uvas de los espinos o higos de los cardos?'],
+        [17,'Todo árbol bueno da frutos buenos, y el árbol malo da frutos malos.'],
+        [18,'Un árbol bueno no puede dar frutos malos, ni un árbol malo dar frutos buenos.'],
+        [19,'Todo árbol que no da buen fruto se corta y se arroja al fuego.'],
+        [20,'Así que por sus frutos los reconocerán.']
+      ]},
+      {title:'Cumplir la voluntad del Padre',verses:[
+        [21,'«No todo el que me dice: “Señor, Señor”, entrará en el Reino de los cielos, sino quien cumple la voluntad de mi Padre que está en los cielos.'],
+        [22,'Muchos me dirán aquel día: “Señor, Señor, ¿no profetizamos en tu nombre, expulsamos demonios en tu nombre e hicimos muchos milagros en tu nombre?”.'],
+        [23,'Entonces les declararé: “Nunca los conocí. Apártense de mí, ustedes que obran el mal”.']
+      ]},
+      {title:'La casa construida sobre roca',verses:[
+        [24,'«Todo el que escucha estas palabras mías y las pone en práctica se parece a un hombre prudente que construyó su casa sobre roca.'],
+        [25,'Cayó la lluvia, crecieron los ríos, soplaron los vientos y golpearon aquella casa; pero no se derrumbó, porque estaba cimentada sobre roca.'],
+        [26,'En cambio, quien escucha estas palabras mías y no las pone en práctica se parece a un hombre insensato que construyó su casa sobre arena.'],
+        [27,'Cayó la lluvia, crecieron los ríos, soplaron los vientos y golpearon aquella casa; se derrumbó, y su ruina fue grande».'],
+        [28,'Cuando Jesús terminó estas enseñanzas, la multitud estaba asombrada de su doctrina,'],
+        [29,'porque les enseñaba con autoridad, y no como sus escribas.']
+      ]}
+    ]
+  },
+  {
+    id:'mateo-8', book:'Evangelio según san Mateo', chapter:'Capítulo 8',
+    reference:'Mateo 8, 1-34', title:'Jesús sana a los enfermos y muestra su autoridad',
+    source:'Biblia de Scío de San Miguel (1797)',
+    adaptation:'Adaptación propia al español actual basada en el texto histórico de Scío.',
+    sections:[
+      {title:'Jesús limpia a un leproso',verses:[
+        [1,'Cuando Jesús bajó del monte, una gran multitud lo siguió.'],
+        [2,'Entonces se acercó un leproso, se arrodilló ante él y le dijo: «Señor, si quieres, puedes limpiarme».'],
+        [3,'Jesús extendió la mano, lo tocó y le dijo: «Quiero. Queda limpio». Y al instante quedó limpio de la lepra.'],
+        [4,'Jesús le dijo: «No se lo cuentes a nadie. Ve a presentarte al sacerdote y ofrece el don que mandó Moisés, para que les sirva de testimonio».']
+      ]},
+      {title:'La fe del centurión',verses:[
+        [5,'Cuando Jesús entró en Cafarnaúm, se le acercó un centurión para suplicarle:'],
+        [6,'«Señor, mi criado está en casa paralizado y sufre terriblemente».'],
+        [7,'Jesús le dijo: «Iré a curarlo».'],
+        [8,'El centurión respondió: «Señor, no soy digno de que entres bajo mi techo. Basta con que digas una palabra y mi criado quedará sano.'],
+        [9,'Porque yo también estoy bajo autoridad y tengo soldados a mis órdenes. Si digo a uno: “Ve”, va; y a otro: “Ven”, viene; y a mi criado: “Haz esto”, lo hace».'],
+        [10,'Al oírlo, Jesús quedó admirado y dijo a quienes lo seguían: «Les aseguro que no he encontrado una fe tan grande en Israel.'],
+        [11,'Les digo que muchos vendrán de oriente y de occidente y se sentarán a la mesa con Abraham, Isaac y Jacob en el Reino de los cielos.'],
+        [12,'Pero quienes se creían herederos del Reino serán arrojados a las tinieblas de afuera; allí habrá llanto y rechinar de dientes».'],
+        [13,'Entonces Jesús dijo al centurión: «Ve, y que se haga según tu fe». Y en aquel mismo momento el criado quedó sano.']
+      ]},
+      {title:'Jesús sana a muchos enfermos',verses:[
+        [14,'Al llegar Jesús a la casa de Pedro, vio a la suegra de este acostada con fiebre.'],
+        [15,'Le tocó la mano y la fiebre desapareció. Ella se levantó y se puso a servirles.'],
+        [16,'Al anochecer le llevaron a muchos poseídos por demonios. Jesús expulsó a los espíritus con su palabra y sanó a todos los enfermos.'],
+        [17,'Así se cumplió lo anunciado por el profeta Isaías: «Él tomó nuestras enfermedades y cargó con nuestros dolores».']
+      ]},
+      {title:'Seguir a Jesús sin reservas',verses:[
+        [18,'Al ver la multitud que lo rodeaba, Jesús dio la orden de pasar a la otra orilla del lago.'],
+        [19,'Entonces se acercó un escriba y le dijo: «Maestro, te seguiré adondequiera que vayas».'],
+        [20,'Jesús le respondió: «Los zorros tienen madrigueras y las aves del cielo nidos, pero el Hijo del hombre no tiene dónde reclinar la cabeza».'],
+        [21,'Otro de sus discípulos le dijo: «Señor, permíteme ir primero a enterrar a mi padre».'],
+        [22,'Pero Jesús le respondió: «Sígueme, y deja que los muertos entierren a sus muertos».']
+      ]},
+      {title:'Jesús calma la tempestad',verses:[
+        [23,'Jesús subió a la barca y sus discípulos lo siguieron.'],
+        [24,'De pronto se levantó en el lago una tempestad tan fuerte que las olas cubrían la barca. Pero Jesús dormía.'],
+        [25,'Los discípulos se acercaron y lo despertaron, diciendo: «¡Señor, sálvanos, que nos hundimos!».'],
+        [26,'Él les dijo: «¿Por qué tienen miedo, hombres de poca fe?». Entonces se levantó, reprendió a los vientos y al lago, y sobrevino una gran calma.'],
+        [27,'Los hombres quedaron asombrados y decían: «¿Quién es este, que hasta los vientos y el lago lo obedecen?».']
+      ]},
+      {title:'Jesús libera a dos hombres en la región de los gadarenos',verses:[
+        [28,'Cuando Jesús llegó a la otra orilla, a la región de los gadarenos, salieron de los sepulcros dos hombres poseídos por demonios. Eran tan violentos que nadie podía pasar por aquel camino.'],
+        [29,'Se pusieron a gritar: «¿Qué tenemos que ver contigo, Hijo de Dios? ¿Has venido aquí para atormentarnos antes de tiempo?».'],
+        [30,'A cierta distancia había una gran piara de cerdos que estaba comiendo.'],
+        [31,'Los demonios le suplicaban: «Si nos expulsas, mándanos a la piara de cerdos».'],
+        [32,'Jesús les dijo: «Vayan». Ellos salieron y entraron en los cerdos. Entonces toda la piara se lanzó por el precipicio al lago y murió en el agua.'],
+        [33,'Los cuidadores huyeron a la ciudad y contaron todo lo sucedido, incluso lo que había pasado con los hombres poseídos.'],
+        [34,'Entonces toda la ciudad salió al encuentro de Jesús y, al verlo, le suplicaron que se alejara de su región.']
+      ]}
+    ]
   }
 ];
